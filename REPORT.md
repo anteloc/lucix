@@ -73,7 +73,7 @@ Every method sees what Jev sees: document title, section path and chunk. Below, 
 
 **Noise alerts.** Without deleting anything, "any noise-type question above 0.9" flags 98% of chunks carrying 25% injected noise, and 4% of clean chunks. At 0.5 it flags all noisy chunks, but also 33% of clean ones.
 
-**Cost** (measured on main.py's single-task runs, three questions per chunk):
+**Cost** (measured on the tool's two single-task runs, three questions per chunk):
 - Jev reads about 2.4–3.3 tokens per document token. That is **$0.002 for a 20k-token document** and $0.0005 for a 4k-token one.
 - Filtering pays for itself whenever the agent's model charges more than **about $0.15–0.17 per million input tokens** to read the context once.
 - Agents re-send their context on every turn, so the saving grows with each turn (less where the provider caches prompts).
@@ -82,15 +82,15 @@ Every method sees what Jev sees: document title, section path and chunk. Below, 
 
 ## The tool: cut a context down for a task, with estimates
 
-`main.py` applies the task-mode result to any input. Code: [`snr/distill.py`](snr/distill.py) (logic), [`snr/sources.py`](snr/sources.py) (inputs), [`main.py`](main.py) (command line), [`snr/server.py`](snr/server.py) (MCP server), [`skills/denoise/`](skills/denoise/SKILL.md) (agent skill).
+The `lucix` command applies the task-mode result to any input. Code: [`src/lucix/distill.py`](src/lucix/distill.py) (logic), [`src/lucix/sources.py`](src/lucix/sources.py) (inputs), [`src/lucix/cli.py`](src/lucix/cli.py) (command), [`src/lucix/server.py`](src/lucix/server.py) (MCP server), [`skills/denoise/`](skills/denoise/SKILL.md) (agent skill). Installation and every option: [README.md](README.md).
 
 ```bash
-uv run main.py Sukarno.md --task "Summarize Sukarno's foreign policy"              # report on stdout
-uv run main.py docs/ https://example.org/page --task "..." --out out/              # + context.md, report.json
-uv run main.py notes.md --task "..." --max-tokens 4000 --print context             # only the context, to pipe on
-uv run main.py docs/ --task "..." --threshold 0.7 --print agent                    # what an agent reads
-uv run main.py docs/guide.md --expand "Installation"                               # a left-out section, in full
-uv run main.py --mcp                                                               # the same, as an MCP server
+lucix denoise Sukarno.md --task "Summarize Sukarno's foreign policy"             # what an agent reads
+lucix denoise docs/ https://example.org/page --task "..." --print report --out out/  # estimates; + context.md, report.json
+lucix denoise notes.md --task "..." --max-tokens 4000 --print context            # only the context, to pipe on
+lucix denoise docs/ --task "..." --threshold 0.7                                 # cut harder
+lucix expand docs/guide.md --section "Installation"                              # a left-out section, in full
+lucix mcp                                                                        # the same, as an MCP server
 ```
 
 1. **Input.**
@@ -100,14 +100,14 @@ uv run main.py --mcp                                                            
 2. **One Jev request per chunk, one question:** `needed`, the best of E5's three task questions. Asked alone, it gives the same answers as in the experiments: mean difference < 0.01 on 73 chunks, and 72 of 73 keep decisions identical. It also costs less, about 2.0–2.7 Jev tokens per document token.
 3. **Keep chunks with `needed` ≥ threshold** (default 0.3), optionally within a token budget, most-needed chunks first.
 4. **Output.**
-   - `context.md`: the kept chunks in reading order. Each document ends with a note naming the sections that were left out.
-   - `report.md` / `report.json`: the numbers below, a what-if table for thresholds 0.1–0.9, and the per-document and per-chunk results.
-   - `--print agent`: what an agent reads. It gives coverage, what was cut, the ten most-needed sections left out (best first), then the context.
-5. **Read back.** `--expand NAME` prints left-out sections in full, with no Jev call.
+   - By default, what an agent reads: coverage, what was cut, the ten most-needed sections left out (best first), then the context.
+   - `context.md` (`--print context`): the kept chunks in reading order. Each document ends with a note naming the sections that were left out.
+   - `report.md` / `report.json` (`--print report` / `json`): the numbers below, a what-if table for thresholds 0.1–0.9, and the per-document and per-chunk results.
+5. **Read back.** `lucix expand SOURCE --section NAME` prints left-out sections in full, with no Jev call.
 
 **For agents, in two modes with the same output.**
-- **Script:** [`skills/denoise/`](skills/denoise/SKILL.md) is an agent skill. Its `scripts/denoise` runs `main.py` from any directory, with this repository's environment.
-- **MCP:** `main.py --mcp` serves the tools `denoise` and `expand` on stdio, through the official MCP Python SDK.
+- **Command:** agents run `lucix denoise` and `lucix expand`. [`skills/denoise/`](skills/denoise/SKILL.md) is an agent skill that does so through `scripts/lucix`, which runs this checkout's `lucix` from any directory.
+- **MCP:** `lucix mcp` serves the tools `denoise` and `expand` on stdio, through the official MCP Python SDK.
 - The skill's guidance and the server's instructions are the table below.
 
 **How hard to cut, on held-out data.** Each calibration was fitted without the dataset it is tested on ([`results/calibration.md`](results/calibration.md), "Keep rules"). Cells show text removed / tasks that kept every labelled chunk, means over answerable tasks. The last two columns let the agent read back the most-needed sections left out, best first, up to three, only while something is missing. That assumes the agent always notices a gap, so they are upper bounds.
@@ -216,7 +216,7 @@ Thresholds were fixed before each run; "post hoc" marks analyses added afterward
 
 ## What to ask Jev
 
-These are the questions in [`snr/questions.py`](snr/questions.py); the formulas in [`snr/jev.py`](snr/jev.py) are plain code.
+These are the questions in [`src/lucix/questions.py`](src/lucix/questions.py); the formulas in [`src/lucix/jev.py`](src/lucix/jev.py) are plain code.
 
 **With a task** (the reliable mode), one request per chunk, task in a structured `instructions` object:
 
@@ -234,7 +234,7 @@ These are the questions in [`snr/questions.py`](snr/questions.py); the formulas 
 | `importance` (or the holistic `usefulness`) | Score | **is the chunk worth including at all**: catches sections that are boilerplate as a whole | `value` AUC 0.95 where the extractors agree |
 | `has_filler`, `has_repetition`, `has_off_topic`, `has_boilerplate` | Noul | **diagnostics**: which noise to remove | AUC ≥ 0.99 at 25% noise, all genres |
 
-Rank by `value = signal_share × importance` (main.py's `value` column).
+Rank by `value = signal_share × importance` (the `value` column of `lucix profile`).
 
 ## How the samples were drawn
 
@@ -352,7 +352,7 @@ Each page was converted whole to Markdown (navigation, sidebars, footers and all
   - SQuAD's unanswerables are paragraph-relative.
   - The two web extractors agree at ρ 0.55.
   - E3's "clean" chunks may already hold some noise.
-- **The frames are popularity-based** (most-starred repositories, the Hacker News front page) and all English, with one model version (`jev-1.14.0`, pinned in `snr/jev.py`).
+- **The frames are popularity-based** (most-starred repositories, the Hacker News front page) and all English, with one model version (`jev-1.14.0`, pinned in `src/lucix/jev.py`).
 - **The `value` composite and the human-agreement comparisons were chosen or added after seeing data.** E4's sample was the first fresh test of `value`, and it missed one of its two bars.
 
 ## Next steps (suggested)
@@ -379,4 +379,26 @@ uv run python -m experiments.calibrate_needed # fit and validate the calibration
 uv run pytest                                 # the tool, CLI, skill wrapper and MCP server; no Jev calls
 ```
 
-Every Jev answer is cached in `results/jev_cache/` (SQLite, via `diskcache`). Prefix any command with `JEV_REPLAY=1` to forbid live calls: all numbers above reproduce without an API key. Every experiment was checked this way twice, byte for byte.
+Every Jev answer the experiments use is cached in `results/jev_cache/` (SQLite, via `diskcache`; set in `experiments/__init__.py`). Prefix any command with `LUCIX_REPLAY=1` to forbid live calls: all numbers above reproduce without an API key. Every experiment was checked this way twice, byte for byte.
+
+**Files.**
+
+| Path | What it is |
+|---|---|
+| `src/lucix/cli.py` | the `lucix` command: `denoise`, `expand`, `profile`, `mcp` |
+| `src/lucix/distill.py` | keep rule, estimates, coverage, cost, context, report, agent output and `expand` |
+| `src/lucix/server.py` | the MCP server: tools `denoise` and `expand` |
+| `skills/denoise/` | an agent skill: `SKILL.md` and `scripts/lucix`, which runs this checkout's `lucix` from anywhere |
+| `src/lucix/sources.py` | reads files, folders, URLs and stdin into documents |
+| `src/lucix/chunks.py` | splits Markdown, Python and plain text into chunks and counts tokens |
+| `src/lucix/questions.py` | the Jev questions (the hypothesis) |
+| `src/lucix/jev.py` | cached Jev calls (`LUCIX_CACHE`), the calibrations (`p_needed()`, `signal_share()`) and `snr()` |
+| `src/lucix/needed_calibration.json` | calibration points for `needed`, written by `experiments/calibrate_needed.py` |
+| `experiments/` | samplers, dataset loaders, E1–E5, the profile, the calibration, the baselines, and `stats.py` (bootstrap intervals); they use `results/jev_cache/` |
+| `tests/` | pytest tests for lucix |
+| `data/corpus.toml`, `data/corpus/`, `data/web/` | the 11 pinned documents and 4 pages of the pilot |
+| `data/sample.json`, `data/sample/` | the documents and pages drawn from the internet |
+| `data/qa/` | QASPER and SQuAD 2.0 dev sets, and the documents and tasks built from them |
+| `data/tasks/` | Claude-written gold task sets, one file per pilot document |
+| `data/noise.toml` | noise pools for E1 and E3 |
+| `results/` | cached answers, CSVs, plots and summaries |

@@ -33,7 +33,7 @@ FOLDER_SUFFIXES = {".md", ".markdown", ".txt", ".rst", ".py", *HTML}  # what a f
 class Document:
     source: str  # what was asked for: a path, a URL, or "-" for stdin
     text: str  # Markdown, Python source or plain text
-    suffix: str  # how snr.chunks splits it: ".md" by headings, ".py" by code, anything else as plain text
+    suffix: str  # how lucix.chunks splits it: ".md" by headings, ".py" by code, anything else as plain text
     name: str  # short name: the title when the text has none, and the file name of a saved copy
     title: str | None = None  # None: the chunker uses the text's single `#` heading, else `name`
 

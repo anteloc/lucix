@@ -5,15 +5,15 @@ description: Cut long documents, docs folders or web pages down to the sections 
 
 # Denoise: read only what the task needs
 
-`scripts/denoise` (in this skill's folder) splits each source into sections and asks Jev whether each one
+`scripts/lucix` (in this skill's folder) splits each source into sections and asks Jev whether each one
 states information the task needs. It prints a verdict on whether the sources cover the task, what it cut, the
 most-needed sections it left out, then the kept sections in reading order. One Jev request per section costs
 about $0.002 per 20,000 tokens. It needs `uv` and `TYPESAFE_API_KEY`.
 
 ```bash
-scripts/denoise SOURCE... --task "TASK" --print agent                   # read this instead of the sources
-scripts/denoise SOURCE... --task "TASK" --threshold 0.7 --print agent   # cut harder
-scripts/denoise SOURCE --expand "SECTION" [--expand "SECTION"]          # read left-out sections in full
+scripts/lucix denoise SOURCE... --task "TASK"                     # read this instead of the sources
+scripts/lucix denoise SOURCE... --task "TASK" --threshold 0.7     # cut harder
+scripts/lucix expand SOURCE --section "SECTION" [--section ...]   # read left-out sections in full
 ```
 
 - **SOURCE** can be a file, a folder (its .md, .txt, .rst, .py and .html files), an http(s) URL, or `-` for
@@ -52,7 +52,7 @@ you can't easily tell, or a wrong answer would be costly, keep the default or us
 
 The header lists the ten most-needed sections that were left out, each with its source. Every document in the
 context ends with the names of all its left-out sections. To read any of them in full, run
-`scripts/denoise SOURCE --expand "NAME"` with the source shown next to the name. That makes no Jev call. A
+`scripts/lucix expand SOURCE --section "NAME"` with the source shown next to the name. That makes no Jev call. A
 name that doesn't exist fails with the list of names there are.
 
 ## Limits
@@ -65,5 +65,5 @@ name that doesn't exist fails with the list of names there are.
 
 ## As an MCP server
 
-`scripts/denoise --mcp` serves the same two operations as MCP tools, `denoise(sources, task, threshold,
+`scripts/lucix mcp` serves the same two operations as MCP tools, `denoise(sources, task, threshold,
 max_tokens)` and `expand(sources, sections)`, with the same output. The setup is in the repository README.

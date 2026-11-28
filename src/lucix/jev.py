@@ -1,9 +1,10 @@
 """Ask Jev about chunks (cached) and turn the answers into signal-to-noise metrics.
 
-Every call goes through `ask()`, memoized with `diskcache` in `results/jev_cache/` (one SQLite file,
-compressed JSON values), keyed on the state, the questions and the model. Re-running a script
-replays saved answers for free; `JEV_REPLAY=1` turns a cache miss into an error, which proves a
-result replays without an API key.
+Every call goes through `system_one()`, memoized with `diskcache` (one SQLite file, compressed JSON values),
+keyed on the state, the questions and the model. Asking again replays the saved answer for free.
+- LUCIX_CACHE    the cache folder. Default: the user's cache folder (platformdirs), e.g. ~/Library/Caches/lucix
+                 on macOS. The experiments use the repo's results/jev_cache/ (experiments/__init__.py).
+- LUCIX_REPLAY=1 turns a cache miss into an error: proves a result replays without an API key.
 
 Answers come back as numbers in 0..1: a Noul's probability of yes, or a Score's position divided
 by its top level. `signal_share()`, `p_needed()` and `snr()` below are plain functions of those
@@ -18,15 +19,22 @@ from functools import cache
 from pathlib import Path
 
 import numpy as np
+import platformdirs
 from diskcache import Cache, JSONDisk
 from typesafe_sdk import TypeSafeClient
 
 MODEL = "jev-1.14.0"  # pinned: the calibrations below were fitted against this version
 PRICE = 0.042  # $ per million input tokens for jev-1.14.0 (TypeSafe docs); output tokens are free
 
-CACHE = Cache(Path(__file__).parent.parent / "results" / "jev_cache", disk=JSONDisk,
-              disk_compress_level=6, disk_min_file_size=2**24)  # keep every answer inside the SQLite file
-REPLAY = os.environ.get("JEV_REPLAY") == "1"
+REPLAY = os.environ.get("LUCIX_REPLAY") == "1"
+
+
+@cache
+def store() -> Cache:
+    """The answer cache, opened on first use, so LUCIX_CACHE can be set any time before the first request."""
+    folder = os.environ.get("LUCIX_CACHE") or platformdirs.user_cache_dir("lucix")
+    return Cache(folder, disk=JSONDisk, disk_compress_level=6,
+                 disk_min_file_size=2**24)  # keep every answer inside the SQLite file
 
 
 @cache
@@ -37,10 +45,10 @@ def client() -> TypeSafeClient:
 def system_one(state_json: str, questions_json: str, model: str) -> dict:
     """One raw Jev request, cached. Arguments are JSON strings so the key is exactly what was sent."""
     key = hashlib.sha256("|".join(["system_one", state_json, questions_json, model]).encode()).hexdigest()
-    if (cached := CACHE.get(key)) is not None:
+    if (cached := store().get(key)) is not None:
         return cached
     if REPLAY:
-        raise RuntimeError("cache miss with JEV_REPLAY=1: refusing to call Jev")
+        raise RuntimeError("cache miss with LUCIX_REPLAY=1: refusing to call Jev")
     response = client().system_one(
         state=json.loads(state_json), questions=json.loads(questions_json), model=model
     )
@@ -49,7 +57,7 @@ def system_one(state_json: str, questions_json: str, model: str) -> dict:
         "input_tokens": response.usage.input_tokens,
         "answers": {key: answer.model_dump(mode="json") for key, answer in response.answers.items()},
     }
-    CACHE.set(key, result)
+    store().set(key, result)
     return result
 
 

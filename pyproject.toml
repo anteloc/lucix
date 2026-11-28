@@ -1,29 +1,42 @@
 [project]
 name = "lucix"
 version = "0.1.0"
-description = "Add your description here"
+description = "Cut what an AI agent reads down to what its task needs, with Jev (TypeSafe), and estimate what its context gains."
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "diskcache>=5.6.3",
-    "justext>=3.0.2",
     "langchain-text-splitters>=1.2.0",
     "markdownify>=1.2.4",
-    "matplotlib>=3.11.2",
     "mcp>=2.3.0",
+    "numpy>=2.5.5",
     "pandas>=3.1.1",
-    "pysbd>=0.3.4",
-    "rank-bm25>=0.2.2",
-    "scikit-learn>=1.9.1",
-    "scipy>=1.18.1",
+    "platformdirs>=4.14.9",
+    "pydantic>=2.14.4",
     "tabulate>=0.10.0",
     "tiktoken>=0.14.0",
     "trafilatura>=2.4.0",
     "typesafe-sdk>=0.7.6",
+    "urllib3>=2.8.0",
 ]
 
+[project.scripts]
+lucix = "lucix.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.3,<0.10.0"]
+build-backend = "uv_build"
+
 [dependency-groups]
+experiments = [  # what experiments/ needs beyond lucix: installed by default in the repo (tool.uv below)
+    "justext>=3.0.2",
+    "matplotlib>=3.11.2",
+    "pysbd>=0.3.4",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]
 baselines = [
     "sentence-transformers>=6.3.0",
 ]
@@ -32,5 +45,8 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-pythonpath = ["."]  # import snr and experiments from the repo root, as `uv run python -m` does
+pythonpath = ["."]  # import experiments from the repo root, as `uv run python -m` does (lucix is installed)
 testpaths = ["tests"]
+
+[tool.uv]
+default-groups = ["dev", "experiments"]  # `uv run` in the repo can run everything but the baselines (torch)

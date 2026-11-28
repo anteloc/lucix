@@ -19,11 +19,14 @@ tool's --max-tokens. Budgets: 10%, 25% and 50% of each document's tokens, and Je
 - complete           share of tasks that kept every labelled chunk
 - ROC-AUC            per task, gold chunks against the others (mean over documents [95% CI])
 
-The local models' scores are computed once into results/baseline_scores.csv (delete it to recompute).
-Run from the repo root:   JEV_REPLAY=1 uv run --group baselines python -m experiments.baseline
+The local models' scores are computed once into results/baseline_scores.csv, and the time each method took
+into results/baseline_seconds.json (delete both to recompute; the timings saved are those of the first run,
+rounded to the second).
+Run from the repo root:   LUCIX_REPLAY=1 uv run --group baselines python -m experiments.baseline
 Writes results/baseline.md. No Jev calls.
 """
 
+import json
 import re
 import sys
 import time
@@ -36,11 +39,12 @@ from sklearn.metrics import roc_auc_score
 from experiments import corpus, qa_datasets
 from experiments.stats import fmt
 from experiments.task_relevance import KEEP, gold_tasks
-from snr.chunks import load_chunks
+from lucix.chunks import load_chunks
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"
 SCORES = RESULTS / "baseline_scores.csv"
+SECONDS = RESULTS / "baseline_seconds.json"
 SHARES = [0.10, 0.25, 0.50]
 METHODS = ["truncation", "BM25", "embeddings", "reranker", "Jev"]
 EMBEDDER = "BAAI/bge-base-en-v1.5"
@@ -149,10 +153,12 @@ def table(results: pd.DataFrame) -> pd.DataFrame:
 def main() -> None:
     sets = datasets()
     if SCORES.exists():
-        scores, seconds = pd.read_csv(SCORES, keep_default_na=False), None  # task ids like "nan" stay strings
+        scores = pd.read_csv(SCORES, keep_default_na=False)  # task ids like "nan" stay strings
+        seconds = json.loads(SECONDS.read_text()) if SECONDS.exists() else None
     else:
         scores, seconds = local_scores(sets)
         scores.to_csv(SCORES, index=False)
+        SECONDS.write_text(json.dumps({m: round(s) for m, s in seconds.items()}) + "\n")
 
     e5 = pd.read_csv(RESULTS / "e5_qa.csv", keep_default_na=False)
     e2 = pd.read_csv(RESULTS / "e2_tasks.csv", keep_default_na=False).assign(dataset="e2")

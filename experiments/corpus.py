@@ -11,8 +11,8 @@ import subprocess
 import tomllib
 from pathlib import Path
 
-from snr.chunks import count_tokens
-from snr.sources import download
+from lucix.chunks import count_tokens
+from lucix.sources import download
 
 ROOT = Path(__file__).parent.parent
 MANIFEST = ROOT / "data" / "corpus.toml"

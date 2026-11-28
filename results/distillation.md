@@ -35,7 +35,7 @@ Task mode: keep chunks with `needed` ≥ threshold. Means over documents [95% bo
 
 ## No task: filtering natural boilerplate on the 38 sampled web pages
 
-Keep chunks with score ≥ threshold. Means over pages [95% CI]. `value` = signal_share × importance (main.py's ranking).
+Keep chunks with score ≥ threshold. Means over pages [95% CI]. `value` = signal_share × importance (`lucix profile`'s ranking).
 
 |                       | tokens removed    | content kept (trafilatura)   | boilerplate removed (trafilatura)   | content kept (jusText)   | boilerplate removed (jusText)   | content density trafilatura (median)   | content density jusText (median)   |
 |:----------------------|:------------------|:-----------------------------|:------------------------------------|:-------------------------|:--------------------------------|:---------------------------------------|:-----------------------------------|

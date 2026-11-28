@@ -1,5 +1,6 @@
-"""Tests for the tool that need no Jev call: keep rule, estimates, context, sources, JSON, the agent output,
-expand, the command line, the skill's wrapper and the MCP server (Jev is replaced by a fake).
+"""Tests for lucix that need no Jev call: keep rule, estimates, context, sources, JSON, the agent output,
+expand, the `lucix` command (in process, and installed, through the skill's wrapper) and the MCP server
+(Jev is replaced by a fake).
 
     uv run pytest
 """
@@ -8,17 +9,16 @@ import asyncio
 import json
 import math
 import subprocess
-import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import pytest
 
-from snr import distill, jev, sources
-from snr.chunks import split
+from lucix import cli, distill, jev, sources
+from lucix.chunks import split
 
-WRAPPER = Path(__file__).parent.parent / "skills" / "denoise" / "scripts" / "denoise"
+WRAPPER = Path(__file__).parent.parent / "skills" / "denoise" / "scripts" / "lucix"
 GUIDE = "# Guide\n\n## Setup\n\nInstall it.\n\n### Retries\n\nSet retries=3.\n\n## Usage\n\nCall it.\n"
 
 
@@ -137,28 +137,40 @@ def test_expand_reads_sections_back_by_name_or_path(tmp_path):
         distill.expand([str(path)], ["Nope"])
 
 
-def test_command_line_rejects_flags_that_do_nothing(monkeypatch):
-    import main
-
-    for argv in [["x.md", "--expand", "A", "--task", "t"], ["--mcp", "x.md"], ["x.md", "--threshold", "0.5"], []]:
-        monkeypatch.setattr(sys, "argv", ["main.py", *argv])
+def test_command_line_usage_errors_exit_2():
+    for argv in [[], ["denoise", "x.md"], ["denoise", "--task", "t"], ["expand", "x.md"], ["mcp", "x.md"],
+                 ["profile"], ["denoise", "x.md", "--task", "t", "--section", "A"]]:
         with pytest.raises(SystemExit) as stop:
-            main.main()
+            cli.main(argv)
         assert stop.value.code == 2, argv
 
 
-def test_skill_wrapper_runs_from_another_directory(tmp_path):
+def test_command_line_prints_what_the_mcp_tools_return(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(jev, "request_many", fake_request_many)
+    path = str(tmp_path / "guide.md")
+    Path(path).write_text(GUIDE)
+    cli.main(["denoise", path, "--task", "set the retries"])
+    assert capsys.readouterr().out == distill.for_agent(distill.distill(sources.read(path), "set the retries"))
+    cli.main(["expand", path, "-s", "Usage", "--section", "Setup"])
+    assert capsys.readouterr().out == distill.expand([path], ["Usage", "Setup"])
+    with pytest.raises(SystemExit) as stop:
+        cli.main(["expand", path, "--section", "Nope"])
+    assert stop.value.code == 1 and "lucix: error: not found: `Nope`" in capsys.readouterr().err
+
+
+def test_installed_command_runs_through_the_skill_wrapper_from_another_directory(tmp_path):
     (tmp_path / "guide.md").write_text(GUIDE)
-    run = subprocess.run([WRAPPER, "guide.md", "--expand", "Usage"], cwd=tmp_path, capture_output=True, text=True)
+    run = subprocess.run([WRAPPER, "expand", "guide.md", "--section", "Usage"], cwd=tmp_path, capture_output=True,
+                         text=True)
     assert run.returncode == 0 and "## Usage\n\nCall it." in run.stdout
-    run = subprocess.run([WRAPPER, "guide.md", "--expand", "Nope"], cwd=tmp_path, capture_output=True, text=True)
-    assert run.returncode == 1 and "not found: `Nope`" in run.stderr
+    run = subprocess.run([WRAPPER, "--version"], cwd=tmp_path, capture_output=True, text=True)
+    assert run.returncode == 0 and run.stdout.startswith("lucix ")
 
 
 def test_mcp_tools_return_what_the_command_line_prints(tmp_path, monkeypatch):
     from mcp import Client
 
-    from snr import server
+    from lucix import server
 
     monkeypatch.setattr(jev, "request_many", fake_request_many)
     path = str(tmp_path / "guide.md")

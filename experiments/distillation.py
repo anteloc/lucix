@@ -3,7 +3,7 @@
 Reads the saved results of E2, E3, E4 and E5 (no new Jev calls; replays from the cache) and measures, as an
 agent would experience it, the context before and after filtering:
 
-Task mode, per labelled task (keep chunks with `needed` ≥ threshold, the main.py rule):
+Task mode, per labelled task (keep chunks with `needed` ≥ threshold, the rule of `lucix denoise`):
 - tokens removed    1 - kept tokens / document tokens
 - signal kept       gold tokens kept / gold tokens
 - task complete     every gold chunk kept: nothing the agent needed was dropped
@@ -17,9 +17,9 @@ No task, natural boilerplate (E4's 38 sampled pages), keeping chunks with a scor
 
 Noise alerts (E3's 72 sampled documents): how often "any noise Noul > 0.5" flags a chunk, by injected share.
 
-Cost: Jev input tokens actually billed for the two single-task runs of main.py, against the agent tokens saved.
+Cost: Jev input tokens actually billed for the tool's two single-task runs, against the agent tokens saved.
 
-Run from the repo root:   JEV_REPLAY=1 uv run python -m experiments.distillation
+Run from the repo root:   LUCIX_REPLAY=1 uv run python -m experiments.distillation
 Writes results/distillation.md.
 """
 
@@ -31,9 +31,9 @@ import pandas as pd
 
 from experiments import corpus
 from experiments.stats import fmt
-from snr import jev
-from snr.chunks import load_chunks
-from snr.questions import task_questions
+from lucix import jev
+from lucix.chunks import load_chunks
+from lucix.questions import task_questions
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"
@@ -119,7 +119,7 @@ def noise_alerts(e3: pd.DataFrame) -> pd.DataFrame:
 
 
 def single_task_cost() -> pd.DataFrame:
-    """Jev input tokens billed for main.py's two single-task runs (3 task questions per chunk), from the cache."""
+    """Jev input tokens billed for the tool's two single-task runs (3 task questions per chunk), from the cache."""
     runs = [("Sukarno.md", "Summarize Sukarno's foreign policy"),
             ("data/corpus/httpx_quickstart.md", "Upload a file with httpx")]
     rows = {}
@@ -167,7 +167,7 @@ def main() -> None:
 
     out += ["## No task: filtering natural boilerplate on the 38 sampled web pages", "",
             "Keep chunks with score ≥ threshold. Means over pages [95% CI]. "
-            "`value` = signal_share × importance (main.py's ranking).", "",
+            "`value` = signal_share × importance (`lucix profile`'s ranking).", "",
             web_summary(e4[e4.set == "sample"]).to_markdown(), ""]
     sample = e4[e4.set == "sample"]
     for ref, col in [("trafilatura", "reference_share"), ("jusText", "justext_share")]:

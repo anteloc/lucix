@@ -51,7 +51,7 @@
 | ('repetition', 0.5)   |                0.50 |           0.60 |         0.65 |          0.69 |      0.59 |
 | ('repetition', 0.75)  |                0.25 |           0.32 |         0.52 |          0.93 |      0.40 |
 
-## Calibration of noise_share (the points snr.jev uses)
+## Calibration of noise_share (the points lucix.jev uses)
 
 |    |   noise_share answer |   true noise share |
 |---:|---------------------:|-------------------:|

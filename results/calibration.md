@@ -1,7 +1,7 @@
 # Calibration of `needed` (model jev-1.14.0)
 
 Fitted on 12,035 labelled (task, chunk) pairs: QASPER 3,353, SQuAD 2.0 6,002, 11 documents 2,680.
-45 points in snr/needed_calibration.json.
+45 points in src/lucix/needed_calibration.json.
 
 ## Reliability: how often a chunk with this answer is labelled needed
 

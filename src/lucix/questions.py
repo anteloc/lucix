@@ -1,7 +1,7 @@
 """The Jev questions asked about every chunk. This file IS the hypothesis under test.
 
 Jev answers one snap judgment per question, so "signal-to-noise" is never asked directly. Instead
-we ask about its signs, and `snr.jev` combines the answers in code:
+we ask about its signs, and `lucix.jev` combines the answers in code:
 
 - signal:  `density` (how much is concrete information)
 - noise:   `noise_share` (how much adds nothing) and one presence check per noise type
@@ -102,7 +102,7 @@ INTRINSIC = {
 
 
 def needed_question(task: str) -> Noul:
-    """Does `chunk` state information an agent needs for `task`? The question the tool asks (snr/distill.py):
+    """Does `chunk` state information an agent needs for `task`? The question the tool asks (lucix.distill):
     the best of the three task questions in E2 and E5."""
     return Noul(
         instructions={

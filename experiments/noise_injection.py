@@ -23,9 +23,9 @@ import pysbd
 from scipy.stats import spearmanr
 from sklearn.metrics import roc_auc_score
 
-from snr import jev
-from snr.chunks import count_tokens, load_chunks
-from snr.questions import INTRINSIC
+from lucix import jev
+from lucix.chunks import count_tokens, load_chunks
+from lucix.questions import INTRINSIC
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"
@@ -40,7 +40,7 @@ FEATURES = {**{q: -1 for q in INTRINSIC}, "density": 1, "usefulness": 1, "import
 
 def signal_share_v0(a: dict) -> float:
     """The composite fixed before E1 ran (equal weights), kept so its verdicts reproduce.
-    E1 rejected it; `snr.jev.signal_share` is its replacement."""
+    E1 rejected it; `lucix.jev.signal_share` is its replacement."""
     goods = [a["density"], *(1 - a[q] for q in ["noise_share", "has_filler", "has_repetition",
                                                  "has_off_topic", "has_boilerplate"])]
     return mean(goods)
@@ -48,7 +48,7 @@ def signal_share_v0(a: dict) -> float:
 
 def calibration_points(df: pd.DataFrame) -> tuple[list[float], list[float]]:
     """Mean noise_share answer vs mean true noise share per target level, with 0 and 1 as ends.
-    These are the points `snr.jev` uses (computed on all of E1)."""
+    These are the points `lucix.jev` uses (computed on all of E1)."""
     means = (df.assign(true_noise=1 - df.true_signal_share)
              .groupby("target_share")[["noise_share", "true_noise"]].mean())
     assert means.noise_share.is_monotonic_increasing, "calibration needs a monotone answer"
@@ -181,7 +181,7 @@ def main() -> None:
     mae = {"signal_share_v0": (df.signal_share_v0 - df.true_signal_share).abs().mean(),
            "1 - noise_share (raw)": (1 - df.noise_share - df.true_signal_share).abs().mean(),
            "signal_share (calibrated, held-out)": mean(held_out)}
-    out += ["## Calibration of noise_share (the points snr.jev uses)", "",
+    out += ["## Calibration of noise_share (the points lucix.jev uses)", "",
             pd.DataFrame({"noise_share answer": xs, "true noise share": ys}).to_markdown(floatfmt=".3f"), "",
             "Mean absolute error of the estimated signal share:", "",
             pd.Series(mae, name="MAE").to_markdown(floatfmt=".3f"), ""]

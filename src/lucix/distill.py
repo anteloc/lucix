@@ -1,13 +1,13 @@
 """Cut the documents an agent would read down to what its task needs, and estimate what that gains and loses.
 
-    from snr import distill, sources
+    from lucix import distill, sources
     d = distill.distill(sources.read_all(["Sukarno.md"]), "Summarize Sukarno's foreign policy")
     print(distill.report(d))          # estimates and metrics, Markdown
     agent_context = distill.context(d)  # the kept chunks, Markdown
     print(distill.for_agent(d))       # what an agent reads: coverage, the best chunks left out, the context
     print(distill.expand(["Sukarno.md"], ["Early life"]))  # read a left-out chunk back in full
 
-Every chunk (snr/chunks.py) gets one Jev request with one question, `needed` (snr/questions.py): does the
+Every chunk (lucix.chunks) gets one Jev request with one question, `needed` (lucix.questions): does the
 chunk state information an agent needs for the task? A chunk is kept when needed ≥ threshold. The default,
 0.3, drops a chunk only on a clear no; 0.7 cuts hardest. With `max_tokens`, the most-needed chunks are kept
 first until the budget is full. What each threshold keeps on held-out data: results/calibration.md, "Keep rules".
@@ -40,10 +40,10 @@ from dataclasses import dataclass
 
 import pandas as pd
 
-from snr import jev
-from snr.chunks import split
-from snr.questions import needed_question
-from snr.sources import Document, read_all
+from lucix import jev
+from lucix.chunks import split
+from lucix.questions import needed_question
+from lucix.sources import Document, read_all
 
 KEEP = 0.3  # default threshold: drop a chunk only on a clear no (E5: 91-99% of the needed text kept)
 WHAT_IF = [0.1, 0.3, 0.5, 0.7, 0.9]  # thresholds compared in the report
@@ -191,7 +191,7 @@ def context(d: Distillation) -> str:
 
 
 def for_agent(d: Distillation) -> str:
-    """What an agent reads (main.py --print agent, the MCP tool `denoise`), as Markdown: coverage, what was cut,
+    """What an agent reads (`lucix denoise`, the MCP tool `denoise`), as Markdown: coverage, what was cut,
     the most-needed chunks left out (best first: the ones to read back with `expand()` if something is
     missing), then `context()`."""
     e, df = estimates(d.chunks, d.chunks.kept), d.chunks

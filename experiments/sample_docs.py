@@ -31,8 +31,8 @@ from pathlib import Path
 import trafilatura
 
 from experiments.corpus import issue_markdown, truncate
-from snr.sources import USER_AGENT, download
-from snr.chunks import count_tokens
+from lucix.sources import USER_AGENT, download
+from lucix.chunks import count_tokens
 
 ROOT = Path(__file__).parent.parent
 OUT = ROOT / "data" / "sample"

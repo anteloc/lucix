@@ -1,6 +1,6 @@
 """Experiment E2: does Jev find the chunks an agent needs for a task? (task-conditioned mode)
 
-For every document in data/corpus.toml, asks the three task questions (`snr.questions.task_questions`)
+For every document in data/corpus.toml, asks the three task questions (`lucix.questions.task_questions`)
 for every task in data/tasks/<doc id>.toml, all in one request per chunk. Checks, against the gold
 sections, the theories fixed before the corpus run (see REPORT.md):
 
@@ -24,15 +24,15 @@ from scipy.stats import spearmanr
 from sklearn.metrics import average_precision_score, roc_auc_score
 
 from experiments import corpus
-from snr import jev
-from snr.chunks import load_chunks
-from snr.questions import task_questions
+from lucix import jev
+from lucix.chunks import load_chunks
+from lucix.questions import task_questions
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"
 QUESTIONS = ["needed", "on_subject", "relevant_share"]
 THRESHOLDS = [0.3, 0.5, 0.7]
-KEEP = 0.3  # the default keep rule in main.py
+KEEP = 0.3  # the default keep rule of `lucix denoise`
 
 
 def distill(df: pd.DataFrame, question: str, threshold: float) -> pd.DataFrame:

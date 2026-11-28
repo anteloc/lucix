@@ -1,15 +1,19 @@
-"""The tool as an MCP server: `denoise` and `expand` over stdio, for agents whose client speaks MCP.
+"""lucix as an MCP server: the tools `denoise` and `expand` over stdio, for agents whose client speaks MCP.
 
-    uv run main.py --mcp                    # from the repo
-    skills/denoise/scripts/denoise --mcp    # from anywhere (the skill's wrapper)
+    lucix mcp
 
-The tools return the same Markdown as the command line: `denoise` = `main.py SOURCE... --task T --print agent`,
-`expand` = `main.py SOURCE... --expand SECTION`. Both are thin wrappers over snr/distill.py. The official MCP
+The tools return the same Markdown as the command line: `denoise` = `lucix denoise SOURCE... --task T`,
+`expand` = `lucix expand SOURCE... --section NAME`. Both are thin wrappers over lucix/distill.py. The official MCP
 Python SDK (`mcp`, its MCPServer class) does the protocol; it runs these synchronous tools in a worker thread
 and returns a raised error to the client as a tool error, with its message (`_errors_for_the_agent`).
 
 Relative paths resolve from the directory the server was started in, so absolute paths are safest.
-Needs TYPESAFE_API_KEY in the server's environment (denoise only).
+Needs TYPESAFE_API_KEY in the server's environment (denoise only). A client setup, e.g. Claude Code's .mcp.json:
+
+    {"mcpServers": {"lucix": {"command": "lucix", "args": ["mcp"],
+                              "env": {"TYPESAFE_API_KEY": "${TYPESAFE_API_KEY}"}}}}
+
+From a checkout instead: "command": "uv", "args": ["run", "--quiet", "--project", "/path/to/lucix", "lucix", "mcp"].
 """
 
 from collections.abc import Iterator
@@ -20,8 +24,8 @@ from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 from pydantic import Field
 
-from snr import distill
-from snr.sources import read_all
+from lucix import distill
+from lucix.sources import read_all
 
 INSTRUCTIONS = """\
 Use `denoise` before reading long documents, docs folders or web pages for a task, when only part of them is
@@ -33,7 +37,7 @@ likely relevant: it returns only the sections the task needs, with a coverage ve
   everything for most tasks, and the result is still cut more than the default 0.3 alone.
 - The text is sent to TypeSafe's Jev API: don't use it on secrets or data you may not share."""
 
-server = MCPServer("denoise", instructions=INSTRUCTIONS)
+server = MCPServer("lucix", instructions=INSTRUCTIONS)
 
 
 @contextmanager

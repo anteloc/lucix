@@ -25,7 +25,7 @@ import random
 import re
 from pathlib import Path
 
-from snr.chunks import load_chunks
+from lucix.chunks import load_chunks
 
 ROOT = Path(__file__).parent.parent
 QA = ROOT / "data" / "qa"

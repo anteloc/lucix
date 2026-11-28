@@ -18,9 +18,9 @@ from pathlib import Path
 import pandas as pd
 
 from experiments import corpus
-from snr import jev
-from snr.chunks import load_chunks
-from snr.questions import INTRINSIC
+from lucix import jev
+from lucix.chunks import load_chunks
+from lucix.questions import INTRINSIC
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"

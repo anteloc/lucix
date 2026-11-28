@@ -11,7 +11,7 @@ main-content extractor: a chunk's reference share is the share of its tokens tra
 - sample: 38 pages drawn from the internet (30 Hacker News front-page articles, 8 random Wikipedia pages;
   data/sample.json). Theories fixed before this run:
   T9s, T10s  the same two tests on the sample.
-  T14  the pilot's post-hoc idea, now on fresh pages: `value = signal_share × importance` (main.py's ranking)
+  T14  the pilot's post-hoc idea, now on fresh pages: `value = signal_share × importance` (`lucix profile`'s ranking)
        reaches ρ ≥ 0.7 and AUC ≥ 0.8 pooled, and a higher ρ than `signal_share` alone.
   Per-page ρ is also reported as a mean over pages with a 95% bootstrap interval.
 
@@ -37,10 +37,10 @@ from sklearn.metrics import roc_auc_score
 
 from experiments import corpus
 from experiments.stats import fmt
-from snr import jev
-from snr.chunks import count_tokens, load_chunks
-from snr.questions import INTRINSIC
-from snr.sources import whole_page
+from lucix import jev
+from lucix.chunks import count_tokens, load_chunks
+from lucix.questions import INTRINSIC
+from lucix.sources import whole_page
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"
@@ -106,7 +106,7 @@ def agreement(df: pd.DataFrame, features: list[str]) -> pd.DataFrame:
 def main() -> None:
     sets = {"pilot": corpus.pages(), "sample": corpus.sample()["pages"]}
     df = pd.DataFrame([row | {"set": name} for name, pages in sets.items() for page in pages for row in score_page(page)])
-    df["value"] = df.signal_share * df.importance  # main.py's ranking: amount of signal x worth of the chunk
+    df["value"] = df.signal_share * df.importance  # `lucix profile`'s ranking: amount of signal x worth of the chunk
     df.to_csv(RESULTS / "e4_web_noise.csv", index=False)
     features = ["signal_share", "value", "usefulness", "importance", "has_boilerplate", "has_off_topic"]
 

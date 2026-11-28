@@ -1,7 +1,7 @@
 # Gold set for Sukarno.md, experiment E2 (experiments/task_relevance.py). PLEASE REVIEW: labels written by Claude.
 #
 # Each task is something an agent might be asked to do with Sukarno.md in its context.
-# `gold` lists the sections (by deepest heading, as `snr.chunks` names them) whose content the agent
+# `gold` lists the sections (by deepest heading, as `lucix.chunks` names them) whose content the agent
 # needs to do the task well. Labeling rule, applied to every task:
 #   - a section is gold if the task's subject is one of its main topics, or if it holds facts the task
 #     requires that no other section states;

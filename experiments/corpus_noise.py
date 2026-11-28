@@ -1,7 +1,7 @@
 """Experiment E3: does the Sukarno-calibrated noise measure hold on other kinds of documents?
 
 E1 chose `noise_share` and fitted its calibration on Sukarno.md only. Here the same injection runs on other
-documents with `snr.jev.signal_share` FROZEN: nothing is refitted, so every number is out of sample.
+documents with `lucix.jev.signal_share` FROZEN: nothing is refitted, so every number is out of sample.
 
 - pilot:  the 10 other documents of data/corpus.toml (one per genre). Theories fixed before that run:
   T6  Spearman ρ with the true signal share ≥ 0.7 pooled and in every document; pairwise ordering ≥ 0.9.
@@ -36,9 +36,9 @@ from sklearn.metrics import roc_auc_score
 from experiments import corpus
 from experiments.noise_injection import NOISE_TYPES, NOUL_FOR, SHARES, noise_stream, pairwise_accuracy, sentences
 from experiments.stats import fmt
-from snr import jev
-from snr.chunks import count_tokens, load_chunks
-from snr.questions import INTRINSIC
+from lucix import jev
+from lucix.chunks import count_tokens, load_chunks
+from lucix.questions import INTRINSIC
 
 ROOT = Path(__file__).parent.parent
 RESULTS = ROOT / "results"
