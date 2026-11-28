@@ -1,0 +1,29 @@
+# Gold set for data/corpus/json_encoder.py (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+# Chunks are size-based parts of the source file; results/corpus_chunks.md previews each one.
+# Arguments only named in a signature (e.g. `allow_nan=True` in part 03) are passing mentions.
+
+[[tasks]]
+id = "nan"
+text = "What happens when the encoder meets NaN or Infinity, and how do I make that an error?"
+gold = ["part 04", "part 06"]
+
+[[tasks]]
+id = "custom_type"
+text = "How do I make JSONEncoder serialize a custom type it doesn't support?"
+gold = ["part 04"]
+
+[[tasks]]
+id = "circular"
+text = "How does the encoder detect circular references?"
+gold = ["part 03", "part 05", "part 08", "part 09", "part 11"]
+
+[[tasks]]
+id = "sort_keys"
+text = "What does the sort_keys option do, and where in the code is it applied?"
+gold = ["part 04", "part 09"]
+
+[[tasks]]
+id = "absent_decoder"
+text = "How does the JSON decoder parse numbers from a JSON string?"
+gold = []

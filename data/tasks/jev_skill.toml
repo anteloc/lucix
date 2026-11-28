@@ -1,0 +1,27 @@
+# Gold set for data/corpus/jev_skill.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+
+[[tasks]]
+id = "pricing"
+text = "How much does Jev cost per token, and what is its context limit?"
+gold = ["Models"]
+
+[[tasks]]
+id = "python_first_call"
+text = "Write a first Python request to Jev that asks a yes/no question."
+gold = ["Python"]
+
+[[tasks]]
+id = "which_subskill"
+text = "Which subskill should I read to set thresholds and decide when to escalate an answer to a person?"
+gold = ["Which subskill", "Subskills"]
+
+[[tasks]]
+id = "not_chat"
+text = "Can Jev write replies or replace the LLM behind a coding agent?"
+gold = ["Mental model"]
+
+[[tasks]]
+id = "absent_streaming"
+text = "How do I stream Jev's answers token by token as they are generated?"
+gold = []

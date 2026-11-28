@@ -227,4 +227,7 @@ prompts-local/
 .DS_Store
 .obsidian/
 .qwen/
+.vscode/
+.claude/
+
 

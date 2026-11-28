@@ -4,4 +4,33 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "diskcache>=5.6.3",
+    "justext>=3.0.2",
+    "langchain-text-splitters>=1.2.0",
+    "markdownify>=1.2.4",
+    "matplotlib>=3.11.2",
+    "mcp>=2.3.0",
+    "pandas>=3.1.1",
+    "pysbd>=0.3.4",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "tabulate>=0.10.0",
+    "tiktoken>=0.14.0",
+    "trafilatura>=2.4.0",
+    "typesafe-sdk>=0.7.6",
+]
+
+[dependency-groups]
+baselines = [
+    "sentence-transformers>=6.3.0",
+]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]  # import snr and experiments from the repo root, as `uv run python -m` does
+testpaths = ["tests"]

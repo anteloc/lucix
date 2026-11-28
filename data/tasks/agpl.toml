@@ -1,0 +1,29 @@
+# Gold set for LICENSE, the AGPL v3 (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+# Chunks are size-based parts; a section that continues into the next part makes both gold.
+# The preamble (parts 01-02) summarizes the network clause; section 13 states it in full.
+
+[[tasks]]
+id = "network_use"
+text = "If I modify AGPL software and let users interact with it over a network, must I offer them the source code?"
+gold = ["part 14"]
+
+[[tasks]]
+id = "patents"
+text = "What patent rights does a contributor grant, and what happens to someone who starts a patent lawsuit?"
+gold = ["part 12", "part 13"]
+
+[[tasks]]
+id = "termination"
+text = "How can my rights under the licence be terminated, and can they be reinstated?"
+gold = ["part 10", "part 11"]
+
+[[tasks]]
+id = "warranty"
+text = "Does the program come with any warranty, and is the authors' liability limited?"
+gold = ["part 15", "part 16"]
+
+[[tasks]]
+id = "absent_copyright_office"
+text = "How do I register my copyright with the US Copyright Office?"
+gold = []

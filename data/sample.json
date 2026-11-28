@@ -1,0 +1,778 @@
+{
+ "sampled": "2026-11-27",
+ "user_agent": "research-script/1.0",
+ "docs": [
+  {
+   "id": "agent_instructions_agents_md_andersbakken_rtags",
+   "title": "Andersbakken/rtags AGENTS.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/agents_md_andersbakken_rtags.md",
+   "source": "https://github.com/Andersbakken/rtags/blob/54c805f339e94f333fbfefe86194bf4f6f945b69 (blob 54c805f339e94f333fbfefe86194bf4f6f945b69)"
+  },
+  {
+   "id": "agent_instructions_agents_md_kubernetes_sigs_cluster_api_provider_openstack",
+   "title": "kubernetes-sigs/cluster-api-provider-openstack AGENTS.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/agents_md_kubernetes_sigs_cluster_api_provider_openstack.md",
+   "source": "https://github.com/kubernetes-sigs/cluster-api-provider-openstack/blob/adb8302d7aab6a2141dbdca8bb43b172f52f5ab1 (blob adb8302d7aab6a2141dbdca8bb43b172f52f5ab1)"
+  },
+  {
+   "id": "agent_instructions_agents_md_paloaltonetworks_docusaurus_openapi_docs",
+   "title": "PaloAltoNetworks/docusaurus-openapi-docs AGENTS.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/agents_md_paloaltonetworks_docusaurus_openapi_docs.md",
+   "source": "https://github.com/PaloAltoNetworks/docusaurus-openapi-docs/blob/802df7391db313533779a5fbe806c9c7b37ab4c1 (blob 802df7391db313533779a5fbe806c9c7b37ab4c1)"
+  },
+  {
+   "id": "agent_instructions_agents_md_saubakirov_kz_it_telegram_list",
+   "title": "saubakirov/KZ-IT-telegram-list AGENTS.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/agents_md_saubakirov_kz_it_telegram_list.md",
+   "source": "https://github.com/saubakirov/KZ-IT-telegram-list/blob/729fba1dea3e730781ae8a5c1a71d8ca96171cad (blob 729fba1dea3e730781ae8a5c1a71d8ca96171cad)"
+  },
+  {
+   "id": "agent_instructions_claude_md_kousen_java_8_recipes",
+   "title": "kousen/java_8_recipes CLAUDE.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/claude_md_kousen_java_8_recipes.md",
+   "source": "https://github.com/kousen/java_8_recipes/blob/71a97a5d553a42940630bfdd4ddd2d4dc69b6f7c (blob 71a97a5d553a42940630bfdd4ddd2d4dc69b6f7c)"
+  },
+  {
+   "id": "agent_instructions_claude_md_haddocking_haddock3",
+   "title": "haddocking/haddock3 CLAUDE.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/claude_md_haddocking_haddock3.md",
+   "source": "https://github.com/haddocking/haddock3/blob/25f5b4751c8d8fb81e8c01f2f47cd2993c1b3a54 (blob 25f5b4751c8d8fb81e8c01f2f47cd2993c1b3a54)"
+  },
+  {
+   "id": "agent_instructions_claude_md_browseroperator_browser_operator_core",
+   "title": "BrowserOperator/browser-operator-core CLAUDE.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/claude_md_browseroperator_browser_operator_core.md",
+   "source": "https://github.com/BrowserOperator/browser-operator-core/blob/9e84e46a61cd8c78692eec3739dd8ebb168d7582 (blob 9e84e46a61cd8c78692eec3739dd8ebb168d7582)"
+  },
+  {
+   "id": "agent_instructions_claude_md_roznoshchik_lurnby",
+   "title": "Roznoshchik/Lurnby CLAUDE.md",
+   "genre": "agent_instructions",
+   "path": "data/sample/agent_instructions/claude_md_roznoshchik_lurnby.md",
+   "source": "https://github.com/Roznoshchik/Lurnby/blob/bf4888f20eb84b9908f8adacd351e919e1071829 (blob bf4888f20eb84b9908f8adacd351e919e1071829)"
+  },
+  {
+   "id": "issue_thread_public_apis_public_apis",
+   "title": "public-apis/public-apis issue #3104: Public APIs Situation [ READ THIS ISSUE PLEASE ]",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/public_apis_public_apis.md",
+   "source": "https://github.com/public-apis/public-apis/issues/3104 (authors anonymized)"
+  },
+  {
+   "id": "readme_morluto_rea",
+   "title": "morluto/rea README",
+   "genre": "readme",
+   "path": "data/sample/readme/morluto_rea.md",
+   "source": "https://github.com/morluto/rea/blob/main/README.md (blob d6f1a30cb05a07fbfd1d923f44f7ca569e000b1b)"
+  },
+  {
+   "id": "changelog_morluto_rea",
+   "title": "morluto/rea CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/morluto_rea.md",
+   "source": "morluto/rea/CHANGELOG.md (blob 19b4d98a5b364d8afe27f3feda567967fce10215)"
+  },
+  {
+   "id": "docs_page_morluto_rea",
+   "title": "morluto/rea docs/guides/data/pcap-analysis.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/morluto_rea.md",
+   "source": "morluto/rea/docs/guides/data/pcap-analysis.md (blob 14a6b253845f33770e9a79c446638fdb13f44bb8)"
+  },
+  {
+   "id": "issue_thread_morluto_rea",
+   "title": "morluto/rea issue #1065: [Feature] Roadmap: improve MCP usability and performance under bounded resources",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/morluto_rea.md",
+   "source": "https://github.com/morluto/rea/issues/1065 (authors anonymized)"
+  },
+  {
+   "id": "changelog_affaan_m_ecc",
+   "title": "affaan-m/ECC CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/affaan_m_ecc.md",
+   "source": "affaan-m/ECC/CHANGELOG.md (blob 37b59ea843add23b899b46000c84648b18b683aa)"
+  },
+  {
+   "id": "issue_thread_affaan_m_ecc",
+   "title": "affaan-m/ECC issue #1046: [ECC 2.0] Agent orchestrator — lead agent coordinating 2-20 teammates",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/affaan_m_ecc.md",
+   "source": "https://github.com/affaan-m/ECC/issues/1046 (authors anonymized)"
+  },
+  {
+   "id": "issue_thread_avelino_awesome_go",
+   "title": "avelino/awesome-go issue #1446: Please curate this list",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/avelino_awesome_go.md",
+   "source": "https://github.com/avelino/awesome-go/issues/1446 (authors anonymized)"
+  },
+  {
+   "id": "readme_ultraworkers_claw_code",
+   "title": "ultraworkers/claw-code README",
+   "genre": "readme",
+   "path": "data/sample/readme/ultraworkers_claw_code.md",
+   "source": "https://github.com/ultraworkers/claw-code/blob/main/README.md (blob 59393fe999cd3bc5d5abdc3ac2414c12c4dc3d3d)"
+  },
+  {
+   "id": "changelog_ultraworkers_claw_code",
+   "title": "ultraworkers/claw-code CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/ultraworkers_claw_code.md",
+   "source": "ultraworkers/claw-code/CHANGELOG.md (blob 05f10eb346b23e40e07a6067370d5b51ec323b91)"
+  },
+  {
+   "id": "docs_page_ultraworkers_claw_code",
+   "title": "ultraworkers/claw-code docs/g003-boot-session-verification-map.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/ultraworkers_claw_code.md",
+   "source": "ultraworkers/claw-code/docs/g003-boot-session-verification-map.md (blob 52659ba0c89d9f1671aec0967ab5df3b356000dd)"
+  },
+  {
+   "id": "readme_nationalsecurityagency_ghidra",
+   "title": "NationalSecurityAgency/ghidra README",
+   "genre": "readme",
+   "path": "data/sample/readme/nationalsecurityagency_ghidra.md",
+   "source": "https://github.com/NationalSecurityAgency/ghidra/blob/master/README.md (blob 3f1eea7b35d8551f2433f3074f68ba736d72673f)"
+  },
+  {
+   "id": "docs_page_nationalsecurityagency_ghidra",
+   "title": "NationalSecurityAgency/ghidra Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/nationalsecurityagency_ghidra.md",
+   "source": "NationalSecurityAgency/ghidra/Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md (blob aad111ef2824bb124c1a6aeb091fcbcdfb0dfc9c)"
+  },
+  {
+   "id": "issue_thread_nationalsecurityagency_ghidra",
+   "title": "NationalSecurityAgency/ghidra issue #3049: My Issues with debugger",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/nationalsecurityagency_ghidra.md",
+   "source": "https://github.com/NationalSecurityAgency/ghidra/issues/3049 (authors anonymized)"
+  },
+  {
+   "id": "readme_tensorflow_tensorflow",
+   "title": "tensorflow/tensorflow README",
+   "genre": "readme",
+   "path": "data/sample/readme/tensorflow_tensorflow.md",
+   "source": "https://github.com/tensorflow/tensorflow/blob/master/README.md (blob 2ada91b134b2bc6daa60ca6265f1290f38a748c1)"
+  },
+  {
+   "id": "docs_page_tensorflow_tensorflow",
+   "title": "tensorflow/tensorflow third_party/xla/docs/rocm_ci.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/tensorflow_tensorflow.md",
+   "source": "tensorflow/tensorflow/third_party/xla/docs/rocm_ci.md (blob deab9e6784a77682f678307532037172fa675d4a)"
+  },
+  {
+   "id": "issue_thread_tensorflow_tensorflow",
+   "title": "tensorflow/tensorflow issue #27880: Quantization-Aware Training support in Keras",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/tensorflow_tensorflow.md",
+   "source": "https://github.com/tensorflow/tensorflow/issues/27880 (authors anonymized)"
+  },
+  {
+   "id": "issue_thread_rails_rails",
+   "title": "rails/rails issue #8832: Regression with empty nested attributes in parameters",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/rails_rails.md",
+   "source": "https://github.com/rails/rails/issues/8832 (authors anonymized)"
+  },
+  {
+   "id": "readme_ebookfoundation_free_programming_books",
+   "title": "EbookFoundation/free-programming-books README",
+   "genre": "readme",
+   "path": "data/sample/readme/ebookfoundation_free_programming_books.md",
+   "source": "https://github.com/EbookFoundation/free-programming-books/blob/main/README.md (blob 4381df60280381cac21503d7ad91ac0babf17936)"
+  },
+  {
+   "id": "docs_page_ebookfoundation_free_programming_books",
+   "title": "EbookFoundation/free-programming-books docs/CONTRIBUTING-zh.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/ebookfoundation_free_programming_books.md",
+   "source": "EbookFoundation/free-programming-books/docs/CONTRIBUTING-zh.md (blob a265754219e63a7606c6889aa9ab5eef3254514e)"
+  },
+  {
+   "id": "source_code_ebookfoundation_free_programming_books",
+   "title": "EbookFoundation/free-programming-books scripts/rtl_ltr_linter.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/ebookfoundation_free_programming_books.py",
+   "source": "EbookFoundation/free-programming-books/scripts/rtl_ltr_linter.py (blob 8c990c9717467094dbb6830021dd45e9be18efdc)"
+  },
+  {
+   "id": "issue_thread_ebookfoundation_free_programming_books",
+   "title": "EbookFoundation/free-programming-books issue #6373: volunteers",
+   "genre": "issue_thread",
+   "path": "data/sample/issue_thread/ebookfoundation_free_programming_books.md",
+   "source": "https://github.com/EbookFoundation/free-programming-books/issues/6373 (authors anonymized)"
+  },
+  {
+   "id": "changelog_react_react",
+   "title": "react/react CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/react_react.md",
+   "source": "react/react/CHANGELOG.md (blob 2898ced3eb4d91b9804637bc0131c9ff8d5d57f9)"
+  },
+  {
+   "id": "docs_page_react_react",
+   "title": "react/react compiler/docs/rust-port/rust-port-0001-babel-ast.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/react_react.md",
+   "source": "react/react/compiler/docs/rust-port/rust-port-0001-babel-ast.md (blob e2d45539be40b19085f8b48cb3374c6f1e7b5eca)"
+  },
+  {
+   "id": "readme_ollama_ollama",
+   "title": "ollama/ollama README",
+   "genre": "readme",
+   "path": "data/sample/readme/ollama_ollama.md",
+   "source": "https://github.com/ollama/ollama/blob/main/README.md (blob 2a7dd787dc04fad1536797c7a64f9c3d85fa0782)"
+  },
+  {
+   "id": "changelog_farion1231_cc_switch",
+   "title": "farion1231/cc-switch CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/farion1231_cc_switch.md",
+   "source": "farion1231/cc-switch/CHANGELOG.md (blob f7158b0f9d663d6c722da9322903898320f2f7e9)"
+  },
+  {
+   "id": "docs_page_farion1231_cc_switch",
+   "title": "farion1231/cc-switch docs/release-notes/v3.16.5-en.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/farion1231_cc_switch.md",
+   "source": "farion1231/cc-switch/docs/release-notes/v3.16.5-en.md (blob 7b14d1391a98bed0518b51a0509a3c09237bc480)"
+  },
+  {
+   "id": "docs_page_ggml_org_llama_cpp",
+   "title": "ggml-org/llama.cpp docs/backend/VirtGPU/development.md",
+   "genre": "docs_page",
+   "path": "data/sample/docs_page/ggml_org_llama_cpp.md",
+   "source": "ggml-org/llama.cpp/docs/backend/VirtGPU/development.md (blob c5c85dfb49fad2211c3a84bbd4c395c07e1a2909)"
+  },
+  {
+   "id": "readme_dietrichgebert_ponytail",
+   "title": "DietrichGebert/ponytail README",
+   "genre": "readme",
+   "path": "data/sample/readme/dietrichgebert_ponytail.md",
+   "source": "https://github.com/DietrichGebert/ponytail/blob/main/README.md (blob a7cedde0f1e3898cd498046fb2695b0989a65f52)"
+  },
+  {
+   "id": "changelog_react_react_native",
+   "title": "react/react-native CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/react_react_native.md",
+   "source": "react/react-native/CHANGELOG.md (blob 5eef9ee49190cfc67b8e49ce8064c4568884c0ed)"
+  },
+  {
+   "id": "readme_jekyll_jekyll",
+   "title": "jekyll/jekyll README",
+   "genre": "readme",
+   "path": "data/sample/readme/jekyll_jekyll.md",
+   "source": "https://github.com/jekyll/jekyll/blob/master/README.markdown (blob fe4ef808e0529942097c6fcc41f32c92a197f474)"
+  },
+  {
+   "id": "source_code_vinta_awesome_python",
+   "title": "vinta/awesome-python website/readme_parser.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/vinta_awesome_python.py",
+   "source": "vinta/awesome-python/website/readme_parser.py (blob ffcd434f4f6e791230a8e814bbf18d1c3500d147)"
+  },
+  {
+   "id": "changelog_mastodon_mastodon",
+   "title": "mastodon/mastodon CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/mastodon_mastodon.md",
+   "source": "mastodon/mastodon/CHANGELOG.md (blob 27bd93590b81c61819d6692d96c658c1f7f0c351)"
+  },
+  {
+   "id": "changelog_godotengine_godot",
+   "title": "godotengine/godot CHANGELOG.md",
+   "genre": "changelog",
+   "path": "data/sample/changelog/godotengine_godot.md",
+   "source": "godotengine/godot/CHANGELOG.md (blob 76e8dae7b76065b93a9f4757a7f4066cee0ae27b)"
+  },
+  {
+   "id": "source_code_nousresearch_hermes_agent",
+   "title": "NousResearch/hermes-agent tools/code_execution_lifecycle.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/nousresearch_hermes_agent.py",
+   "source": "NousResearch/hermes-agent/tools/code_execution_lifecycle.py (blob 18398e5eed52ba22bb535d0b8e027f339d623ea0)"
+  },
+  {
+   "id": "source_code_thealgorithms_python",
+   "title": "TheAlgorithms/Python physics/n_body_simulation.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/thealgorithms_python.py",
+   "source": "TheAlgorithms/Python/physics/n_body_simulation.py (blob 9bfb6b3c6864f8005b21a39814057319b5670814)"
+  },
+  {
+   "id": "source_code_yt_dlp_yt_dlp",
+   "title": "yt-dlp/yt-dlp yt_dlp/extractor/theplatform.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/yt_dlp_yt_dlp.py",
+   "source": "yt-dlp/yt-dlp/yt_dlp/extractor/theplatform.py (blob 0f8cdfed992c5280582b13c9cf96c0d310d62153)"
+  },
+  {
+   "id": "source_code_anthropics_skills",
+   "title": "anthropics/skills skills/pptx/scripts/office/helpers/pptx_chart.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/anthropics_skills.py",
+   "source": "anthropics/skills/skills/pptx/scripts/office/helpers/pptx_chart.py (blob 0e86aed6ed60c248001c7fa007f1ac4bb498d65f)"
+  },
+  {
+   "id": "source_code_significant_gravitas_autogpt",
+   "title": "Significant-Gravitas/AutoGPT autogpt_platform/backend/backend/data/subscription_trial_fulfillment_test.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/significant_gravitas_autogpt.py",
+   "source": "Significant-Gravitas/AutoGPT/autogpt_platform/backend/backend/data/subscription_trial_fulfillment_test.py (blob 6f28db98b0d9571b325a2556547f412c3ef7f153)"
+  },
+  {
+   "id": "source_code_huggingface_transformers",
+   "title": "huggingface/transformers src/transformers/models/kyutai_speech_to_text/feature_extraction_kyutai_speech_to_text.py",
+   "genre": "source_code",
+   "path": "data/sample/source_code/huggingface_transformers.py",
+   "source": "huggingface/transformers/src/transformers/models/kyutai_speech_to_text/feature_extraction_kyutai_speech_to_text.py (blob b472473a19e50ad8c485f3f8135ba36ae8a27dba)"
+  },
+  {
+   "id": "encyclopedia_transparency_international",
+   "title": "Transparency International",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/transparency_international.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1383349270"
+  },
+  {
+   "id": "encyclopedia_government_intervention_during_the_subprime_mortgage_crisis",
+   "title": "Government intervention during the subprime mortgage crisis",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/government_intervention_during_the_subprime_mortgage_crisis.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1386450965"
+  },
+  {
+   "id": "encyclopedia_binali_y_ld_r_m",
+   "title": "Binali Yıldırım",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/binali_y_ld_r_m.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1388334109"
+  },
+  {
+   "id": "encyclopedia_study_abroad_in_the_united_states",
+   "title": "Study abroad in the United States",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/study_abroad_in_the_united_states.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1382914149"
+  },
+  {
+   "id": "encyclopedia_number_470_fire_bell",
+   "title": "Number 470 Fire Bell",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/number_470_fire_bell.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1380849520"
+  },
+  {
+   "id": "encyclopedia_dereham",
+   "title": "Dereham",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/dereham.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1375038348"
+  },
+  {
+   "id": "encyclopedia_the_real_world_new_orleans_2010_season",
+   "title": "The Real World: New Orleans (2010 season)",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/the_real_world_new_orleans_2010_season.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1370884726"
+  },
+  {
+   "id": "encyclopedia_mariel_boatlift",
+   "title": "Mariel boatlift",
+   "genre": "encyclopedia",
+   "path": "data/sample/encyclopedia/mariel_boatlift.md",
+   "source": "https://en.wikipedia.org/w/index.php?oldid=1386928383"
+  },
+  {
+   "id": "rfc_rfc8922",
+   "title": "RFC 8922",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc8922.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc8922.txt"
+  },
+  {
+   "id": "rfc_rfc6494",
+   "title": "RFC 6494",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc6494.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc6494.txt"
+  },
+  {
+   "id": "rfc_rfc8577",
+   "title": "RFC 8577",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc8577.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc8577.txt"
+  },
+  {
+   "id": "rfc_rfc6911",
+   "title": "RFC 6911",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc6911.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc6911.txt"
+  },
+  {
+   "id": "rfc_rfc6782",
+   "title": "RFC 6782",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc6782.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc6782.txt"
+  },
+  {
+   "id": "rfc_rfc9514",
+   "title": "RFC 9514",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc9514.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc9514.txt"
+  },
+  {
+   "id": "rfc_rfc6456",
+   "title": "RFC 6456",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc6456.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc6456.txt"
+  },
+  {
+   "id": "rfc_rfc6138",
+   "title": "RFC 6138",
+   "genre": "rfc",
+   "path": "data/sample/rfc/rfc6138.txt",
+   "source": "https://www.rfc-editor.org/rfc/rfc6138.txt"
+  },
+  {
+   "id": "license_apache_2_0",
+   "title": "Apache-2.0 licence",
+   "genre": "license",
+   "path": "data/sample/license/apache_2_0.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/Apache-2.0.txt"
+  },
+  {
+   "id": "license_gpl_2_0_only",
+   "title": "GPL-2.0-only licence",
+   "genre": "license",
+   "path": "data/sample/license/gpl_2_0_only.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/GPL-2.0-only.txt"
+  },
+  {
+   "id": "license_lgpl_2_1_only",
+   "title": "LGPL-2.1-only licence",
+   "genre": "license",
+   "path": "data/sample/license/lgpl_2_1_only.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/LGPL-2.1-only.txt"
+  },
+  {
+   "id": "license_mpl_2_0",
+   "title": "MPL-2.0 licence",
+   "genre": "license",
+   "path": "data/sample/license/mpl_2_0.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/MPL-2.0.txt"
+  },
+  {
+   "id": "license_epl_2_0",
+   "title": "EPL-2.0 licence",
+   "genre": "license",
+   "path": "data/sample/license/epl_2_0.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/EPL-2.0.txt"
+  },
+  {
+   "id": "license_eupl_1_2",
+   "title": "EUPL-1.2 licence",
+   "genre": "license",
+   "path": "data/sample/license/eupl_1_2.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/EUPL-1.2.txt"
+  },
+  {
+   "id": "license_cddl_1_0",
+   "title": "CDDL-1.0 licence",
+   "genre": "license",
+   "path": "data/sample/license/cddl_1_0.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/CDDL-1.0.txt"
+  },
+  {
+   "id": "license_osl_3_0",
+   "title": "OSL-3.0 licence",
+   "genre": "license",
+   "path": "data/sample/license/osl_3_0.txt",
+   "source": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/OSL-3.0.txt"
+  }
+ ],
+ "pages": [
+  {
+   "id": "hn_generativehistory_substack_com",
+   "title": "generativehistory.substack.com",
+   "genre": "web article",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "path": "data/sample/web/hn_generativehistory_substack_com.html"
+  },
+  {
+   "id": "hn_infohawk_com",
+   "title": "infohawk.com",
+   "genre": "web article",
+   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+   "path": "data/sample/web/hn_infohawk_com.html"
+  },
+  {
+   "id": "hn_citroenet_org_uk",
+   "title": "citroenet.org.uk",
+   "genre": "web article",
+   "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
+   "path": "data/sample/web/hn_citroenet_org_uk.html"
+  },
+  {
+   "id": "hn_virtuallyfun_com",
+   "title": "virtuallyfun.com",
+   "genre": "web article",
+   "url": "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
+   "path": "data/sample/web/hn_virtuallyfun_com.html"
+  },
+  {
+   "id": "hn_cr_yp_to",
+   "title": "cr.yp.to",
+   "genre": "web article",
+   "url": "https://cr.yp.to/proofs/falseccp.html",
+   "path": "data/sample/web/hn_cr_yp_to.html"
+  },
+  {
+   "id": "hn_arstechnica_com",
+   "title": "arstechnica.com",
+   "genre": "web article",
+   "url": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
+   "path": "data/sample/web/hn_arstechnica_com.html"
+  },
+  {
+   "id": "hn_tylermw_com",
+   "title": "tylermw.com",
+   "genre": "web article",
+   "url": "https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html",
+   "path": "data/sample/web/hn_tylermw_com.html"
+  },
+  {
+   "id": "hn_oag_state_va_us",
+   "title": "oag.state.va.us",
+   "genre": "web article",
+   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+   "path": "data/sample/web/hn_oag_state_va_us.html"
+  },
+  {
+   "id": "hn_construct22_com",
+   "title": "construct22.com",
+   "genre": "web article",
+   "url": "https://construct22.com/",
+   "path": "data/sample/web/hn_construct22_com.html"
+  },
+  {
+   "id": "hn_theguardian_com",
+   "title": "theguardian.com",
+   "genre": "web article",
+   "url": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
+   "path": "data/sample/web/hn_theguardian_com.html"
+  },
+  {
+   "id": "hn_en_wikipedia_org",
+   "title": "en.wikipedia.org",
+   "genre": "web article",
+   "url": "https://en.wikipedia.org/wiki/Lydian_Chromatic_Concept_of_Tonal_Organization",
+   "path": "data/sample/web/hn_en_wikipedia_org.html"
+  },
+  {
+   "id": "hn_janlukas_blog",
+   "title": "janlukas.blog",
+   "genre": "web article",
+   "url": "https://janlukas.blog/posts/ai-self-hosting",
+   "path": "data/sample/web/hn_janlukas_blog.html"
+  },
+  {
+   "id": "hn_dansinker_com",
+   "title": "dansinker.com",
+   "genre": "web article",
+   "url": "https://dansinker.com/posts/2026-11-20-scrapheap/",
+   "path": "data/sample/web/hn_dansinker_com.html"
+  },
+  {
+   "id": "hn_spritefusion_com",
+   "title": "spritefusion.com",
+   "genre": "web article",
+   "url": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
+   "path": "data/sample/web/hn_spritefusion_com.html"
+  },
+  {
+   "id": "hn_blainehansen_me",
+   "title": "blainehansen.me",
+   "genre": "web article",
+   "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+   "path": "data/sample/web/hn_blainehansen_me.html"
+  },
+  {
+   "id": "hn_herecomesthemoon_net",
+   "title": "herecomesthemoon.net",
+   "genre": "web article",
+   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+   "path": "data/sample/web/hn_herecomesthemoon_net.html"
+  },
+  {
+   "id": "hn_runtimenotes_com",
+   "title": "runtimenotes.com",
+   "genre": "web article",
+   "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+   "path": "data/sample/web/hn_runtimenotes_com.html"
+  },
+  {
+   "id": "hn_worksinprogress_co",
+   "title": "worksinprogress.co",
+   "genre": "web article",
+   "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
+   "path": "data/sample/web/hn_worksinprogress_co.html"
+  },
+  {
+   "id": "hn_webosarchive_org",
+   "title": "webosarchive.org",
+   "genre": "web article",
+   "url": "https://www.webosarchive.org/pivot/2026/11/27/the-story-so-far/",
+   "path": "data/sample/web/hn_webosarchive_org.html"
+  },
+  {
+   "id": "hn_krebsonsecurity_com",
+   "title": "krebsonsecurity.com",
+   "genre": "web article",
+   "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+   "path": "data/sample/web/hn_krebsonsecurity_com.html"
+  },
+  {
+   "id": "hn_eff_org",
+   "title": "eff.org",
+   "genre": "web article",
+   "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
+   "path": "data/sample/web/hn_eff_org.html"
+  },
+  {
+   "id": "hn_tracingwoodgrains_com",
+   "title": "tracingwoodgrains.com",
+   "genre": "web article",
+   "url": "https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude",
+   "path": "data/sample/web/hn_tracingwoodgrains_com.html"
+  },
+  {
+   "id": "hn_blog_ktz_me",
+   "title": "blog.ktz.me",
+   "genre": "web article",
+   "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+   "path": "data/sample/web/hn_blog_ktz_me.html"
+  },
+  {
+   "id": "hn_emergent_sh",
+   "title": "emergent.sh",
+   "genre": "web article",
+   "url": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams",
+   "path": "data/sample/web/hn_emergent_sh.html"
+  },
+  {
+   "id": "hn_techstackups_com",
+   "title": "techstackups.com",
+   "genre": "web article",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "path": "data/sample/web/hn_techstackups_com.html"
+  },
+  {
+   "id": "hn_lia_mg",
+   "title": "lia.mg",
+   "genre": "web article",
+   "url": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
+   "path": "data/sample/web/hn_lia_mg.html"
+  },
+  {
+   "id": "hn_buynothingday_co_uk",
+   "title": "buynothingday.co.uk",
+   "genre": "web article",
+   "url": "https://www.buynothingday.co.uk/",
+   "path": "data/sample/web/hn_buynothingday_co_uk.html"
+  },
+  {
+   "id": "hn_blog_terraformindustries_com",
+   "title": "blog.terraformindustries.com",
+   "genre": "web article",
+   "url": "https://blog.terraformindustries.com/2026/11/24/terraform-industries-activates-muroc-desert-test-site/",
+   "path": "data/sample/web/hn_blog_terraformindustries_com.html"
+  },
+  {
+   "id": "hn_chrhenning_com",
+   "title": "chrhenning.com",
+   "genre": "web article",
+   "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
+   "path": "data/sample/web/hn_chrhenning_com.html"
+  },
+  {
+   "id": "hn_blog_pimalaya_org",
+   "title": "blog.pimalaya.org",
+   "genre": "web article",
+   "url": "https://blog.pimalaya.org/pimalaya-goes-stable/",
+   "path": "data/sample/web/hn_blog_pimalaya_org.html"
+  },
+  {
+   "id": "wiki_november_11_1943_parade_in_oyonnax",
+   "title": "November 11, 1943 parade in Oyonnax - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=78940974",
+   "path": "data/sample/web/wiki_november_11_1943_parade_in_oyonnax.html"
+  },
+  {
+   "id": "wiki_mike_harcourt",
+   "title": "Mike Harcourt - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=212676",
+   "path": "data/sample/web/wiki_mike_harcourt.html"
+  },
+  {
+   "id": "wiki_molle",
+   "title": "MOLLE - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=810917",
+   "path": "data/sample/web/wiki_molle.html"
+  },
+  {
+   "id": "wiki_north_carolina_tar_heels_baseball_statistical_leaders",
+   "title": "North Carolina Tar Heels baseball statistical leaders - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=80440459",
+   "path": "data/sample/web/wiki_north_carolina_tar_heels_baseball_statistical_leaders.html"
+  },
+  {
+   "id": "wiki_2008_uefa_women_s_under_17_championship",
+   "title": "2008 UEFA Women's Under-17 Championship - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=27832162",
+   "path": "data/sample/web/wiki_2008_uefa_women_s_under_17_championship.html"
+  },
+  {
+   "id": "wiki_2016_17_as_saint_tienne_season",
+   "title": "2016–17 AS Saint-Étienne season - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=51420792",
+   "path": "data/sample/web/wiki_2016_17_as_saint_tienne_season.html"
+  },
+  {
+   "id": "wiki_2017_18_uefa_champions_league_knockout_phase",
+   "title": "2017–18 UEFA Champions League knockout phase - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=54326297",
+   "path": "data/sample/web/wiki_2017_18_uefa_champions_league_knockout_phase.html"
+  },
+  {
+   "id": "wiki_370th_infantry_regiment",
+   "title": "370th Infantry Regiment - Wikipedia",
+   "genre": "encyclopedia page",
+   "url": "https://en.wikipedia.org/w/index.php?curid=31458600",
+   "path": "data/sample/web/wiki_370th_infantry_regiment.html"
+  }
+ ]
+}

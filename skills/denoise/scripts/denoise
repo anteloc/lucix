@@ -1,0 +1,12 @@
+#!/bin/sh
+# Run the denoise tool (the repo's main.py) from any directory, with the repo's own environment (uv).
+# Relative SOURCE paths stay relative to the caller's directory. Same arguments as main.py; --mcp serves MCP.
+# The repo is found from this script's real location (symlinked installs work); set DENOISE_REPO if the
+# skill folder was copied elsewhere.
+repo="${DENOISE_REPO:-$(cd "$(dirname "$(realpath "$0")")/../../.." && pwd)}"
+if [ ! -f "$repo/main.py" ]; then
+    echo "denoise: no main.py in $repo; set DENOISE_REPO to the tool's repository" >&2
+    exit 1
+fi
+unset VIRTUAL_ENV  # another project's active venv must not replace the repo's own
+exec uv run --quiet --project "$repo" "$repo/main.py" "$@"

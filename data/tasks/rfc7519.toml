@@ -1,0 +1,29 @@
+# Gold set for data/corpus/rfc7519.txt (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+# Chunks are size-based parts of the plain-text RFC, so a section can start mid-part; both parts count.
+# The table of contents (parts 03-05) and the IANA registry listings (parts 25-28) are passing mentions.
+
+[[tasks]]
+id = "registered_claims"
+text = "Which registered claim names does JWT define, and what does each one mean?"
+gold = ["part 14", "part 15"]
+
+[[tasks]]
+id = "exp_leeway"
+text = "How must a recipient process the \"exp\" claim, and is some clock skew allowed?"
+gold = ["part 15"]
+
+[[tasks]]
+id = "validate"
+text = "List the steps a recipient must follow to validate a JWT."
+gold = ["part 20", "part 21"]
+
+[[tasks]]
+id = "security"
+text = "What security considerations does the spec raise about trusting a JWT's contents and ordering signing and encryption?"
+gold = ["part 28", "part 29"]
+
+[[tasks]]
+id = "absent_refresh"
+text = "How should a client refresh an expired JWT using a refresh token?"
+gold = []

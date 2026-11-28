@@ -1,0 +1,2725 @@
+{
+ "squad_Normans": [
+  {
+   "id": "u0",
+   "text": "What language replaced the Gallo-Romance language?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What did maternal Old Norse traditions merge with?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What was one of the Norman's major imports?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What name comes from the English words Normans/Normanz?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What culture did the Normans combine with in Ireland?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What was the Norman religion?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Who did Edward make archbishop of Canterbury?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Who was the Normans' main enemy in Italy, the Byzantine Empire and Armenia?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What was the name of Bohemond's nephew?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "When was the Latin version of the word Norman first recorded?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What is the original meaning of the word Norman?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What kind of arches does Norman architecture have?",
+   "gold": [
+    "part 12"
+   ]
+  }
+ ],
+ "squad_Computational_complexity_theory": [
+  {
+   "id": "u0",
+   "text": "What is not commonly believed to be the value relationship between P and co-NP?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What is the term for the set of all unconnected graphs related to this decision problem?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What are many complexity classes not defined by?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "How is one way that one should not view non-determinism?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "By how many kilometers does the traveling salesman problem seek to classify a route between the 15 largest cities in Germany?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What is the expression used to denote a worst case complexity as expressed by time taken?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What are two complexity classes between L and P?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "If P = NP is unsolved, and reduction is applied to a known NP-complete problem vis a vis Π2 to  Π1, what conclusion can be drawn for Π1?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "In the most basic sense what did a Turing machine emulate?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What is the unproven assumption generally ascribed to the value of complexity classes?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "In the effort of maintaining a level of abstraction, what choice is typically left independent?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What theoretical device is attributed to Alan Turing?",
+   "gold": [
+    "part 12"
+   ]
+  }
+ ],
+ "squad_Southern_California": [
+  {
+   "id": "u0",
+   "text": "What was developed in 1980?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What consists of eight Combined Statistical Areas?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What locations are headquartered at the California University at Irvine?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What ocean has large and small interior valleys?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What industry has managed to survive major military spending cutbacks?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What resource is the economy of southern California depedent on?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What magnitude was the 1994 Northridge earthquake?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What are Los Angeles, Orange, San Diego, San Bernardino and Riverside?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "How many lines does the commuter rail system have?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Other than the desert city why do many locals and tourists frequent southern California?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Other than the 1980s, in which decade did most of San Bernardino and Riverside Counties develop?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "At which level of education is this sport becoming more popular?",
+   "gold": [
+    "part 09"
+   ]
+  }
+ ],
+ "squad_Sky_United_Kingdom_": [
+  {
+   "id": "u0",
+   "text": "What company has veto over the presence of channels on their EPG?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What does a receiver have to be equipped with to view unencrypted content?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Who reported that 17,000 customers received the service due to failed deliveries?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "When did Microsoft decide to appeal the ruling?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What kind of company is Sky UK Limited?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What replaced the Sky+Box?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What did the benefits agency think sports channels on a TV bill meant?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What is the name of the United Kingdom operation for BSkyB?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "When did Setanta Sports say it would launch as a subscription service?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What did Virgin Media claim BSkyB did that resulted Virgin not carrying the channels anymore?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Who was given the highlights of most of the matches?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "When did BSkyB discontinue the Sky+ Box?",
+   "gold": [
+    "part 02"
+   ]
+  }
+ ],
+ "squad_Victoria_Australia_": [
+  {
+   "id": "u0",
+   "text": "What operator is in mainland Australia?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "When will Ford start building electric cars?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "How many miners died from racism violence in 1854?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "Compared to other American cities, what is the size of Melbourne?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "How high is Victoria's Mount Bogong?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "How many Victorians are Catholic?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How many farms are there in Victoria?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What are public schools in Victoria?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What is the highest peak in Victoria?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "How many seats does Victoria have in the Senate?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "How many Victorians are Buddhist?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Where is the coldest section of Victoria?",
+   "gold": [
+    "part 05"
+   ]
+  }
+ ],
+ "squad_Huguenot": [
+  {
+   "id": "u0",
+   "text": "In what year did John Calvin become a Protestant?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What was one of the nationalities that the Huguenots established diplomatic contacts with?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "In what year did Louis XIV start to bribe Protestants to convert to Catholicism?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "How many French Huguenots eventually moved to Missouri from Manakin Town?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What Huguenot area is designated as a historical landmark?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What present day county is New Rochelle in?",
+   "gold": [
+    "part 17"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "About how many Walloons and Huguenots emigrated to England and Ireland in this era?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Where in South Carolina did Huguenot nobility settle?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What was the name of du Pont's gunpowder operation?",
+   "gold": [
+    "part 17"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What was the Dutch leader's religious affiliation?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What was the name of the Florida Huguenot colony?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Which successor to Henry resumed persecution of the Huguenots?",
+   "gold": [
+    "part 05"
+   ]
+  }
+ ],
+ "squad_Steam_engine": [
+  {
+   "id": "u0",
+   "text": "What was the name of Watt's boss?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "How many horsepower was Newcomen's engine?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What is the typical working fluid in a vapor turbine?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "In what part of the 19th century where generators introduced? ",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "After what year was compounding frequently used in marine engines?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Who described a steam turbine in 1629?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What was the name of the locomotive that debuted in 1808?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What mechanism moves coal from a bunker to the firebox?",
+   "gold": [
+    "part 16"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Along with wear, what development makes it difficult to seal the rotors in an engine that lacks pistons?",
+   "gold": [
+    "part 14"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Where did the world's first railway journey terminate?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What is another term for excessive compression?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What was the first true engine that was commercially successful?",
+   "gold": [
+    "part 01"
+   ]
+  }
+ ],
+ "squad_Oxygen": [
+  {
+   "id": "u0",
+   "text": "Who built on Philo of Pneumatica's work?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What does the Earth have a higher proportion of oxygen-16 than?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "How will steel pipes allow combustion to proceed?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What did Joseph Priestley's August 4, 1774 experiment focus on?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "How is oxygen ranked as abundant in the universe?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "On what scale would scientists show measurements of vegetation?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "While producing oxygen, what gas does a zeolite sieve absorb?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "From where would scientists like measure vegetation radiance?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Besides combustion, for what other action did Mayow show nitroaereus responsible?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What does oxygen cause to form on metals?",
+   "gold": [
+    "part 14"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What does increased oxygen concentrations in the patient's lungs displace?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What percentage of oxygen is usually supplied by a medical mask?",
+   "gold": [
+    "part 16"
+   ]
+  }
+ ],
+ "squad_1973_oil_crisis": [
+  {
+   "id": "u0",
+   "text": "How much oil did Nixon give to states in 1974?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What happened in the UK if you used more than your ration of electricity?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What happened to Bretton Woods income due to prices not being in sync with the market?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What did oil price increases force GM, Ford and Chrysler to do?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Mazda, Mitsubishi and Isuzu joined partnership with which American car company?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Which country's cars became more highly sought after as they were more fuel efficient?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "When did the United States withdraw from the Bretton Woods Accord?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Which country is the most dependent on Arab oil?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Why are newly discovered oil sold at a higher price?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Which problem consists of both  inflationary and deflationary impacts?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What is one of the reason that US production has been held responsible for recessions and lower economic growth?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Harold WInston's supported which country's during its six day war?",
+   "gold": [
+    "part 04"
+   ]
+  }
+ ],
+ "squad_European_Union_law": [
+  {
+   "id": "u0",
+   "text": "What meets every 3 months?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Who does not have the power to initiate legislation within the European Union?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What was not the aim of the TFEU article 34 law?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "Which artictle does not state that the member states' rights to deliver public services may not be obstructed?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What are the main sources of primary law?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "In which case did the Court of Justice hold that requiring Italian lawyers to comply with maximum tariffs unless there was an agreement with a client was not a restriction?",
+   "gold": [
+    "part 34"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How much money was Francovich allowed to claim from the Italian goverment in damages?",
+   "gold": [
+    "part 18"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "How long is one term for an elected president of the CJEU?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Who sets the agenda for the EU's work?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Which country refused to content to changes in the Treaty of Lisbon 2007?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Which authority figure is designated to schedule and set the work of the EU?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Which entity developed the principles of European Union Law?",
+   "gold": [
+    "part 18"
+   ]
+  }
+ ],
+ "squad_Amazon_rainforest": [
+  {
+   "id": "u0",
+   "text": "Terra preta is distributor over a small area of what?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "How much dust is blown into the sonar every year",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Simulation of what is consistent across different models?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What is the name of the book edited by archaeologist Betty Meggers?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What percentage of the land cleared in the Amazon is used for growing livestock?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Which archaeologist proposed the idea that the Amazon rainforest couldn't sustain large populations? ",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How many square kilometres of the Amazon forest was lost by 1991?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Which name is also used to describe the Amazon rainforest in English?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "The development of Terra Preta allowed for what to happen in the Amazon Forest?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What type of soil is considered a product of soil management by indigenous peoples in the Amazon Forest?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What rainforest covers the majority of the Amazon basin in South America?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "The Amazon region is home to how many species of insect?",
+   "gold": [
+    "part 04"
+   ]
+  }
+ ],
+ "squad_Ctenophora": [
+  {
+   "id": "u0",
+   "text": "What is another name for the sheath the mouth can be withdrawn to?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "How are most cilia when moving through the water?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What do sponges use their colloblasts to catch?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What areas do copepods like to live?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What is a ctenophora?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What do current ctenophores have that fossils found did not have?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How many types of movements do euplokamis tentilla have?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What do photocytes produce?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Which group has young that are born with no tentacles and a large mouth?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What is a statocyst?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What does the internal cavity contain?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What does the ctenophora use to swim?",
+   "gold": [
+    "part 01"
+   ]
+  }
+ ],
+ "squad_Fresno_California": [
+  {
+   "id": "u0",
+   "text": "What divides Downtown Fresno?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "When was the landmark water tower built?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "How many same-sex partnerships without kids were there?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "How many unmarried opposite-sex partnerships had kids?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "How many homes did the Alta Vista Tract have five years after Billings & Meyering acquired it?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Which is one of the park features located in North Fresno?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "After reopening, where will the art pieces be located after restoration?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What is the most snow Fresno has ever had?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What was the pedestrian mall renamed?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Does the residential architecture of the Tower District compare or contrast with other part of Fresno?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "During what period did downtown Fresno thrive?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Who recorded \"Walking in Fresno?\"",
+   "gold": [
+    "part 02"
+   ]
+  }
+ ],
+ "squad_Packet_switching": [
+  {
+   "id": "u0",
+   "text": "When was Michigan Network Inc. formed by Michigan's public universities?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What does the address information negotiate?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "How were high speed connections maintained and who were they monitored by? ",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What organization did Paul Baran work with in the United Kingdom?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "The 4 sales and service centers are viewed as ",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What did the network install in 1999",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What was AUSTPAC",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What happens to the packet at the destination",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "WHat did foreign clones of DATAPAC allow for ",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "How are the packets routed ",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What use was suggested for the system ",
+   "gold": [
+    "part 02"
+   ]
+  }
+ ],
+ "squad_Black_Death": [
+  {
+   "id": "u0",
+   "text": "Scandinavia started calling the plague the Black Death in what year?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "In what country is Marseille?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What was the Justinian plague epidemic called?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What is the term for a disease that is not commonly present?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Who challenged the plague theory first?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "When did the world's population finally recover from the black death?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What did historians do in the absence of census figures?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What is the mortality rate of the modern bubonic plague?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What did Biraben say about the plague in Europe?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What did Gasquet's book blame the plague on?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Where did the residents of Antioch flee to?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "When did the plague return to Europe?",
+   "gold": [
+    "part 10"
+   ]
+  }
+ ],
+ "squad_Geology": [
+  {
+   "id": "u0",
+   "text": "What area in northwestern Canada has almost-undeformed stacks of sedimentary rock?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What is involved in sea current coupling?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Research regarding metamorphic processes helps explain what about pressure?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What are found in fossils?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What is petrology?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "In what year did William Maclure begin the process of creating the first geological map of the U.S.?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What is another word for the Earth's upper mantle?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "How else can petrologists understand the pressures at which different mineral phases appear?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Finding what helps to determine if a fault is a normal fault or a thrust fault? ",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Who dates rocks, precisely, within the stratigraphic section?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What is another word for long, planar igneous intrusions?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What types of scientists looks for signs of magnetic reversals in igneous rocks within the drill cores?",
+   "gold": [
+    "part 08"
+   ]
+  }
+ ],
+ "squad_Pharmacy": [
+  {
+   "id": "u0",
+   "text": "What states are pharmacist clinicians given no prescriptive and diagnostic authority?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Who are FDA laws against importing medications not aimed at?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Who do no jurisdictions say can give scheduled drugs to the public?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What else was avoided by pharmas?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Where are many hospital pharmacies located?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Has there ever been anyone charged with importing drugs from Canada for personal medicinal use?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How are pharmacists regulated in most jurisdictions?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What types of responsibilities might a pharmacy technician have?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What is the estimate of how many physicians give out drugs on their own?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "How fast is pharmacy informatics growing?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What is one example of what a clinical pharmacist's duties entail?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Whose needs will the growth in pharmacy informatics meet?",
+   "gold": [
+    "part 07"
+   ]
+  }
+ ],
+ "squad_Civil_disobedience": [
+  {
+   "id": "u0",
+   "text": "What does direct civil disobedience do to the law that isn't being protested?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What did Ghandi think that using your conscience accomplished?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "A constitutional impasse pertains to how a citizen relates to the state and what?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What do anarchists feel they must accept as a consequence of their actions in breaking the law?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What type of actions are taken sometimes in civil disobedience?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Who claims that public companies can also be part of civil disobedience?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What reason is given that you should also protest public companies?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Who is the final judge of right and wrong?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What dictionary contains a non- violent definition?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What do some theories claim about civil disobedience?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Civil disobedience can occur when people speak about a certain topic that is deemed as?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Why is it preferred that civil disobedience is non violent?",
+   "gold": [
+    "part 04"
+   ]
+  }
+ ],
+ "squad_Construction": [
+  {
+   "id": "u0",
+   "text": "What helps the interior designers during integration?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What do new homes comprise the majority of?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What is Janjaap Ruijssenaar going to build in 2013?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What describes when a builder doesn't ask for adequate safeguards?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What is a complex net of contracts and other legal obligations?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What is Engineering News-Record?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What financial issue is notoriously prevalent in the construction field?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Cost overruns with government projects have occurred when the contractor did what?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What is essential for the successful execution of a project?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Who may seek changes or exemptions in the law that governs the land where the building will be built?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "The presence of who is highly likely even in small projects?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "How much revenue is private?",
+   "gold": [
+    "part 07"
+   ]
+  }
+ ],
+ "squad_Private_school": [
+  {
+   "id": "u0",
+   "text": "As of 1970, how many private schools were in New Zealand?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What kind of education is offered in public schools in Australia?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What happened to schools after Chinese independence in 1957?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What type of school is becoming less common in Scotland?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Who attends Loreto Normanhurst?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "At A-level, what percentage of British students attend fee-paying schools?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "In what year was the South African Schools Act passed?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What article of the Grundgesetz grants the right to make private schools?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What denomination is associated with Saint Kentigern College?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "In what city is Rangi Ruru Girls' School?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What denomination operates St Joseph's College?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What denomination is the Diocesan School for Girls in Auckland affiliated with?",
+   "gold": [
+    "part 06"
+   ]
+  }
+ ],
+ "squad_Harvard_University": [
+  {
+   "id": "u0",
+   "text": "How many miles will a person walk when they cross the John W. Weeks Bridge?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Who was President of Radcliffe from 1869-1909?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "How many cardio rooms are at the Lavietes Pavillion?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What river is located near Cornell University?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What is Harvard's total financial aid reserves?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "How far from the Yard is the Quad located?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "In what year did Harvard end its early admission program?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "How many academic units make up the school?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What South African Vice Consul did Harvard students blockade the speech of? ",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What prestigious legal scholars are faculty members at Harvard?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "In what year was the school formed?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "According to the Princeton Review where has Harvard ranked as a \"Dream College\" in 2013",
+   "gold": [
+    "part 09"
+   ]
+  }
+ ],
+ "squad_Jacksonville_Florida": [
+  {
+   "id": "u0",
+   "text": "When did the French construct Kings Road?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What military branch does much of Jacksonville's Arab population have ties to?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What town charter was approved in 1821?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What slowed the spread of the Jacksonville fire in 1901?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Who gained control of Florida after the conclusion of the Revolutionary War?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "After what event did the Spanish concede Florida to Britain?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "In the wake of the Jacksonville fire, what did the Florida Governor do?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Which US President visited Jacksonville in 1888?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What is the scale used to measure the strength of hurricanes called?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What drew would-be Jacksonville tourists to other Florida destinations?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What distinction does the Bank of America Tower hold?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What was the name of the storm that hit Jacksonville in May of 2012?",
+   "gold": [
+    "part 08"
+   ]
+  }
+ ],
+ "squad_Economic_inequality": [
+  {
+   "id": "u0",
+   "text": "What doesn't the capabilities approach look at poverty as a form of?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What publication printed that the wealthiest 1% have more money than those in the bottom 99%?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "How much support is there for the UN approach to economic development?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What has been the main reason for the shift to the view that income inequality helps growth?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "When there are many workers competing for a few jobs its considered as what?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Who concluded that the rising income inequality gap was not getting better?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What is distribution of income from labor due to the differences of?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What scale does trade liberalization shift economic inequality from?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What do capitalist firms substitute equipment for in a Marxian analysis?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What does Rajan feel has created deep financial fault lines?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What can be considered as a function of market price of skill?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What is a lower rate of social goods an effect of?",
+   "gold": [
+    "part 08"
+   ]
+  }
+ ],
+ "squad_University_of_Chicago": [
+  {
+   "id": "u0",
+   "text": "It was outlined that who's donations could only be used for buildings?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Who was the vice president in 1962?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "The College grants Bachelor of Science/Arts degrees in 50 minors and how many majors?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "Why was the Kleitman-Aserinsky experiment conducted?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What is the name of the country's longest continuously running student film society?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "The Mitchell Tower is designed to look like what Oxford tower?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How many fraternities form the University of Chicago Interfraternity Council?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What American actor is also a university graduate?",
+   "gold": [
+    "part 15"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What Shakespeare scholar is currently on the university's faculty?",
+   "gold": [
+    "part 17"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What is the name of the university's core curriculum?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "How man volumes does the The University of Chicago Library system hold?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Who donated property to the University of Chicago?",
+   "gold": [
+    "part 02"
+   ]
+  }
+ ],
+ "squad_Yuan_dynasty": [
+  {
+   "id": "u0",
+   "text": " Where did Mongke Khan defend the Song dynasty?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Which part of Japan had people ranked lower in the class system?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": " What did Mote think the Yuan class system didn't represent?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": " When had the Eight Ministries existed?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What religions did Tugh Temur follow?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What does 'Pax Mongolica' mean?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Where did Kublai build his administration's strength?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What Mongolian system did Kublai's government compromise with?",
+   "gold": [
+    "part 24"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "When did Tugh Temur found his academy?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Who was Kaidu's grandfather?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "When did Kublai move the Mongol capital?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Who was Ayurbarwada's son?",
+   "gold": [
+    "part 11"
+   ]
+  }
+ ],
+ "squad_Immune_system": [
+  {
+   "id": "u0",
+   "text": "What are the least powerful anti-inflammatory drugs?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What is not used by any form of invertebrate?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What substances do healthy cells produce?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What is a one class of self molecule?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Lots of tumor cells have fewer of what type of molecule on their surface?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Hormones released during sleep support the interaction of T-cells and what species?",
+   "gold": [
+    "part 19"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What kind of amino acids are overrepresented in epitope regions?",
+   "gold": [
+    "part 18"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What are three kinds of phagocytes?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Antibodies transported from the mother to an infant via the placenta is an example of what type of short-lived immunity?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Bacteria often secrete what kind of proteins to ingest a physical barrier?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What causes the symptoms of inflammation?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What is a protein that is closely intertwined with circadian rhythms?",
+   "gold": [
+    "part 10"
+   ]
+  }
+ ],
+ "squad_Intergovernmental_Panel_on_Climate_Change": [
+  {
+   "id": "u0",
+   "text": "Who was given a projection included in the final summary?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Which council's investigation found no statistical failings?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Who was the author of the fourth assessment report?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "In which area was the 1995 report based?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What does the UN want to stabilize?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What is the scenario called in which we don't change our greenhouse gas creation practices?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "How was it suggested that the IPCC avoid political problems?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Where did Singer hold a press conference in May 2000?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "When was the Special Report on Renewable Energy Sources and Climate Change Mitigation (SRREN) issued?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What was Robert Watson's role in the IPCC?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What does the WG I Summary for Policymakers report say human activities are doing to greenhouse gases?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What did the IPCC apologize for?",
+   "gold": [
+    "part 04"
+   ]
+  }
+ ],
+ "squad_Prime_number": [
+  {
+   "id": "u0",
+   "text": "Under what condition is an element a general xy?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Of what form is the infinite amount of positives that comprise the special cases of Schinzel's hypothesis?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Who included 1 as the first prime number in the mid 20th century?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What is one function that prime numbers have that 15 does not?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "Messiaen says that composition with prime numbers was inspired by what?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "How many divisions are required to verify the primality of the number 37?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What type of prime distribution is characterized about x/log x of numbers less than x?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "How many prime numbers exist?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Besides public key cryptography, what is another application for prime numbers?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Which conjecture holds that every even integer n greater than 2 can be expressed as a sum of two primes?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What principle highlights the significance of primes in number theory",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What is another piece created by Olivier Messiaen?",
+   "gold": [
+    "part 12"
+   ]
+  }
+ ],
+ "squad_Rhine": [
+  {
+   "id": "u0",
+   "text": "During what ages were the Limes Germanicus built?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "How long is Austria?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "In what year was the Old Rhine Bridge shortened?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "Where does Lake Constance emerge from?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What happened with the ground water level with the Rhine straightening program?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "When the Rhine emerges from Lake Constance which way does it flow?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What mountainous region is Lake Constance by?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "When was the Rhine fully within the Holy Roman Empire?",
+   "gold": [
+    "part 15"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Who threw gold into the Rhine, according to legend?",
+   "gold": [
+    "part 14"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "When did embankment of the major Rhine distributaries take palce?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "How much of the lake connecting with the Rhine can you see from the German islands?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Where does the Nederrijn change it's name?",
+   "gold": [
+    "part 07"
+   ]
+  }
+ ],
+ "squad_Scottish_Parliament": [
+  {
+   "id": "u0",
+   "text": "What meetings are closed to the public?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "The parties that hold the minority of seats in Parliament form what?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Under the Scotland Act 1988, ordinary general elections are held when?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What parliament has no power to legislate in any areas?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What do the former Midlothian County Buildings face?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "Who contributes to Members Business in addition to the proposer?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Who decides who gets to address the members of Parliament to share their thoughts on issues of faith?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Other than Scotland's Chief Law Officer, from whence are most ministers drawn from amongst?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What is set aside for question periods in the debating chamber?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What net loss did the Conservatives suffer?",
+   "gold": [
+    "part 14"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "What time do the MSPs normally decide on the motions and amendments from that day?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Who normally instructs members how to vote?",
+   "gold": [
+    "part 07"
+   ]
+  }
+ ],
+ "squad_Islamism": [
+  {
+   "id": "u0",
+   "text": "What type of role that Islamism seeks makes it not a controversial concept?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": " What relationship with Israel is Sadat against?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "What are incompetent government's commitment to social justice not limited to?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "The Muslim Brotherhood's competence does not compare against what type of local governments?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What had Bhutto planned on banning within six months, before he was overthrown?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What do progressive moderates of Islam seek to separate?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What type of revolution did Maududi advocate?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "When did the so called gentlemen's agreement between Sadat and the Islamists break down?",
+   "gold": [
+    "part 03"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "When Iqbal promoted ideas of greater Islamic political unity, what did he encourage ending?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "For many years, what was the Brotherhood described as?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Whose ideas became increasingly radical during his imprisonment? ",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "By what method did Maududi want to change the hearts and minds of individuals?",
+   "gold": [
+    "part 05"
+   ]
+  }
+ ],
+ "squad_Imperialism": [
+  {
+   "id": "u0",
+   "text": "Which country had trading posts in India after Britain?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": " What was used by the North to justify control over western territories?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "Which region did not invent the machine gun?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": " The Asante and Lunda Empires were not in which region?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "what do conquering people pass down to native populations?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "The Asante and Lunda Empires were in which region?",
+   "gold": [
+    "part 06"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Imperialism is responsible for the rapid spread of what?",
+   "gold": [
+    "part 01"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "What was a similar view about the Asian continent called?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What was the name of the imperialistic policy in China?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Who thought the world could be split into climatic zones?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "Most imperialism was carried out using which method of transport?",
+   "gold": [
+    "part 02"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Who did the Ottoman empire ally with in WW I?",
+   "gold": [
+    "part 19"
+   ]
+  }
+ ],
+ "squad_Warsaw": [
+  {
+   "id": "u0",
+   "text": "Where did one of Oppman's daughters decide she wanted to hang out and stay?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "The Paris Palace had been an exceptional example of what type of architecture?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "When was a zoological garden established in the Powsin Park?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "What brought Warsaw's stock exchange to a new high?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What car is licensed by the FSO Car Factory and built in Egypt?",
+   "gold": [
+    "part 17"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What formation has an asymmetrical pattern of different terraces?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What is the Bielany Forest the last remnant of?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "When was Warsaw completely razed to the ground by bombing raids?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What plateau has groups of clay pits?",
+   "gold": [
+    "part 08"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What is polish for \"mermaid\"?",
+   "gold": [
+    "part 21"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "When did building activity occur on St. Kazimierz Church?",
+   "gold": [
+    "part 09"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What suffered considerably for Warsaw when it had an Eastern Bloc economy?",
+   "gold": [
+    "part 18"
+   ]
+  }
+ ],
+ "squad_French_and_Indian_War": [
+  {
+   "id": "u0",
+   "text": "What tribes weren't in Father Le Loutre's War?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "Where wasn't Shirley planning an expedition?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "On what lake did troops attack fort william henry in summer?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "Who did Shirley not leave at Oswego?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "On what lake did troops attack fort willima henry in winter?",
+   "gold": [
+    "part 14"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What did the loss mean to France?",
+   "gold": [
+    "part 18"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "In what meeting did Shirley lay out plans for 1756?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Who won the battle of Lake George?",
+   "gold": [
+    "part 11"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "In between French and British, what groups controlled land?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "Who took command of French in spring of 1753?",
+   "gold": [
+    "part 07"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "How many troops were defeated for British in BAttle of Carillon?",
+   "gold": [
+    "part 15"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "Where did Marin build first fort?",
+   "gold": [
+    "part 07"
+   ]
+  }
+ ],
+ "squad_Force": [
+  {
+   "id": "u0",
+   "text": "An object suspended on a horizontal spring scale experiences the force of what?",
+   "gold": []
+  },
+  {
+   "id": "u1",
+   "text": "What are classified as \"vintage quantities\"?",
+   "gold": []
+  },
+  {
+   "id": "u2",
+   "text": "In the 19th century, the development of quantum mechanics led to what?",
+   "gold": []
+  },
+  {
+   "id": "u3",
+   "text": "When is the correlation occasionally negative?",
+   "gold": []
+  },
+  {
+   "id": "a0",
+   "text": "What describes the proportionality of acceleration to force and mass?",
+   "gold": [
+    "part 04"
+   ]
+  },
+  {
+   "id": "a1",
+   "text": "What space-time path is seen as a curved line in space?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "What is used to quantify the intuitive undestanding of forces?",
+   "gold": [
+    "part 05"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "Who first showed that Newton's Theory of Gravity was not as correct as another theory?",
+   "gold": [
+    "part 13"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "What is more fundamental than force in quanton field theory?",
+   "gold": [
+    "part 10"
+   ]
+  },
+  {
+   "id": "a5",
+   "text": "What is included along with gravitational acceration, and mass of the Earth in a formula about rotation about the Earth?",
+   "gold": [
+    "part 12"
+   ]
+  },
+  {
+   "id": "a6",
+   "text": "How many times less is the strenght of the weak field compared to the strong?",
+   "gold": [
+    "part 15"
+   ]
+  },
+  {
+   "id": "a7",
+   "text": "What is a very seldom used unit of mass in the metric system?",
+   "gold": [
+    "part 18"
+   ]
+  }
+ ]
+}

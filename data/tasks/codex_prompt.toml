@@ -1,0 +1,29 @@
+# Gold set for data/corpus/codex_prompt.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml: gold = sections whose main topic is the task, or that hold required
+# facts no other section states; passing mentions are not gold. The last task is absent (gold = []).
+# The agent here is the coding agent itself, looking up the instruction it needs right now.
+
+[[tasks]]
+id = "file_refs"
+text = "How should I format file references and paths in my final answer?"
+gold = ["Final answer structure and style guidelines"]
+
+[[tasks]]
+id = "edit_files"
+text = "Which tool do I use to edit files, and what is its patch format?"
+gold = ["apply_patch"]
+
+[[tasks]]
+id = "planning"
+text = "When should I use the plan tool, and what makes a good plan?"
+gold = ["Planning", "Examples", "`update_plan`"]
+
+[[tasks]]
+id = "agents_md"
+text = "The repository has several AGENTS.md files with conflicting instructions. Which ones apply and which take precedence?"
+gold = ["AGENTS.md spec"]
+
+[[tasks]]
+id = "absent_web"
+text = "How do I search the web or fetch the contents of a URL?"
+gold = []

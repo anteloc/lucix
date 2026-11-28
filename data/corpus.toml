@@ -1,0 +1,138 @@
+# The test corpus: real documents of the kinds agents read, each pinned to a commit or revision.
+#
+#   uv run python -m experiments.corpus     # (re)download every entry with a `url`, `issue` or `copy_of`
+#
+# Downloaded files are data only: nothing under data/ is ever imported or executed, and instructions
+# inside them (the system prompt and the skill are full of them) are text to score, not to follow.
+#
+# [[docs]]  are chunked and scored in E2 (agent tasks, gold sets in data/tasks/<id>.toml) and E3
+#           (injected noise, calibration frozen from E1 on Sukarno).
+# [[pages]] are raw HTML pages with their natural boilerplate, for E4.
+#
+# Optional fields: `max_tokens` truncates at the last `## ` heading under that size; `issue` fetches a
+# GitHub issue thread with `gh` and anonymizes its authors.
+
+[[docs]]
+id = "sukarno"
+title = "Sukarno"
+genre = "encyclopedia article"
+path = "Sukarno.md"
+source = "https://en.wikipedia.org/wiki/Sukarno, converted to Markdown (already in the repo)"
+license = "CC BY-SA 4.0"
+
+[[docs]]
+id = "codex_prompt"
+title = "Codex CLI system prompt"
+genre = "system prompt"
+path = "data/corpus/codex_prompt.md"
+url = "https://raw.githubusercontent.com/openai/codex/372947d9369a6c608dde98742a9130a3198a66fe/codex-rs/core/gpt_5_2_prompt.md"
+license = "Apache-2.0"
+
+[[docs]]
+id = "jev_skill"
+title = "TypeSafe Jev agent skill"
+genre = "agent skill"
+path = "data/corpus/jev_skill.md"
+copy_of = ".claude/skills/typesafe-jev/SKILL.md"
+source = "the typesafe-jev skill installed in this repo"
+license = "as distributed with the skill"
+
+[[docs]]
+id = "httpx_quickstart"
+title = "HTTPX QuickStart"
+genre = "tutorial"
+path = "data/corpus/httpx_quickstart.md"
+url = "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/docs/quickstart.md"
+license = "BSD-3-Clause"
+
+[[docs]]
+id = "typesafe_client_api"
+title = "TypeSafe Python SDK: TypeSafeClient API reference"
+genre = "API reference"
+path = "data/corpus/typesafe_client_api.md"
+copy_of = ".claude/skills/typesafe-jev/reference/python-clients/references/sdk-python-api-clients-sync.md"
+source = "verbatim TypeSafe SDK docs, shipped in the typesafe-jev skill"
+license = "as distributed with the skill"
+
+[[docs]]
+id = "pandas_readme"
+title = "pandas README"
+genre = "project README"
+path = "data/corpus/pandas_readme.md"
+url = "https://raw.githubusercontent.com/pandas-dev/pandas/cba083cdf1fdcb722e29eb9c37f8749d63b21fe9/README.md"
+license = "BSD-3-Clause"
+
+[[docs]]
+id = "httpx_changelog"
+title = "HTTPX changelog"
+genre = "changelog"
+path = "data/corpus/httpx_changelog.md"
+url = "https://raw.githubusercontent.com/encode/httpx/e347fb5e93b91f7cf63a575f595f33db8d90fe20/CHANGELOG.md"
+max_tokens = 5000
+license = "BSD-3-Clause"
+
+[[docs]]
+id = "rfc7519"
+title = "RFC 7519: JSON Web Token (JWT)"
+genre = "specification (plain text)"
+path = "data/corpus/rfc7519.txt"
+url = "https://www.rfc-editor.org/rfc/rfc7519.txt"
+license = "IETF Trust (BSD-style for code; text may be reproduced)"
+
+[[docs]]
+id = "json_encoder"
+title = "CPython Lib/json/encoder.py"
+genre = "source code"
+path = "data/corpus/json_encoder.py"
+url = "https://raw.githubusercontent.com/python/cpython/cb9d78f2b75bf2185c139c8fbd3d3c0bc03f693e/Lib/json/encoder.py"
+license = "PSF-2.0"
+
+[[docs]]
+id = "agpl"
+title = "GNU Affero General Public License v3"
+genre = "legal text"
+path = "LICENSE"
+source = "the repo's own LICENSE file"
+license = "verbatim copying permitted"
+
+[[docs]]
+id = "pydantic_issue"
+title = "pydantic issue #6557: No module named 'pydantic_core._pydantic_core' using AWS Lambdas"
+genre = "issue thread"
+path = "data/corpus/pydantic_issue.md"
+issue = "pydantic/pydantic#6557"
+license = "GitHub content, authors anonymized, used for research"
+
+# Raw web pages for E4. Live pages (no pinned revision) were saved on 2026-11-27.
+
+[[pages]]
+id = "wiki_espresso"
+title = "Espresso - Wikipedia"
+genre = "encyclopedia page"
+path = "data/web/wiki_espresso.html"
+url = "https://en.wikipedia.org/w/index.php?title=Espresso&oldid=1385651996"
+license = "CC BY-SA 4.0"
+
+[[pages]]
+id = "python_textwrap"
+title = "textwrap — Text wrapping and filling (Python 3.13 docs)"
+genre = "API documentation page"
+path = "data/web/python_textwrap.html"
+url = "https://docs.python.org/3.13/library/textwrap.html"
+license = "PSF-2.0"
+
+[[pages]]
+id = "go_blog_errors"
+title = "Error handling and Go - The Go Programming Language"
+genre = "blog post"
+path = "data/web/go_blog_errors.html"
+url = "https://go.dev/blog/error-handling-and-go"
+license = "CC BY 4.0"
+
+[[pages]]
+id = "mdn_cache_control"
+title = "Cache-Control header - HTTP | MDN"
+genre = "reference page"
+path = "data/web/mdn_cache_control.html"
+url = "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control"
+license = "CC BY-SA 2.5"

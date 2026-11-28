@@ -1,0 +1,2959 @@
+{
+ "qasper_1908.08345": [
+  {
+   "id": "q0",
+   "text": "What is novel about their document-level encoder?",
+   "gold": [
+    "Summarization Encoder"
+   ],
+   "annotators": [
+    [
+     "Summarization Encoder"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What rouge score do they achieve?",
+   "gold": [
+    "Automatic Evaluation"
+   ],
+   "annotators": [
+    [
+     "Automatic Evaluation"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What are the datasets used for evaluation?",
+   "gold": [
+    "Summarization Datasets"
+   ],
+   "annotators": [
+    [
+     "Summarization Datasets"
+    ],
+    [
+     "Summarization Datasets"
+    ]
+   ]
+  }
+ ],
+ "qasper_1609.00559": [
+  {
+   "id": "q0",
+   "text": "What is a second order co-ocurrence matrix?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What embedding techniques are explored in the paper?",
+   "gold": [
+    "Comparison with Previous Work"
+   ],
+   "annotators": [
+    [
+     "Comparison with Previous Work"
+    ],
+    [
+     "Comparison with Previous Work"
+    ]
+   ]
+  }
+ ],
+ "qasper_1609.00425": [
+  {
+   "id": "q0",
+   "text": "what are the topics pulled from Reddit?",
+   "gold": [
+    "Dogmatism data",
+    "Dogmatism in the Reddit Community"
+   ],
+   "annotators": [
+    [
+     "Dogmatism data"
+    ],
+    [
+     "Dogmatism data",
+     "Dogmatism in the Reddit Community"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What predictive model do they build?",
+   "gold": [
+    "Predicting dogmatism"
+   ],
+   "annotators": [
+    [
+     "Predicting dogmatism"
+    ],
+    [
+     "Predicting dogmatism"
+    ]
+   ]
+  }
+ ],
+ "qasper_1503.00841": [
+  {
+   "id": "q0",
+   "text": "What background knowledge do they leverage?",
+   "gold": [
+    "Method",
+    "Data Preparation"
+   ],
+   "annotators": [
+    [
+     "Method"
+    ],
+    [
+     "Method",
+     "Data Preparation"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What are the three regularization terms?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What NLP tasks do they consider?",
+   "gold": [
+    "Experiments",
+    "Data Preparation"
+   ],
+   "annotators": [
+    [
+     "Experiments",
+     "Data Preparation"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How do they define robustness of a model?",
+   "gold": [
+    "Regularization Terms",
+    "With Unbalanced Labeled Features",
+    "With Unbalanced Class Distributions",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Regularization Terms",
+     "With Unbalanced Labeled Features",
+     "With Unbalanced Class Distributions"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1905.12801": [
+  {
+   "id": "q1",
+   "text": "what dataset was used?",
+   "gold": [
+    "Dataset"
+   ],
+   "annotators": [
+    [
+     "Dataset"
+    ],
+    [
+     "Dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "what kinds of male and female words are looked at?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_2002.04181": [
+  {
+   "id": "q0",
+   "text": "Who are the crowdworkers?",
+   "gold": [
+    "Dataset and Analysis Methodology"
+   ],
+   "annotators": [
+    [
+     "Dataset and Analysis Methodology"
+    ],
+    [
+     "Dataset and Analysis Methodology"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "Which toolkits do they use?",
+   "gold": [
+    "NLP Toolkits",
+    "Dataset and Analysis Methodology"
+   ],
+   "annotators": [
+    [
+     "NLP Toolkits"
+    ],
+    [
+     "Dataset and Analysis Methodology"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which sentiment class is the most accurately predicted by ELS systems?",
+   "gold": [
+    "Results and Discussion"
+   ],
+   "annotators": [
+    [
+     "Results and Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Is datasets for sentiment analysis balanced?",
+   "gold": [
+    "Results and Discussion"
+   ],
+   "annotators": [
+    [
+     "Results and Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What measures are used for evaluation?",
+   "gold": [
+    "Dataset and Analysis Methodology"
+   ],
+   "annotators": [
+    [
+     "Dataset and Analysis Methodology"
+    ]
+   ]
+  }
+ ],
+ "qasper_1802.08636": [
+  {
+   "id": "q0",
+   "text": "Do they use other evaluation metrics besides ROUGE?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What is their ROUGE score?",
+   "gold": []
+  }
+ ],
+ "qasper_1710.04203": [
+  {
+   "id": "q0",
+   "text": "How do they compare lexicons?",
+   "gold": [
+    "Crowd and experts comparison"
+   ],
+   "annotators": [
+    [
+     "Crowd and experts comparison"
+    ],
+    [
+     "Crowd and experts comparison"
+    ]
+   ]
+  }
+ ],
+ "qasper_1802.00396": [
+  {
+   "id": "q1",
+   "text": "What does a node in the network approach repesent?",
+   "gold": []
+  },
+  {
+   "id": "q2",
+   "text": "Which dataset do they use?",
+   "gold": [
+    "UN votes and speeches"
+   ],
+   "annotators": [
+    [
+     "UN votes and speeches"
+    ],
+    [
+     "UN votes and speeches"
+    ]
+   ]
+  }
+ ],
+ "qasper_1606.02891": [
+  {
+   "id": "q0",
+   "text": "what are the baseline systems?",
+   "gold": [
+    "Baseline System"
+   ],
+   "annotators": [
+    [
+     "Baseline System"
+    ],
+    [
+     "Baseline System"
+    ]
+   ]
+  }
+ ],
+ "qasper_1905.11268": [
+  {
+   "id": "q0",
+   "text": "What does the \"sensitivity\" quantity denote?",
+   "gold": [
+    "Model Sensitivity"
+   ],
+   "annotators": [
+    [
+     "Model Sensitivity"
+    ],
+    [
+     "Model Sensitivity"
+    ],
+    [
+     "Model Sensitivity"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What end tasks do they evaluate on?",
+   "gold": [
+    "Robustness to adversarial attacks"
+   ],
+   "annotators": [
+    [
+     "Robustness to adversarial attacks"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What is a semicharacter architecture?",
+   "gold": [
+    "ScRNN with Backoff",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "ScRNN with Backoff"
+    ],
+    [
+     "Introduction",
+     "ScRNN with Backoff"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Why is the adversarial setting appropriate for misspelling recognition?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "Why do they experiment with RNNs instead of transformers for this task?",
+   "gold": []
+  },
+  {
+   "id": "q6",
+   "text": "How do the backoff strategies work?",
+   "gold": [
+    "ScRNN with Backoff"
+   ],
+   "annotators": [
+    [
+     "ScRNN with Backoff"
+    ],
+    [
+     "ScRNN with Backoff"
+    ],
+    [
+     "ScRNN with Backoff"
+    ]
+   ]
+  }
+ ],
+ "qasper_1805.04508": [
+  {
+   "id": "q0",
+   "text": "Which race and gender are given higher sentiment intensity predictions?",
+   "gold": [
+    "Gender Bias Results",
+    "Race Bias Results"
+   ],
+   "annotators": [
+    [
+     "Gender Bias Results",
+     "Race Bias Results"
+    ],
+    [
+     "Gender Bias Results",
+     "Race Bias Results"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What criteria are used to select the 8,640 English sentences?",
+   "gold": [
+    "The Equity Evaluation Corpus"
+   ],
+   "annotators": [
+    [
+     "The Equity Evaluation Corpus"
+    ],
+    [
+     "The Equity Evaluation Corpus"
+    ]
+   ]
+  }
+ ],
+ "qasper_1612.02482": [
+  {
+   "id": "q0",
+   "text": "By how much do they improve the efficacy of the attention mechanism?",
+   "gold": []
+  },
+  {
+   "id": "q1",
+   "text": "How were the human judgements assembled?",
+   "gold": [
+    "Human Evaluation"
+   ],
+   "annotators": [
+    [
+     "Human Evaluation"
+    ],
+    [
+     "Human Evaluation"
+    ]
+   ]
+  }
+ ],
+ "qasper_1608.01884": [
+  {
+   "id": "q0",
+   "text": "Do the authors conduct experiments on the tasks mentioned?",
+   "gold": [
+    "Current state of the art"
+   ],
+   "annotators": [
+    [
+     "Current state of the art"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "Did they collect their own datasets?",
+   "gold": [
+    "Winograd schemas as the basis for challenges for machine translation programs"
+   ],
+   "annotators": [
+    [
+     "Winograd schemas as the basis for challenges for machine translation programs"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What data do they look at?",
+   "gold": [
+    "Winograd schemas as the basis for challenges for machine translation programs"
+   ],
+   "annotators": [
+    [
+     "Winograd schemas as the basis for challenges for machine translation programs"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What language do they explore?",
+   "gold": [
+    "Winograd schemas as the basis for challenges for machine translation programs",
+    "Other languages, other ambiguities",
+    "Current state of the art",
+    "Language-specific issues"
+   ],
+   "annotators": [
+    [
+     "Winograd schemas as the basis for challenges for machine translation programs",
+     "Other languages, other ambiguities"
+    ],
+    [
+     "Current state of the art",
+     "Language-specific issues"
+    ]
+   ]
+  }
+ ],
+ "qasper_1908.05828": [
+  {
+   "id": "q0",
+   "text": "What is the best model?",
+   "gold": [
+    "Conclusion and Future work"
+   ],
+   "annotators": [
+    [
+     "Conclusion and Future work"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "How many sentences does the dataset contain?",
+   "gold": [
+    "OurNepali dataset"
+   ],
+   "annotators": [
+    [
+     "OurNepali dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the baseline?",
+   "gold": [
+    "Related Work"
+   ],
+   "annotators": [
+    [
+     "Related Work"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Which machine learning models do they explore?",
+   "gold": [
+    "Experiments",
+    "Related Work"
+   ],
+   "annotators": [
+    [
+     "Experiments"
+    ],
+    [
+     "Related Work"
+    ]
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "What is the source of their dataset?",
+   "gold": [
+    "OurNepali dataset"
+   ],
+   "annotators": [
+    [
+     "OurNepali dataset"
+    ],
+    [
+     "OurNepali dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q8",
+   "text": "How many different types of entities exist in the dataset?",
+   "gold": [
+    "ILPRL dataset",
+    "OurNepali dataset"
+   ],
+   "annotators": [
+    [
+     "ILPRL dataset"
+    ],
+    [
+     "OurNepali dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q9",
+   "text": "How big is the new Nepali NER dataset?",
+   "gold": [
+    "ILPRL dataset"
+   ],
+   "annotators": [
+    [
+     "ILPRL dataset"
+    ],
+    [
+     "ILPRL dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q10",
+   "text": "What is the performance improvement of the grapheme-level representation model over the character-level model?",
+   "gold": [
+    "Conclusion and Future work"
+   ],
+   "annotators": [
+    [
+     "Conclusion and Future work"
+    ]
+   ]
+  },
+  {
+   "id": "q11",
+   "text": "Which models are used to solve NER for Nepali?",
+   "gold": [
+    "Related Work"
+   ],
+   "annotators": [
+    [
+     "Related Work"
+    ],
+    [
+     "Related Work"
+    ]
+   ]
+  }
+ ],
+ "qasper_1909.00015": [
+  {
+   "id": "q0",
+   "text": "What tasks are used for evaluation?",
+   "gold": [
+    "Experiments",
+    "Datasets."
+   ],
+   "annotators": [
+    [
+     "Experiments",
+     "Datasets."
+    ],
+    [
+     "Experiments",
+     "Datasets."
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "HOw does the method perform compared with baselines?",
+   "gold": [
+    "Results."
+   ],
+   "annotators": [
+    [
+     "Results."
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "How does their model improve interpretability compared to softmax transformers?",
+   "gold": [
+    "Conclusion and Future Work",
+    "Introduction",
+    "Sparse Attention"
+   ],
+   "annotators": [
+    [
+     "Conclusion and Future Work"
+    ],
+    [
+     "Introduction",
+     "Sparse Attention"
+    ]
+   ]
+  }
+ ],
+ "qasper_1909.09551": [
+  {
+   "id": "q0",
+   "text": "How they utilize LDA and Gibbs sampling to evaluate ISWC and WWW publications?",
+   "gold": [
+    "Discussion, Open Issues and Future Directions",
+    "Gibbs sampling and Learning LDA",
+    "Dataset",
+    "Parameter Settings"
+   ],
+   "annotators": [
+    [
+     "Discussion, Open Issues and Future Directions",
+     "Gibbs sampling and Learning LDA"
+    ],
+    [
+     "Dataset",
+     "Parameter Settings"
+    ]
+   ]
+  }
+ ],
+ "qasper_1604.05372": [
+  {
+   "id": "q0",
+   "text": "What evaluation metric do they use?",
+   "gold": [
+    "Learning to Translate: Ukrainian-to-Russian transformations (part 4)"
+   ],
+   "annotators": [
+    [
+     "Learning to Translate: Ukrainian-to-Russian transformations (part 4)"
+    ],
+    [
+     "Learning to Translate: Ukrainian-to-Russian transformations (part 4)"
+    ]
+   ]
+  }
+ ],
+ "qasper_1706.00139": [
+  {
+   "id": "q0",
+   "text": "What is the difference of the proposed model with a standard RNN encoder-decoder?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "Does the model evaluated on NLG datasets or dialog datasets?",
+   "gold": [
+    "Datasets"
+   ],
+   "annotators": [
+    [
+     "Datasets"
+    ],
+    [
+     "Datasets"
+    ]
+   ]
+  }
+ ],
+ "qasper_2003.08385": [
+  {
+   "id": "q2",
+   "text": "Did they pefrorm any cross-lingual vs single language evaluation?",
+   "gold": [
+    "How Important is Consistent Language?"
+   ],
+   "annotators": [
+    [
+     "How Important is Consistent Language?"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What was the performance of multilingual BERT?",
+   "gold": [
+    "Discussion"
+   ],
+   "annotators": [
+    [
+     "Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What annotations are present in dataset?",
+   "gold": [
+    "Provenance"
+   ],
+   "annotators": [
+    [
+     "Provenance"
+    ]
+   ]
+  }
+ ],
+ "qasper_1805.10824": [
+  {
+   "id": "q0",
+   "text": "What subtasks did they participate in?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What were the scores of their system?",
+   "gold": [
+    "Results and Discussion"
+   ],
+   "annotators": [
+    [
+     "Results and Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "How was the training data translated?",
+   "gold": [
+    "Translating Lexicons"
+   ],
+   "annotators": [
+    [
+     "Translating Lexicons"
+    ],
+    [
+     "Translating Lexicons"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What dataset did they use?",
+   "gold": [
+    "Data",
+    "Translating Data",
+    "Word Embeddings"
+   ],
+   "annotators": [
+    [
+     "Data",
+     "Translating Data"
+    ],
+    [
+     "Data",
+     "Word Embeddings"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What other languages did they translate the data from?",
+   "gold": [
+    "Translating Data",
+    "Translating Lexicons"
+   ],
+   "annotators": [
+    [
+     "Translating Data"
+    ],
+    [
+     "Translating Lexicons"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "What semi-supervised learning is applied?",
+   "gold": [
+    "Semi-supervised Learning"
+   ],
+   "annotators": [
+    [
+     "Semi-supervised Learning"
+    ]
+   ]
+  }
+ ],
+ "qasper_1911.02855": [
+  {
+   "id": "q1",
+   "text": "What are method's improvements of F1 for NER task for English and Chinese datasets?",
+   "gold": [
+    "Experiments > Named Entity Recognition > Datasets",
+    "Experiments > Named Entity Recognition > Results"
+   ],
+   "annotators": [
+    [
+     "Experiments > Named Entity Recognition > Datasets",
+     "Experiments > Named Entity Recognition > Results"
+    ],
+    [
+     "Experiments > Named Entity Recognition > Results"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What are method's improvements of F1 w.r.t. baseline BERT tagger for Chinese POS datasets?",
+   "gold": [
+    "Experiments > Part-of-Speech Tagging > Results"
+   ],
+   "annotators": [
+    [
+     "Experiments > Part-of-Speech Tagging > Results"
+    ],
+    [
+     "Experiments > Part-of-Speech Tagging > Results"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How are weights dynamically adjusted?",
+   "gold": [
+    "Self-adusting Dice Loss",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Self-adusting Dice Loss"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1908.05441": [
+  {
+   "id": "q0",
+   "text": "Which datasets are used for evaluation?",
+   "gold": [
+    "Comparison with Benchmark Datasets"
+   ],
+   "annotators": [
+    [
+     "Comparison with Benchmark Datasets"
+    ],
+    [
+     "Comparison with Benchmark Datasets"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What previous methods is their model compared to?",
+   "gold": [
+    "Question Classification on Science Exams"
+   ],
+   "annotators": [
+    [
+     "Question Classification on Science Exams"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How was the dataset collected?",
+   "gold": [
+    "Questions and Classification Taxonomy"
+   ],
+   "annotators": [
+    [
+     "Questions and Classification Taxonomy"
+    ],
+    [
+     "Questions and Classification Taxonomy"
+    ]
+   ]
+  }
+ ],
+ "qasper_1712.05999": [
+  {
+   "id": "q0",
+   "text": "What were their distribution results?",
+   "gold": [
+    "Results"
+   ],
+   "annotators": [
+    [
+     "Results"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "How did they determine fake news tweets?",
+   "gold": [
+    "Introduction",
+    "Research Hypotheses"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Research Hypotheses"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What is their definition of tweets going viral?",
+   "gold": [
+    "Data and Methodology",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Data and Methodology"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What are the characteristics of the accounts that spread fake news?",
+   "gold": [
+    "Characterization",
+    "Exposure",
+    "Discussion"
+   ],
+   "annotators": [
+    [
+     "Characterization",
+     "Exposure"
+    ],
+    [
+     "Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the threshold for determining that a tweet has gone viral?",
+   "gold": [
+    "Data and Methodology"
+   ],
+   "annotators": [
+    [
+     "Data and Methodology"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "How is the ground truth for fake news established?",
+   "gold": [
+    "Results"
+   ],
+   "annotators": [
+    [
+     "Results"
+    ]
+   ]
+  }
+ ],
+ "qasper_1910.05603": [
+  {
+   "id": "q0",
+   "text": "What is the performance reported for the best models in the VLSP 2018 and VLSP 2019 challenges?",
+   "gold": []
+  },
+  {
+   "id": "q1",
+   "text": "Is the model tested against any baseline?",
+   "gold": [
+    "Language Model",
+    "System combination"
+   ],
+   "annotators": [
+    [
+     "Language Model",
+     "System combination"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What is the language model combination technique used in the paper?",
+   "gold": [
+    "System combination"
+   ],
+   "annotators": [
+    [
+     "System combination"
+    ],
+    [
+     "System combination"
+    ]
+   ]
+  }
+ ],
+ "qasper_1705.01265": [
+  {
+   "id": "q0",
+   "text": "Do they report results only on English datasets?",
+   "gold": [
+    "Word Clusters"
+   ],
+   "annotators": [
+    [
+     "Word Clusters"
+    ],
+    [
+     "Word Clusters"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "Which hyperparameters were varied in the experiments on the four tasks?",
+   "gold": [
+    "Word Clusters",
+    "Named-Entity Recognition in Twitter",
+    "Fine-grained Sentiment Analysis"
+   ],
+   "annotators": [
+    [
+     "Word Clusters"
+    ],
+    [
+     "Named-Entity Recognition in Twitter",
+     "Fine-grained Sentiment Analysis"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which other hyperparameters, other than number of clusters are typically evaluated in this type of research?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How were the cluster extracted? ",
+   "gold": [
+    "Word Clusters"
+   ],
+   "annotators": [
+    [
+     "Word Clusters"
+    ]
+   ]
+  }
+ ],
+ "qasper_1610.09225": [
+  {
+   "id": "q1",
+   "text": "What is the dimension of the embeddings?",
+   "gold": [
+    "Feature Extraction"
+   ],
+   "annotators": [
+    [
+     "Feature Extraction"
+    ],
+    [
+     "Feature Extraction"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What dataset is used to train the model?",
+   "gold": [
+    "Data Collection"
+   ],
+   "annotators": [
+    [
+     "Data Collection"
+    ],
+    [
+     "Data Collection"
+    ]
+   ]
+  }
+ ],
+ "qasper_2001.07820": [
+  {
+   "id": "q0",
+   "text": "What datasets do they use?",
+   "gold": [
+    "Datasets"
+   ],
+   "annotators": [
+    [
+     "Datasets"
+    ],
+    [
+     "Datasets"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What other factors affect the performance?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What are the benchmark attacking methods?",
+   "gold": [
+    "Benchmark Attacking Methods"
+   ],
+   "annotators": [
+    [
+     "Benchmark Attacking Methods"
+    ],
+    [
+     "Benchmark Attacking Methods"
+    ]
+   ]
+  }
+ ],
+ "qasper_2002.04095": [
+  {
+   "id": "q0",
+   "text": "How is segmentation quality evaluated?",
+   "gold": [
+    "Experiments",
+    "Results"
+   ],
+   "annotators": [
+    [
+     "Experiments",
+     "Results"
+    ],
+    [
+     "Experiments"
+    ]
+   ]
+  }
+ ],
+ "qasper_1910.06036": [
+  {
+   "id": "q0",
+   "text": "How they extract \"structured answer-relevant relation\"?",
+   "gold": [
+    "Introduction",
+    "Answer-relevant Relation Extraction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Answer-relevant Relation Extraction"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "How big are significant improvements?",
+   "gold": [
+    "Main Results"
+   ],
+   "annotators": [
+    [
+     "Main Results"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What metrics do they use?",
+   "gold": [
+    "Dataset & Metrics"
+   ],
+   "annotators": [
+    [
+     "Dataset & Metrics"
+    ],
+    [
+     "Dataset & Metrics"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "On what datasets are experiments performed?",
+   "gold": [
+    "Dataset & Metrics",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Dataset & Metrics"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1604.08504": [
+  {
+   "id": "q0",
+   "text": "LDA is an unsupervised method; is this paper introducing an unsupervised approach to spam detection?",
+   "gold": [
+    "Performance Comparisons with Baseline"
+   ],
+   "annotators": [
+    [
+     "Performance Comparisons with Baseline"
+    ],
+    [
+     "Performance Comparisons with Baseline"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What is the benchmark dataset and is its quality high?",
+   "gold": [
+    "Dataset",
+    "Comparison with Other Features"
+   ],
+   "annotators": [
+    [
+     "Dataset"
+    ],
+    [
+     "Dataset",
+     "Comparison with Other Features"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "How do they detect spammers?",
+   "gold": [
+    "Topic-based Features",
+    "Performance Comparisons with Baseline"
+   ],
+   "annotators": [
+    [
+     "Topic-based Features",
+     "Performance Comparisons with Baseline"
+    ]
+   ]
+  }
+ ],
+ "qasper_1709.10367": [
+  {
+   "id": "q1",
+   "text": "What experiments are used to demonstrate the benefits of this approach?",
+   "gold": [
+    "Empirical Study",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Empirical Study"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What hierarchical modelling approach is used?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How do co-purchase patterns vary across seasons?",
+   "gold": []
+  },
+  {
+   "id": "q4",
+   "text": "Which words are used differently across ArXiv?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1908.11047": [
+  {
+   "id": "q0",
+   "text": "Does this method help in sentiment classification task improvement?",
+   "gold": [
+    "Sentiment analysis"
+   ],
+   "annotators": [
+    [
+     "Sentiment analysis"
+    ],
+    [
+     "Sentiment analysis"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "For how many probe tasks the shallow-syntax-aware contextual embedding perform better than ELMo’s embedding?",
+   "gold": [
+    "Probing Tasks"
+   ],
+   "annotators": [
+    [
+     "Probing Tasks"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What are the black-box probes used?",
+   "gold": [
+    "Introduction",
+    "Linguistic Probes"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Linguistic Probes"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What are improvements for these two approaches relative to ELMo-only baselines?",
+   "gold": [
+    "Probing Tasks",
+    "Sentiment analysis"
+   ],
+   "annotators": [
+    [
+     "Probing Tasks"
+    ],
+    [
+     "Sentiment analysis"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Which syntactic features are obtained automatically on downstream task data?",
+   "gold": [
+    "Shallow Syntactic Features"
+   ],
+   "annotators": [
+    [
+     "Shallow Syntactic Features"
+    ]
+   ]
+  }
+ ],
+ "qasper_2004.04721": [
+  {
+   "id": "q0",
+   "text": "What are examples of these artificats?",
+   "gold": [
+    "Introduction",
+    "Stress tests",
+    "Annotation artifacts."
+   ],
+   "annotators": [
+    [
+     "Introduction",
+     "Stress tests"
+    ],
+    [
+     "Annotation artifacts."
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What are the languages they use in their experiment?",
+   "gold": [
+    "Translate-Test results",
+    "Training variants"
+   ],
+   "annotators": [
+    [
+     "Translate-Test results"
+    ],
+    [
+     "Training variants"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Does the professional translation or the machine translation introduce the artifacts?",
+   "gold": [
+    "Conclusions"
+   ],
+   "annotators": [
+    [
+     "Conclusions"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Do they recommend translating the premise and hypothesis together?",
+   "gold": [
+    "Stress tests"
+   ],
+   "annotators": [
+    [
+     "Stress tests"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Is the improvement over state-of-the-art statistically significant?",
+   "gold": [
+    "Conclusions"
+   ],
+   "annotators": [
+    [
+     "Conclusions"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "What are examples of these artifacts?",
+   "gold": [
+    "Annotation artifacts."
+   ],
+   "annotators": [
+    [
+     "Annotation artifacts."
+    ]
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "What languages do they use in their experiments?",
+   "gold": [
+    "Training variants"
+   ],
+   "annotators": [
+    [
+     "Training variants"
+    ]
+   ]
+  }
+ ],
+ "qasper_1802.06024": [
+  {
+   "id": "q0",
+   "text": "Do they report results only on English data?",
+   "gold": []
+  },
+  {
+   "id": "q2",
+   "text": "What baseline is used in the experiments?",
+   "gold": [
+    "Experiments"
+   ],
+   "annotators": [
+    [
+     "Experiments"
+    ],
+    [
+     "Experiments"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "In what way does LiLi imitate how humans acquire knowledge and perform inference during an interactive conversation?",
+   "gold": [
+    "Introduction (part 3)"
+   ],
+   "annotators": [
+    [
+     "Introduction (part 3)"
+    ],
+    [
+     "Introduction (part 3)"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What metrics are used to establish that this makes chatbots more knowledgeable and better at learning and conversation? ",
+   "gold": [
+    "Experiments"
+   ],
+   "annotators": [
+    [
+     "Experiments"
+    ],
+    [
+     "Experiments"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "What are the components of the general knowledge learning engine?",
+   "gold": [
+    "Introduction (part 3)",
+    "Components of LiLi"
+   ],
+   "annotators": [
+    [
+     "Introduction (part 3)"
+    ],
+    [
+     "Components of LiLi"
+    ]
+   ]
+  }
+ ],
+ "qasper_1706.01875": [
+  {
+   "id": "q1",
+   "text": "What was their system's performance?",
+   "gold": [
+    "Classifier evaluation"
+   ],
+   "annotators": [
+    [
+     "Classifier evaluation"
+    ],
+    [
+     "Classifier evaluation"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What other political events are included in the database?",
+   "gold": [
+    "Measurements"
+   ],
+   "annotators": [
+    [
+     "Measurements"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What classifier did they use?",
+   "gold": [
+    "Classification approach"
+   ],
+   "annotators": [
+    [
+     "Classification approach"
+    ]
+   ]
+  }
+ ],
+ "qasper_1912.01852": [
+  {
+   "id": "q0",
+   "text": "Are there elements, other than pitch, that can potentially result in out of key converted singing?",
+   "gold": []
+  },
+  {
+   "id": "q1",
+   "text": "How is the quality of singing voice measured?",
+   "gold": [
+    "Evaluation"
+   ],
+   "annotators": [
+    [
+     "Evaluation"
+    ],
+    [
+     "Evaluation"
+    ]
+   ]
+  }
+ ],
+ "qasper_2001.02284": [
+  {
+   "id": "q0",
+   "text": "Do they use off-the-shelf NLP systems to build their assitant?",
+   "gold": [
+    "Dialogue Modules (part 2)",
+    "Dialogue Modules (part 4)"
+   ],
+   "annotators": [
+    [
+     "Dialogue Modules (part 2)",
+     "Dialogue Modules (part 4)"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "How does the IPA label data after interacting with users?",
+   "gold": [
+    "Re-implementation of units with BERT (part 2)",
+    "Structured Dialogue Acquisition"
+   ],
+   "annotators": [
+    [
+     "Re-implementation of units with BERT (part 2)"
+    ],
+    [
+     "Structured Dialogue Acquisition"
+    ]
+   ]
+  }
+ ],
+ "qasper_1806.04511": [
+  {
+   "id": "q0",
+   "text": "which non-english language had the best performance?",
+   "gold": [
+    "Discussion"
+   ],
+   "annotators": [
+    [
+     "Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "which non-english language was the had the worst results?",
+   "gold": [
+    "Discussion"
+   ],
+   "annotators": [
+    [
+     "Discussion"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "what datasets were used in evaluation?",
+   "gold": [
+    "Corpora"
+   ],
+   "annotators": [
+    [
+     "Corpora"
+    ],
+    [
+     "Corpora"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "what are the baselines?",
+   "gold": [
+    "Experimental Results"
+   ],
+   "annotators": [
+    [
+     "Experimental Results"
+    ],
+    [
+     "Experimental Results"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "how did the authors translate the reviews to other languages?",
+   "gold": [
+    "Methodology",
+    "Experiments"
+   ],
+   "annotators": [
+    [
+     "Methodology",
+     "Experiments"
+    ],
+    [
+     "Experiments"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "what dataset was used for training?",
+   "gold": [
+    "Corpora"
+   ],
+   "annotators": [
+    [
+     "Corpora"
+    ],
+    [
+     "Corpora"
+    ]
+   ]
+  }
+ ],
+ "qasper_1906.00790": [
+  {
+   "id": "q0",
+   "text": "Do the hashtag and SemEval datasets contain only English data?",
+   "gold": [
+    "Hashtag Segmentation Data"
+   ],
+   "annotators": [
+    [
+     "Hashtag Segmentation Data"
+    ],
+    [
+     "Hashtag Segmentation Data"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What current state of the art method was used for comparison?",
+   "gold": [
+    "Background and Preliminaries",
+    "Existing Methods"
+   ],
+   "annotators": [
+    [
+     "Background and Preliminaries"
+    ],
+    [
+     "Existing Methods",
+     "Background and Preliminaries"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How is the dataset of hashtags sourced?",
+   "gold": [
+    "Hashtag Segmentation Data"
+   ],
+   "annotators": [
+    [
+     "Hashtag Segmentation Data"
+    ],
+    [
+     "Hashtag Segmentation Data"
+    ]
+   ]
+  }
+ ],
+ "qasper_1902.09666": [
+  {
+   "id": "q0",
+   "text": "What models are used in the experiment?",
+   "gold": [
+    "Experiments and Evaluation"
+   ],
+   "annotators": [
+    [
+     "Experiments and Evaluation"
+    ],
+    [
+     "Experiments and Evaluation"
+    ],
+    [
+     "Experiments and Evaluation"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What are the differences between this dataset and pre-existing ones?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "In what language are the tweets?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What kinds of offensive content are explored?",
+   "gold": [
+    "Level B: Categorization of Offensive Language",
+    "Level C: Offensive Language Target Identification",
+    "Hierarchically Modelling Offensive Content",
+    "Level A: Offensive language Detection"
+   ],
+   "annotators": [
+    [
+     "Level B: Categorization of Offensive Language",
+     "Level C: Offensive Language Target Identification"
+    ],
+    [
+     "Level B: Categorization of Offensive Language"
+    ],
+    [
+     "Hierarchically Modelling Offensive Content",
+     "Level A: Offensive language Detection",
+     "Level B: Categorization of Offensive Language",
+     "Level C: Offensive Language Target Identification"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "What is the best performing model?",
+   "gold": [
+    "Offensive Language Detection",
+    "Categorization of Offensive Language"
+   ],
+   "annotators": [
+    [
+     "Offensive Language Detection",
+     "Categorization of Offensive Language"
+    ]
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "How many annotators participated?",
+   "gold": [
+    "Data Collection"
+   ],
+   "annotators": [
+    [
+     "Data Collection"
+    ]
+   ]
+  },
+  {
+   "id": "q7",
+   "text": "What is the definition of offensive language?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q9",
+   "text": "How long is the dataset for each step of hierarchy?",
+   "gold": [
+    "Data Collection"
+   ],
+   "annotators": [
+    [
+     "Data Collection"
+    ]
+   ]
+  }
+ ],
+ "qasper_1908.04042": [
+  {
+   "id": "q1",
+   "text": "which algorithm was the highest performer?",
+   "gold": [
+    "Recommendation Accuracy Evaluation"
+   ],
+   "annotators": [
+    [
+     "Recommendation Accuracy Evaluation"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "how is diversity measured?",
+   "gold": [
+    "Evaluation Metrics"
+   ],
+   "annotators": [
+    [
+     "Evaluation Metrics"
+    ],
+    [
+     "Evaluation Metrics"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "how large is the vocabulary?",
+   "gold": [
+    "Dataset"
+   ],
+   "annotators": [
+    [
+     "Dataset"
+    ],
+    [
+     "Dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "what dataset was used?",
+   "gold": [
+    "Dataset"
+   ],
+   "annotators": [
+    [
+     "Dataset"
+    ],
+    [
+     "Dataset"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "what algorithms did they use?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1809.02279": [
+  {
+   "id": "q1",
+   "text": "What were their best results on the benchmark datasets?",
+   "gold": [
+    "Natural Language Inference",
+    "Paraphrase Identification"
+   ],
+   "annotators": [
+    [
+     "Natural Language Inference",
+     "Paraphrase Identification"
+    ],
+    [
+     "Natural Language Inference"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What were the baselines?",
+   "gold": [
+    "Model Variations"
+   ],
+   "annotators": [
+    [
+     "Model Variations"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Which datasets were used?",
+   "gold": [
+    "Natural Language Inference",
+    "Paraphrase Identification",
+    "Sentiment Classification"
+   ],
+   "annotators": [
+    [
+     "Natural Language Inference",
+     "Paraphrase Identification",
+     "Sentiment Classification"
+    ],
+    [
+     "Natural Language Inference",
+     "Paraphrase Identification",
+     "Sentiment Classification"
+    ]
+   ]
+  }
+ ],
+ "qasper_1608.01084": [
+  {
+   "id": "q0",
+   "text": "Did they only experiment with one language pair?",
+   "gold": [
+    "Data Set and Toolkits"
+   ],
+   "annotators": [
+    [
+     "Data Set and Toolkits"
+    ],
+    [
+     "Data Set and Toolkits"
+    ]
+   ]
+  }
+ ],
+ "qasper_1906.01081": [
+  {
+   "id": "q2",
+   "text": "By how much more does PARENT correlate with human judgements in comparison to other text generation metrics?",
+   "gold": [
+    "Correlation Comparison",
+    "WebNLG Dataset"
+   ],
+   "annotators": [
+    [
+     "Correlation Comparison",
+     "WebNLG Dataset"
+    ]
+   ]
+  }
+ ],
+ "qasper_1604.03114": [
+  {
+   "id": "q0",
+   "text": "what aspects of conversation flow do they look at?",
+   "gold": [
+    "Modeling Idea Flow",
+    "Predictive Power",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Modeling Idea Flow",
+     "Predictive Power"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "what debates dataset was used?",
+   "gold": [
+    "Debate Dataset: Intelligence Squared"
+   ],
+   "annotators": [
+    [
+     "Debate Dataset: Intelligence Squared"
+    ],
+    [
+     "Debate Dataset: Intelligence Squared"
+    ]
+   ]
+  }
+ ],
+ "qasper_1811.05711": [
+  {
+   "id": "q0",
+   "text": "Which text embedding methodologies are used?",
+   "gold": [
+    "Multiscale graph partitioning for text analysis: description of the framework",
+    "Text Embedding"
+   ],
+   "annotators": [
+    [
+     "Multiscale graph partitioning for text analysis: description of the framework"
+    ],
+    [
+     "Text Embedding"
+    ]
+   ]
+  }
+ ],
+ "qasper_1904.10503": [
+  {
+   "id": "q0",
+   "text": "Which other approaches do they compare their model with?",
+   "gold": [
+    "Conclusion and Future Work"
+   ],
+   "annotators": [
+    [
+     "Conclusion and Future Work"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What results do they achieve using their proposed approach?",
+   "gold": [
+    "Results"
+   ],
+   "annotators": [
+    [
+     "Results"
+    ],
+    [
+     "Results"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "How do they combine a deep learning model with a knowledge base?",
+   "gold": [
+    "Entity Linking using Wikidata",
+    "NER using ELMo"
+   ],
+   "annotators": [
+    [
+     "Entity Linking using Wikidata"
+    ],
+    [
+     "NER using ELMo"
+    ]
+   ]
+  }
+ ],
+ "qasper_1903.09722": [
+  {
+   "id": "q0",
+   "text": "What is the previous state-of-the-art in summarization?",
+   "gold": [
+    "Abstractive summarization"
+   ],
+   "annotators": [
+    [
+     "Abstractive summarization"
+    ],
+    [
+     "Abstractive summarization"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What dataset do they use?",
+   "gold": [
+    "Datasets"
+   ],
+   "annotators": [
+    [
+     "Datasets"
+    ],
+    [
+     "Datasets"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What other models do they compare to?",
+   "gold": [
+    "Abstractive summarization"
+   ],
+   "annotators": [
+    [
+     "Abstractive summarization"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What language model architectures are used?",
+   "gold": [
+    "Language model pre-training"
+   ],
+   "annotators": [
+    [
+     "Language model pre-training"
+    ],
+    [
+     "Language model pre-training"
+    ]
+   ]
+  }
+ ],
+ "qasper_1803.05223": [
+  {
+   "id": "q0",
+   "text": "what dataset statistics are provided?",
+   "gold": [
+    "Data Statistics"
+   ],
+   "annotators": [
+    [
+     "Data Statistics"
+    ],
+    [
+     "Data Statistics"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "what is the size of their dataset?",
+   "gold": [
+    "Data Statistics"
+   ],
+   "annotators": [
+    [
+     "Data Statistics"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "what crowdsourcing platform was used?",
+   "gold": [
+    "Corpus"
+   ],
+   "annotators": [
+    [
+     "Corpus"
+    ],
+    [
+     "Corpus"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "how was the data collected?",
+   "gold": [
+    "Corpus"
+   ],
+   "annotators": [
+    [
+     "Corpus"
+    ]
+   ]
+  }
+ ],
+ "qasper_1601.02403": [
+  {
+   "id": "q0",
+   "text": "Do they report results only on English data?",
+   "gold": [
+    "Topics and registers"
+   ],
+   "annotators": [
+    [
+     "Topics and registers"
+    ],
+    [
+     "Topics and registers"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "What argument components do the ML methods aim to identify?",
+   "gold": [
+    "Annotation study 2: Annotating micro-structure of arguments (part 5)"
+   ],
+   "annotators": [
+    [
+     "Annotation study 2: Annotating micro-structure of arguments (part 5)"
+    ],
+    [
+     "Annotation study 2: Annotating micro-structure of arguments (part 5)"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Which machine learning methods are used in experiments?",
+   "gold": [
+    "Identification of argument components (part 2)"
+   ],
+   "annotators": [
+    [
+     "Identification of argument components (part 2)"
+    ],
+    [
+     "Identification of argument components (part 2)"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How is the data in the new corpus come sourced?",
+   "gold": [
+    "Topics and registers"
+   ],
+   "annotators": [
+    [
+     "Topics and registers"
+    ],
+    [
+     "Topics and registers"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What argumentation phenomena encounter in actual data are now accounted for by this work?",
+   "gold": []
+  },
+  {
+   "id": "q5",
+   "text": "What challenges do different registers and domains pose to this task?",
+   "gold": [
+    "Topics and registers"
+   ],
+   "annotators": [
+    [
+     "Topics and registers"
+    ]
+   ]
+  }
+ ],
+ "qasper_1809.03449": [
+  {
+   "id": "q1",
+   "text": "How do the authors examine whether a model is robust to noise or not?",
+   "gold": [
+    "Experimental Settings",
+    "Model Comparison in both Performance and the Robustness to Noise"
+   ],
+   "annotators": [
+    [
+     "Experimental Settings",
+     "Model Comparison in both Performance and the Robustness to Noise"
+    ],
+    [
+     "Experimental Settings"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What type of model is KAR?",
+   "gold": [
+    "Overall Architecture"
+   ],
+   "annotators": [
+    [
+     "Overall Architecture"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Do the authors hypothesize that humans' robustness to noise is due to their general knowledge?",
+   "gold": [
+    "Model Comparison in both Performance and the Robustness to Noise",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Model Comparison in both Performance and the Robustness to Noise"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1807.07279": [
+  {
+   "id": "q1",
+   "text": "What experiments do they use to quantify the extent of interpretability?",
+   "gold": [
+    "Quantitative Evaluation for Interpretability"
+   ],
+   "annotators": [
+    [
+     "Quantitative Evaluation for Interpretability"
+    ],
+    [
+     "Quantitative Evaluation for Interpretability"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "Along which dimension do the semantically related words take larger values?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What is the additive modification to the objective function?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1706.01678": [
+  {
+   "id": "q0",
+   "text": "What is the performance of their method?",
+   "gold": []
+  },
+  {
+   "id": "q1",
+   "text": "Which evaluation methods are used?",
+   "gold": [
+    "Procedure to Analyze and Evaluate each step"
+   ],
+   "annotators": [
+    [
+     "Procedure to Analyze and Evaluate each step"
+    ],
+    [
+     "Procedure to Analyze and Evaluate each step"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What dataset is used in this paper?",
+   "gold": [
+    "Datasets"
+   ],
+   "annotators": [
+    [
+     "Datasets"
+    ],
+    [
+     "Datasets"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Which other methods do they compare with?",
+   "gold": [
+    "Baselines",
+    "Procedure to Analyze and Evaluate each step"
+   ],
+   "annotators": [
+    [
+     "Baselines"
+    ],
+    [
+     "Baselines",
+     "Procedure to Analyze and Evaluate each step"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "How are sentences selected from the summary graph?",
+   "gold": [
+    "Step 2: Story AMR to Summary AMR"
+   ],
+   "annotators": [
+    [
+     "Step 2: Story AMR to Summary AMR"
+    ],
+    [
+     "Step 2: Story AMR to Summary AMR"
+    ]
+   ]
+  }
+ ],
+ "qasper_2004.03354": [
+  {
+   "id": "q1",
+   "text": "What in-domain text did they use?",
+   "gold": [
+    "Experiment 1: Biomedical NER > Domain adaptation",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Experiment 1: Biomedical NER > Domain adaptation"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1805.06966": [
+  {
+   "id": "q0",
+   "text": "by how much did nus outperform abus?",
+   "gold": [
+    "Cross-Model Evaluation"
+   ],
+   "annotators": [
+    [
+     "Cross-Model Evaluation"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "what corpus is used to learn behavior?",
+   "gold": [
+    "Introduction",
+    "Training"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Training"
+    ]
+   ]
+  }
+ ],
+ "qasper_2002.02070": [
+  {
+   "id": "q0",
+   "text": "Is car-speak language collection of abstract features that classifier is later trained on?",
+   "gold": [
+    "What is Car-speak?",
+    "Classification Experiments",
+    "Translating Car-Speak"
+   ],
+   "annotators": [
+    [
+     "What is Car-speak?",
+     "Classification Experiments"
+    ],
+    [
+     "What is Car-speak?",
+     "Translating Car-Speak"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What are labels in car speak language dataset?",
+   "gold": [
+    "TF-IDF",
+    "Translating Car-Speak"
+   ],
+   "annotators": [
+    [
+     "TF-IDF"
+    ],
+    [
+     "Translating Car-Speak",
+     "TF-IDF"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "How big is dataset of car-speak language?",
+   "gold": [
+    "Translating Car-Speak"
+   ],
+   "annotators": [
+    [
+     "Translating Car-Speak"
+    ],
+    [
+     "Translating Car-Speak"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "What is the performance of classifiers?",
+   "gold": [
+    "Classification Experiments"
+   ],
+   "annotators": [
+    [
+     "Classification Experiments"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "What classifiers have been trained?",
+   "gold": [
+    "Classification Experiments"
+   ],
+   "annotators": [
+    [
+     "Classification Experiments"
+    ],
+    [
+     "Classification Experiments"
+    ]
+   ]
+  },
+  {
+   "id": "q6",
+   "text": "How does car speak pertains to a car's physical attributes?",
+   "gold": [
+    "What is Car-speak?"
+   ],
+   "annotators": [
+    [
+     "What is Car-speak?"
+    ]
+   ]
+  }
+ ],
+ "qasper_1707.06806": [
+  {
+   "id": "q0",
+   "text": "What is the average length of the title text?",
+   "gold": []
+  },
+  {
+   "id": "q1",
+   "text": "Which pretrained word vectors did they use?",
+   "gold": [
+    "Text Representation",
+    "Embeddings"
+   ],
+   "annotators": [
+    [
+     "Text Representation"
+    ],
+    [
+     "Embeddings"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What evaluation metrics are used?",
+   "gold": [
+    "Evaluation",
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Evaluation"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "Which shallow approaches did they experiment with?",
+   "gold": [
+    "Baselines"
+   ],
+   "annotators": [
+    [
+     "Baselines"
+    ],
+    [
+     "Baselines"
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "text": "Where do they obtain the news videos from?",
+   "gold": [
+    "Datasets"
+   ],
+   "annotators": [
+    [
+     "Datasets"
+    ],
+    [
+     "Datasets"
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "text": "What is the source of the news articles?",
+   "gold": [
+    "Datasets"
+   ],
+   "annotators": [
+    [
+     "Datasets"
+    ],
+    [
+     "Datasets"
+    ]
+   ]
+  }
+ ],
+ "qasper_2004.01862": [
+  {
+   "id": "q0",
+   "text": "What is the CORD-19 dataset?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "How large is the collection of COVID-19 literature?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ]
+   ]
+  }
+ ],
+ "qasper_1910.14537": [
+  {
+   "id": "q0",
+   "text": "How better is performance compared to previous state-of-the-art models?",
+   "gold": [
+    "Results"
+   ],
+   "annotators": [
+    [
+     "Results"
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "text": "How does Gaussian-masked directional multi-head attention works?",
+   "gold": [
+    "Gaussian-Masked Directional Multi-Head Attention"
+   ],
+   "annotators": [
+    [
+     "Gaussian-Masked Directional Multi-Head Attention"
+    ],
+    [
+     "Gaussian-Masked Directional Multi-Head Attention"
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "What is meant by closed test setting?",
+   "gold": [
+    "Introduction"
+   ],
+   "annotators": [
+    [
+     "Introduction"
+    ],
+    [
+     "Introduction"
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "What are strong baselines model is compared to?",
+   "gold": [
+    "Results"
+   ],
+   "annotators": [
+    [
+     "Results"
+    ]
+   ]
+  }
+ ]
+}

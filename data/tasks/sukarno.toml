@@ -1,0 +1,132 @@
+# Gold set for Sukarno.md, experiment E2 (experiments/task_relevance.py). PLEASE REVIEW: labels written by Claude.
+#
+# Each task is something an agent might be asked to do with Sukarno.md in its context.
+# `gold` lists the sections (by deepest heading, as `snr.chunks` names them) whose content the agent
+# needs to do the task well. Labeling rule, applied to every task:
+#   - a section is gold if the task's subject is one of its main topics, or if it holds facts the task
+#     requires that no other section states;
+#   - a passing mention of something covered in full elsewhere (often in the lead or infobox under
+#     "Biographical details") is NOT gold.
+# The last two tasks are absent on purpose: the document cannot help, so `gold` is empty. They
+# measure false positives.
+
+[[tasks]]
+id = "birth"
+text = "Find where and when Sukarno was born and what his birth name was."
+gold = ["Biographical details", "Early life and family"]
+
+[[tasks]]
+id = "pancasila"
+text = "Explain the five principles of Pancasila as Sukarno first proposed them, and how the final version differed."
+gold = ["Investigating Committee for Preparatory Work for Independence", "Proclamation of Indonesian Independence"]
+
+[[tasks]]
+id = "proclamation"
+text = "Describe the events from Japan's surrender to the proclamation of Indonesian independence in August 1945."
+gold = ["Japanese surrender", "Kidnapping incident", "Proclamation of Indonesian Independence"]
+
+[[tasks]]
+id = "colonial_detention"
+text = "Make a timeline of Sukarno's arrests, imprisonment and exile under Dutch colonial rule."
+gold = ["Arrest and trial", "Imprisonment", "Exile to Flores and Bengkulu", "Background and invasion"]
+
+[[tasks]]
+id = "japan"
+text = "Summarize how and why Sukarno collaborated with the Japanese occupation during World War II."
+gold = ["Background and invasion", "Cooperation with the Japanese"]
+
+[[tasks]]
+id = "dutch_agreements"
+text = "Summarize the agreements negotiated between Indonesia and the Netherlands from 1946 to 1949 and what each one decided."
+gold = [
+  "Revolution and *Bersiap*",
+  "Linggadjati Agreement",
+  "Operation Product",
+  "Renville agreement and Madiun affair",
+  "Aftermath",
+  "President of the United States of Indonesia",
+]
+
+[[tasks]]
+id = "guided_democracy"
+text = "Explain what Guided Democracy was, why Sukarno introduced it, and how it worked."
+gold = [
+  "Instability and rebellions",
+  "Legislative elections",
+  "Guided Democracy period (1959–1966)",
+  "President for life and personality cult",
+]
+
+[[tasks]]
+id = "foreign_policy"
+text = "Summarize Sukarno's foreign policy in the late 1950s and 1960s."
+gold = ["Bandung Conference", "Cold War", "Papua conflict", "*Konfrontasi*", "Conference of the New Emerging Forces"]
+
+[[tasks]]
+id = "west_papua"
+text = "How did Indonesia gain control of West Papua (West Irian)?"
+gold = ["Papua conflict"]
+
+[[tasks]]
+id = "g30s"
+text = "Describe the 30 September Movement and how it led to Sukarno losing power."
+gold = [
+  "Kidnappings and murders",
+  "The end of the movement",
+  "Aftermath of the movement",
+  "Cabinet reshuffle",
+  "*Supersemar*",
+  "House arrest and death",
+]
+
+[[tasks]]
+id = "economy"
+text = "Describe the state of Indonesia's economy under Sukarno and his economic policies."
+gold = ["Economic decline", "Declaration of martial law"]
+
+[[tasks]]
+id = "marriages"
+text = "List Sukarno's wives with the years of each marriage."
+gold = ["Marriages", "Biographical details"]
+
+[[tasks]]
+id = "children"
+text = "Who were Sukarno's children, and which of them became politicians?"
+gold = ["Children", "Biographical details"]
+
+[[tasks]]
+id = "architecture"
+text = "What buildings, monuments and city plans did Sukarno design or commission?"
+gold = ["Architectural career", "Guided Democracy period (1959–1966)"]
+
+[[tasks]]
+id = "foreign_honours"
+text = "List the honours and awards Sukarno received from foreign countries and institutions."
+gold = ["Foreign honours", "Honours"]
+
+[[tasks]]
+id = "depictions"
+text = "Which films and books portray Sukarno, and who played him?"
+gold = ["Movies", "Books"]
+
+[[tasks]]
+id = "name"
+text = "Why is Sukarno's name sometimes spelled Soekarno, and where does the name 'Achmed' come from?"
+gold = ["Name"]
+
+[[tasks]]
+id = "rehabilitation"
+text = "How was Sukarno's reputation restored after he was removed from power?"
+gold = ["Political rehabilitation", "Biographical details"]
+
+# Absent: the document cannot help with these.
+
+[[tasks]]
+id = "absent_food"
+text = "What was Sukarno's favourite food, and which restaurants did he frequent?"
+gold = []
+
+[[tasks]]
+id = "absent_code"
+text = "Write a Python function that parses ISO 8601 dates and returns timezone-aware datetimes."
+gold = []

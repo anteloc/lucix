@@ -1,0 +1,28 @@
+# Gold set for data/corpus/pandas_readme.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+# The badge table ("pandas README #2") links to Stack Overflow, Slack and the licence: passing mentions.
+
+[[tasks]]
+id = "install"
+text = "How do I install pandas with pip or conda?"
+gold = ["Where to get it"]
+
+[[tasks]]
+id = "dependencies"
+text = "Which packages does pandas require?"
+gold = ["Dependencies"]
+
+[[tasks]]
+id = "help"
+text = "Where should I ask usage questions, and where do development discussions happen?"
+gold = ["Getting Help", "Discussion and Development"]
+
+[[tasks]]
+id = "license_origin"
+text = "Under which licence is pandas released, and where did its development start?"
+gold = ["License", "Background"]
+
+[[tasks]]
+id = "absent_parquet"
+text = "How do I read a Parquet file into a DataFrame?"
+gold = []

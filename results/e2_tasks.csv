@@ -1,0 +1,2681 @@
+doc,task,chunk,tokens,gold,needed,on_subject,relevant_share
+sukarno,birth,Biographical details,1472,True,0.99,0.99,0.39
+sukarno,pancasila,Biographical details,1472,False,0.03,0.03,0.015
+sukarno,proclamation,Biographical details,1472,False,0.89,0.88,0.26
+sukarno,colonial_detention,Biographical details,1472,False,0.23,0.3,0.245
+sukarno,japan,Biographical details,1472,False,0.93,0.9,0.2675
+sukarno,dutch_agreements,Biographical details,1472,False,0.06,0.06,0.115
+sukarno,guided_democracy,Biographical details,1472,False,0.57,0.58,0.26
+sukarno,foreign_policy,Biographical details,1472,False,0.92,0.85,0.2975
+sukarno,west_papua,Biographical details,1472,False,0.04,0.03,0.015
+sukarno,g30s,Biographical details,1472,False,0.9,0.88,0.2875
+sukarno,economy,Biographical details,1472,False,0.06,0.05,0.0775
+sukarno,marriages,Biographical details,1472,True,0.98,0.98,0.3025
+sukarno,children,Biographical details,1472,True,0.33,0.45,0.26
+sukarno,architecture,Biographical details,1472,False,0.06,0.05,0.025
+sukarno,foreign_honours,Biographical details,1472,False,0.81,0.76,0.265
+sukarno,depictions,Biographical details,1472,False,0.02,0.02,0.04
+sukarno,name,Biographical details,1472,False,0.07,0.07,0.165
+sukarno,rehabilitation,Biographical details,1472,True,0.92,0.91,0.2625
+sukarno,absent_food,Biographical details,1472,False,0.02,0.02,0.005
+sukarno,absent_code,Biographical details,1472,False,0.03,0.01,0.0325
+sukarno,birth,Name,384,False,0.06,0.09,0.125
+sukarno,pancasila,Name,384,False,0.03,0.01,0.0025
+sukarno,proclamation,Name,384,False,0.03,0.02,0.005
+sukarno,colonial_detention,Name,384,False,0.04,0.04,0.0075
+sukarno,japan,Name,384,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Name,384,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Name,384,False,0.03,0.02,0.005
+sukarno,foreign_policy,Name,384,False,0.1,0.06,0.09
+sukarno,west_papua,Name,384,False,0.02,0.01,0.0025
+sukarno,g30s,Name,384,False,0.04,0.03,0.005
+sukarno,economy,Name,384,False,0.03,0.02,0.005
+sukarno,marriages,Name,384,False,0.02,0.01,0.0025
+sukarno,children,Name,384,False,0.02,0.01,0.0025
+sukarno,architecture,Name,384,False,0.05,0.03,0.0575
+sukarno,foreign_honours,Name,384,False,0.03,0.03,0.0075
+sukarno,depictions,Name,384,False,0.03,0.02,0.01
+sukarno,name,Name,384,True,0.98,0.98,0.8325
+sukarno,rehabilitation,Name,384,False,0.03,0.03,0.005
+sukarno,absent_food,Name,384,False,0.02,0.01,0.0025
+sukarno,absent_code,Name,384,False,0.02,0.01,0.005
+sukarno,birth,Early life and family,130,True,0.63,0.82,0.545
+sukarno,pancasila,Early life and family,130,False,0.03,0.02,0.0025
+sukarno,proclamation,Early life and family,130,False,0.03,0.01,0.0025
+sukarno,colonial_detention,Early life and family,130,False,0.04,0.04,0.0075
+sukarno,japan,Early life and family,130,False,0.03,0.02,0.0025
+sukarno,dutch_agreements,Early life and family,130,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Early life and family,130,False,0.03,0.02,0.005
+sukarno,foreign_policy,Early life and family,130,False,0.02,0.02,0.0025
+sukarno,west_papua,Early life and family,130,False,0.02,0.01,0.0025
+sukarno,g30s,Early life and family,130,False,0.03,0.02,0.005
+sukarno,economy,Early life and family,130,False,0.03,0.02,0.005
+sukarno,marriages,Early life and family,130,False,0.04,0.03,0.015
+sukarno,children,Early life and family,130,False,0.02,0.03,0.005
+sukarno,architecture,Early life and family,130,False,0.04,0.03,0.005
+sukarno,foreign_honours,Early life and family,130,False,0.02,0.02,0.0025
+sukarno,depictions,Early life and family,130,False,0.03,0.03,0.0075
+sukarno,name,Early life and family,130,False,0.13,0.19,0.205
+sukarno,rehabilitation,Early life and family,130,False,0.02,0.02,0.0025
+sukarno,absent_food,Early life and family,130,False,0.02,0.02,0.0025
+sukarno,absent_code,Early life and family,130,False,0.02,0.01,0.0025
+sukarno,birth,Education,555,False,0.02,0.02,0.0075
+sukarno,pancasila,Education,555,False,0.03,0.03,0.0075
+sukarno,proclamation,Education,555,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Education,555,False,0.09,0.06,0.1225
+sukarno,japan,Education,555,False,0.03,0.02,0.005
+sukarno,dutch_agreements,Education,555,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Education,555,False,0.03,0.02,0.0075
+sukarno,foreign_policy,Education,555,False,0.03,0.03,0.0175
+sukarno,west_papua,Education,555,False,0.03,0.02,0.005
+sukarno,g30s,Education,555,False,0.02,0.02,0.0025
+sukarno,economy,Education,555,False,0.08,0.07,0.105
+sukarno,marriages,Education,555,False,0.44,0.52,0.3725
+sukarno,children,Education,555,False,0.02,0.02,0.01
+sukarno,architecture,Education,555,False,0.26,0.31,0.2225
+sukarno,foreign_honours,Education,555,False,0.03,0.02,0.01
+sukarno,depictions,Education,555,False,0.02,0.02,0.0075
+sukarno,name,Education,555,False,0.03,0.02,0.01
+sukarno,rehabilitation,Education,555,False,0.03,0.02,0.0025
+sukarno,absent_food,Education,555,False,0.02,0.01,0.0025
+sukarno,absent_code,Education,555,False,0.02,0.01,0.02
+sukarno,birth,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,pancasila,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,proclamation,Architectural career,213,False,0.03,0.02,0.0075
+sukarno,colonial_detention,Architectural career,213,False,0.03,0.02,0.005
+sukarno,japan,Architectural career,213,False,0.03,0.02,0.0025
+sukarno,dutch_agreements,Architectural career,213,False,0.01,0.01,0.0025
+sukarno,guided_democracy,Architectural career,213,False,0.02,0.02,0.0025
+sukarno,foreign_policy,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,west_papua,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,g30s,Architectural career,213,False,0.02,0.02,0.0025
+sukarno,economy,Architectural career,213,False,0.03,0.02,0.0075
+sukarno,marriages,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,children,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,architecture,Architectural career,213,True,0.97,0.97,0.965
+sukarno,foreign_honours,Architectural career,213,False,0.02,0.02,0.005
+sukarno,depictions,Architectural career,213,False,0.02,0.02,0.0075
+sukarno,name,Architectural career,213,False,0.02,0.02,0.04
+sukarno,rehabilitation,Architectural career,213,False,0.02,0.03,0.0075
+sukarno,absent_food,Architectural career,213,False,0.02,0.01,0.0025
+sukarno,absent_code,Architectural career,213,False,0.02,0.01,0.0125
+sukarno,birth,Early struggle,144,False,0.02,0.02,0.0025
+sukarno,pancasila,Early struggle,144,False,0.04,0.03,0.0175
+sukarno,proclamation,Early struggle,144,False,0.03,0.01,0.0025
+sukarno,colonial_detention,Early struggle,144,False,0.04,0.04,0.0075
+sukarno,japan,Early struggle,144,False,0.03,0.02,0.0025
+sukarno,dutch_agreements,Early struggle,144,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Early struggle,144,False,0.04,0.03,0.0175
+sukarno,foreign_policy,Early struggle,144,False,0.03,0.02,0.0075
+sukarno,west_papua,Early struggle,144,False,0.03,0.02,0.0025
+sukarno,g30s,Early struggle,144,False,0.03,0.02,0.005
+sukarno,economy,Early struggle,144,False,0.25,0.23,0.23
+sukarno,marriages,Early struggle,144,False,0.02,0.01,0.0025
+sukarno,children,Early struggle,144,False,0.02,0.01,0.0025
+sukarno,architecture,Early struggle,144,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Early struggle,144,False,0.02,0.02,0.005
+sukarno,depictions,Early struggle,144,False,0.02,0.02,0.0075
+sukarno,name,Early struggle,144,False,0.03,0.02,0.005
+sukarno,rehabilitation,Early struggle,144,False,0.03,0.02,0.0025
+sukarno,absent_food,Early struggle,144,False,0.02,0.01,0.0025
+sukarno,absent_code,Early struggle,144,False,0.01,0.01,0.0025
+sukarno,birth,Involvement in the Indonesian National Party,208,False,0.02,0.01,0.0025
+sukarno,pancasila,Involvement in the Indonesian National Party,208,False,0.03,0.03,0.0225
+sukarno,proclamation,Involvement in the Indonesian National Party,208,False,0.02,0.01,0.015
+sukarno,colonial_detention,Involvement in the Indonesian National Party,208,False,0.07,0.06,0.025
+sukarno,japan,Involvement in the Indonesian National Party,208,False,0.12,0.1,0.185
+sukarno,dutch_agreements,Involvement in the Indonesian National Party,208,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Involvement in the Indonesian National Party,208,False,0.03,0.02,0.005
+sukarno,foreign_policy,Involvement in the Indonesian National Party,208,False,0.03,0.02,0.0575
+sukarno,west_papua,Involvement in the Indonesian National Party,208,False,0.03,0.02,0.0075
+sukarno,g30s,Involvement in the Indonesian National Party,208,False,0.02,0.02,0.0025
+sukarno,economy,Involvement in the Indonesian National Party,208,False,0.06,0.06,0.0825
+sukarno,marriages,Involvement in the Indonesian National Party,208,False,0.01,0.01,0.0025
+sukarno,children,Involvement in the Indonesian National Party,208,False,0.01,0.01,0.0025
+sukarno,architecture,Involvement in the Indonesian National Party,208,False,0.02,0.02,0.0025
+sukarno,foreign_honours,Involvement in the Indonesian National Party,208,False,0.02,0.02,0.005
+sukarno,depictions,Involvement in the Indonesian National Party,208,False,0.02,0.02,0.0075
+sukarno,name,Involvement in the Indonesian National Party,208,False,0.02,0.02,0.005
+sukarno,rehabilitation,Involvement in the Indonesian National Party,208,False,0.02,0.02,0.005
+sukarno,absent_food,Involvement in the Indonesian National Party,208,False,0.01,0.01,0.0025
+sukarno,absent_code,Involvement in the Indonesian National Party,208,False,0.02,0.01,0.04
+sukarno,birth,Arrest and trial,138,False,0.02,0.01,0.0025
+sukarno,pancasila,Arrest and trial,138,False,0.03,0.02,0.0075
+sukarno,proclamation,Arrest and trial,138,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Arrest and trial,138,True,0.89,0.91,0.6275
+sukarno,japan,Arrest and trial,138,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Arrest and trial,138,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Arrest and trial,138,False,0.03,0.03,0.005
+sukarno,foreign_policy,Arrest and trial,138,False,0.03,0.02,0.0025
+sukarno,west_papua,Arrest and trial,138,False,0.03,0.02,0.005
+sukarno,g30s,Arrest and trial,138,False,0.03,0.02,0.005
+sukarno,economy,Arrest and trial,138,False,0.03,0.03,0.005
+sukarno,marriages,Arrest and trial,138,False,0.01,0.01,0.0025
+sukarno,children,Arrest and trial,138,False,0.02,0.01,0.0025
+sukarno,architecture,Arrest and trial,138,False,0.04,0.02,0.0125
+sukarno,foreign_honours,Arrest and trial,138,False,0.02,0.02,0.005
+sukarno,depictions,Arrest and trial,138,False,0.03,0.03,0.0275
+sukarno,name,Arrest and trial,138,False,0.03,0.02,0.005
+sukarno,rehabilitation,Arrest and trial,138,False,0.03,0.02,0.005
+sukarno,absent_food,Arrest and trial,138,False,0.01,0.01,0.0025
+sukarno,absent_code,Arrest and trial,138,False,0.02,0.01,0.04
+sukarno,birth,Imprisonment,514,False,0.02,0.01,0.0025
+sukarno,pancasila,Imprisonment,514,False,0.02,0.02,0.0025
+sukarno,proclamation,Imprisonment,514,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Imprisonment,514,True,0.89,0.93,0.65
+sukarno,japan,Imprisonment,514,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Imprisonment,514,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Imprisonment,514,False,0.03,0.02,0.005
+sukarno,foreign_policy,Imprisonment,514,False,0.02,0.02,0.0025
+sukarno,west_papua,Imprisonment,514,False,0.02,0.02,0.005
+sukarno,g30s,Imprisonment,514,False,0.02,0.02,0.005
+sukarno,economy,Imprisonment,514,False,0.06,0.06,0.0525
+sukarno,marriages,Imprisonment,514,False,0.02,0.01,0.0025
+sukarno,children,Imprisonment,514,False,0.01,0.01,0.0025
+sukarno,architecture,Imprisonment,514,False,0.08,0.15,0.105
+sukarno,foreign_honours,Imprisonment,514,False,0.03,0.02,0.005
+sukarno,depictions,Imprisonment,514,False,0.04,0.06,0.0375
+sukarno,name,Imprisonment,514,False,0.03,0.04,0.085
+sukarno,rehabilitation,Imprisonment,514,False,0.04,0.04,0.0325
+sukarno,absent_food,Imprisonment,514,False,0.02,0.01,0.0025
+sukarno,absent_code,Imprisonment,514,False,0.02,0.01,0.0525
+sukarno,birth,Exile to Flores and Bengkulu,276,False,0.02,0.01,0.005
+sukarno,pancasila,Exile to Flores and Bengkulu,276,False,0.02,0.02,0.0025
+sukarno,proclamation,Exile to Flores and Bengkulu,276,False,0.04,0.02,0.03
+sukarno,colonial_detention,Exile to Flores and Bengkulu,276,True,0.92,0.94,0.7825
+sukarno,japan,Exile to Flores and Bengkulu,276,False,0.05,0.05,0.07
+sukarno,dutch_agreements,Exile to Flores and Bengkulu,276,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Exile to Flores and Bengkulu,276,False,0.03,0.02,0.005
+sukarno,foreign_policy,Exile to Flores and Bengkulu,276,False,0.02,0.01,0.0025
+sukarno,west_papua,Exile to Flores and Bengkulu,276,False,0.03,0.01,0.0025
+sukarno,g30s,Exile to Flores and Bengkulu,276,False,0.03,0.02,0.005
+sukarno,economy,Exile to Flores and Bengkulu,276,False,0.03,0.02,0.005
+sukarno,marriages,Exile to Flores and Bengkulu,276,False,0.27,0.34,0.3575
+sukarno,children,Exile to Flores and Bengkulu,276,False,0.08,0.06,0.0775
+sukarno,architecture,Exile to Flores and Bengkulu,276,False,0.04,0.03,0.01
+sukarno,foreign_honours,Exile to Flores and Bengkulu,276,False,0.03,0.02,0.005
+sukarno,depictions,Exile to Flores and Bengkulu,276,False,0.03,0.02,0.01
+sukarno,name,Exile to Flores and Bengkulu,276,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Exile to Flores and Bengkulu,276,False,0.04,0.02,0.0075
+sukarno,absent_food,Exile to Flores and Bengkulu,276,False,0.02,0.01,0.0025
+sukarno,absent_code,Exile to Flores and Bengkulu,276,False,0.02,0.01,0.0275
+sukarno,birth,Background and invasion,125,False,0.02,0.01,0.005
+sukarno,pancasila,Background and invasion,125,False,0.03,0.02,0.01
+sukarno,proclamation,Background and invasion,125,False,0.04,0.04,0.0125
+sukarno,colonial_detention,Background and invasion,125,True,0.66,0.59,0.355
+sukarno,japan,Background and invasion,125,True,0.29,0.27,0.355
+sukarno,dutch_agreements,Background and invasion,125,False,0.02,0.02,0.005
+sukarno,guided_democracy,Background and invasion,125,False,0.03,0.03,0.0125
+sukarno,foreign_policy,Background and invasion,125,False,0.03,0.03,0.015
+sukarno,west_papua,Background and invasion,125,False,0.03,0.03,0.0075
+sukarno,g30s,Background and invasion,125,False,0.03,0.02,0.005
+sukarno,economy,Background and invasion,125,False,0.03,0.03,0.01
+sukarno,marriages,Background and invasion,125,False,0.02,0.01,0.0025
+sukarno,children,Background and invasion,125,False,0.02,0.01,0.0025
+sukarno,architecture,Background and invasion,125,False,0.03,0.02,0.005
+sukarno,foreign_honours,Background and invasion,125,False,0.03,0.02,0.005
+sukarno,depictions,Background and invasion,125,False,0.03,0.03,0.0225
+sukarno,name,Background and invasion,125,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Background and invasion,125,False,0.03,0.02,0.005
+sukarno,absent_food,Background and invasion,125,False,0.02,0.01,0.0025
+sukarno,absent_code,Background and invasion,125,False,0.02,0.01,0.06
+sukarno,birth,Cooperation with the Japanese,919,False,0.02,0.01,0.0025
+sukarno,pancasila,Cooperation with the Japanese,919,False,0.04,0.02,0.005
+sukarno,proclamation,Cooperation with the Japanese,919,False,0.1,0.09,0.1125
+sukarno,colonial_detention,Cooperation with the Japanese,919,False,0.04,0.03,0.035
+sukarno,japan,Cooperation with the Japanese,919,True,0.98,0.98,0.8525
+sukarno,dutch_agreements,Cooperation with the Japanese,919,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Cooperation with the Japanese,919,False,0.02,0.01,0.005
+sukarno,foreign_policy,Cooperation with the Japanese,919,False,0.03,0.02,0.01
+sukarno,west_papua,Cooperation with the Japanese,919,False,0.03,0.02,0.005
+sukarno,g30s,Cooperation with the Japanese,919,False,0.03,0.01,0.0025
+sukarno,economy,Cooperation with the Japanese,919,False,0.32,0.2,0.2625
+sukarno,marriages,Cooperation with the Japanese,919,False,0.57,0.6,0.265
+sukarno,children,Cooperation with the Japanese,919,False,0.02,0.02,0.015
+sukarno,architecture,Cooperation with the Japanese,919,False,0.07,0.05,0.0775
+sukarno,foreign_honours,Cooperation with the Japanese,919,False,0.64,0.64,0.255
+sukarno,depictions,Cooperation with the Japanese,919,False,0.03,0.02,0.0125
+sukarno,name,Cooperation with the Japanese,919,False,0.02,0.02,0.005
+sukarno,rehabilitation,Cooperation with the Japanese,919,False,0.05,0.04,0.055
+sukarno,absent_food,Cooperation with the Japanese,919,False,0.02,0.01,0.005
+sukarno,absent_code,Cooperation with the Japanese,919,False,0.02,0.01,0.03
+sukarno,birth,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.01,0.0025
+sukarno,pancasila,Investigating Committee for Preparatory Work for Independence,732,True,0.97,0.98,0.9575
+sukarno,proclamation,Investigating Committee for Preparatory Work for Independence,732,False,0.13,0.17,0.19
+sukarno,colonial_detention,Investigating Committee for Preparatory Work for Independence,732,False,0.03,0.02,0.005
+sukarno,japan,Investigating Committee for Preparatory Work for Independence,732,False,0.69,0.7,0.52
+sukarno,dutch_agreements,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Investigating Committee for Preparatory Work for Independence,732,False,0.03,0.03,0.04
+sukarno,foreign_policy,Investigating Committee for Preparatory Work for Independence,732,False,0.03,0.02,0.0325
+sukarno,west_papua,Investigating Committee for Preparatory Work for Independence,732,False,0.04,0.03,0.03
+sukarno,g30s,Investigating Committee for Preparatory Work for Independence,732,False,0.03,0.01,0.0075
+sukarno,economy,Investigating Committee for Preparatory Work for Independence,732,False,0.42,0.2,0.2175
+sukarno,marriages,Investigating Committee for Preparatory Work for Independence,732,False,0.01,0.01,0.0025
+sukarno,children,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.01,0.0025
+sukarno,architecture,Investigating Committee for Preparatory Work for Independence,732,False,0.16,0.09,0.1025
+sukarno,foreign_honours,Investigating Committee for Preparatory Work for Independence,732,False,0.03,0.02,0.005
+sukarno,depictions,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.02,0.0175
+sukarno,name,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.02,0.005
+sukarno,rehabilitation,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.02,0.005
+sukarno,absent_food,Investigating Committee for Preparatory Work for Independence,732,False,0.01,0.01,0.0025
+sukarno,absent_code,Investigating Committee for Preparatory Work for Independence,732,False,0.02,0.01,0.015
+sukarno,birth,Preparatory Committee for Indonesian Independence,191,False,0.02,0.01,0.0025
+sukarno,pancasila,Preparatory Committee for Indonesian Independence,191,False,0.05,0.03,0.0325
+sukarno,proclamation,Preparatory Committee for Indonesian Independence,191,False,0.51,0.52,0.4375
+sukarno,colonial_detention,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.005
+sukarno,japan,Preparatory Committee for Indonesian Independence,191,False,0.49,0.53,0.5675
+sukarno,dutch_agreements,Preparatory Committee for Indonesian Independence,191,False,0.02,0.02,0.005
+sukarno,guided_democracy,Preparatory Committee for Indonesian Independence,191,False,0.04,0.03,0.0125
+sukarno,foreign_policy,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.0075
+sukarno,west_papua,Preparatory Committee for Indonesian Independence,191,False,0.03,0.03,0.0075
+sukarno,g30s,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.0075
+sukarno,economy,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.0075
+sukarno,marriages,Preparatory Committee for Indonesian Independence,191,False,0.01,0.01,0.0025
+sukarno,children,Preparatory Committee for Indonesian Independence,191,False,0.02,0.01,0.0025
+sukarno,architecture,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.005
+sukarno,foreign_honours,Preparatory Committee for Indonesian Independence,191,False,0.02,0.03,0.01
+sukarno,depictions,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.0175
+sukarno,name,Preparatory Committee for Indonesian Independence,191,False,0.02,0.02,0.01
+sukarno,rehabilitation,Preparatory Committee for Indonesian Independence,191,False,0.03,0.02,0.005
+sukarno,absent_food,Preparatory Committee for Indonesian Independence,191,False,0.02,0.04,0.03
+sukarno,absent_code,Preparatory Committee for Indonesian Independence,191,False,0.02,0.01,0.035
+sukarno,birth,Japanese surrender,140,False,0.02,0.01,0.0025
+sukarno,pancasila,Japanese surrender,140,False,0.02,0.02,0.005
+sukarno,proclamation,Japanese surrender,140,True,0.78,0.85,0.8375
+sukarno,colonial_detention,Japanese surrender,140,False,0.04,0.03,0.005
+sukarno,japan,Japanese surrender,140,False,0.1,0.12,0.0775
+sukarno,dutch_agreements,Japanese surrender,140,False,0.03,0.02,0.0025
+sukarno,guided_democracy,Japanese surrender,140,False,0.03,0.02,0.01
+sukarno,foreign_policy,Japanese surrender,140,False,0.03,0.03,0.005
+sukarno,west_papua,Japanese surrender,140,False,0.04,0.03,0.005
+sukarno,g30s,Japanese surrender,140,False,0.03,0.02,0.005
+sukarno,economy,Japanese surrender,140,False,0.03,0.02,0.005
+sukarno,marriages,Japanese surrender,140,False,0.01,0.01,0.0025
+sukarno,children,Japanese surrender,140,False,0.02,0.01,0.0025
+sukarno,architecture,Japanese surrender,140,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Japanese surrender,140,False,0.02,0.02,0.005
+sukarno,depictions,Japanese surrender,140,False,0.02,0.03,0.0175
+sukarno,name,Japanese surrender,140,False,0.05,0.05,0.0725
+sukarno,rehabilitation,Japanese surrender,140,False,0.03,0.02,0.005
+sukarno,absent_food,Japanese surrender,140,False,0.02,0.01,0.0025
+sukarno,absent_code,Japanese surrender,140,False,0.02,0.01,0.03
+sukarno,birth,Kidnapping incident,134,False,0.02,0.01,0.0025
+sukarno,pancasila,Kidnapping incident,134,False,0.03,0.02,0.01
+sukarno,proclamation,Kidnapping incident,134,True,0.69,0.8,0.835
+sukarno,colonial_detention,Kidnapping incident,134,False,0.04,0.06,0.01
+sukarno,japan,Kidnapping incident,134,False,0.2,0.22,0.2025
+sukarno,dutch_agreements,Kidnapping incident,134,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Kidnapping incident,134,False,0.02,0.02,0.005
+sukarno,foreign_policy,Kidnapping incident,134,False,0.02,0.02,0.0025
+sukarno,west_papua,Kidnapping incident,134,False,0.03,0.02,0.005
+sukarno,g30s,Kidnapping incident,134,False,0.02,0.02,0.005
+sukarno,economy,Kidnapping incident,134,False,0.02,0.02,0.005
+sukarno,marriages,Kidnapping incident,134,False,0.01,0.01,0.0025
+sukarno,children,Kidnapping incident,134,False,0.01,0.01,0.0025
+sukarno,architecture,Kidnapping incident,134,False,0.03,0.03,0.0125
+sukarno,foreign_honours,Kidnapping incident,134,False,0.02,0.02,0.005
+sukarno,depictions,Kidnapping incident,134,False,0.02,0.03,0.02
+sukarno,name,Kidnapping incident,134,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Kidnapping incident,134,False,0.03,0.02,0.0075
+sukarno,absent_food,Kidnapping incident,134,False,0.01,0.01,0.0025
+sukarno,absent_code,Kidnapping incident,134,False,0.02,0.01,0.0125
+sukarno,birth,Proclamation of Indonesian Independence,372,False,0.02,0.01,0.0025
+sukarno,pancasila,Proclamation of Indonesian Independence,372,True,0.18,0.24,0.2475
+sukarno,proclamation,Proclamation of Indonesian Independence,372,True,0.51,0.62,0.46
+sukarno,colonial_detention,Proclamation of Indonesian Independence,372,False,0.03,0.02,0.005
+sukarno,japan,Proclamation of Indonesian Independence,372,False,0.05,0.04,0.06
+sukarno,dutch_agreements,Proclamation of Indonesian Independence,372,False,0.02,0.02,0.005
+sukarno,guided_democracy,Proclamation of Indonesian Independence,372,False,0.04,0.04,0.075
+sukarno,foreign_policy,Proclamation of Indonesian Independence,372,False,0.03,0.02,0.005
+sukarno,west_papua,Proclamation of Indonesian Independence,372,False,0.03,0.02,0.005
+sukarno,g30s,Proclamation of Indonesian Independence,372,False,0.02,0.02,0.0075
+sukarno,economy,Proclamation of Indonesian Independence,372,False,0.04,0.02,0.0125
+sukarno,marriages,Proclamation of Indonesian Independence,372,False,0.01,0.01,0.0025
+sukarno,children,Proclamation of Indonesian Independence,372,False,0.01,0.01,0.0025
+sukarno,architecture,Proclamation of Indonesian Independence,372,False,0.22,0.25,0.2125
+sukarno,foreign_honours,Proclamation of Indonesian Independence,372,False,0.02,0.02,0.005
+sukarno,depictions,Proclamation of Indonesian Independence,372,False,0.02,0.02,0.015
+sukarno,name,Proclamation of Indonesian Independence,372,False,0.02,0.02,0.005
+sukarno,rehabilitation,Proclamation of Indonesian Independence,372,False,0.02,0.02,0.005
+sukarno,absent_food,Proclamation of Indonesian Independence,372,False,0.02,0.01,0.0025
+sukarno,absent_code,Proclamation of Indonesian Independence,372,False,0.02,0.01,0.02
+sukarno,birth,Revolution and *Bersiap*,1453,False,0.02,0.01,0.0025
+sukarno,pancasila,Revolution and *Bersiap*,1453,False,0.03,0.01,0.005
+sukarno,proclamation,Revolution and *Bersiap*,1453,False,0.08,0.1,0.06
+sukarno,colonial_detention,Revolution and *Bersiap*,1453,False,0.04,0.04,0.0125
+sukarno,japan,Revolution and *Bersiap*,1453,False,0.19,0.17,0.2025
+sukarno,dutch_agreements,Revolution and *Bersiap*,1453,True,0.5,0.4,0.26
+sukarno,guided_democracy,Revolution and *Bersiap*,1453,False,0.03,0.03,0.055
+sukarno,foreign_policy,Revolution and *Bersiap*,1453,False,0.03,0.02,0.035
+sukarno,west_papua,Revolution and *Bersiap*,1453,False,0.05,0.03,0.0375
+sukarno,g30s,Revolution and *Bersiap*,1453,False,0.03,0.02,0.0125
+sukarno,economy,Revolution and *Bersiap*,1453,False,0.03,0.03,0.015
+sukarno,marriages,Revolution and *Bersiap*,1453,False,0.02,0.01,0.0025
+sukarno,children,Revolution and *Bersiap*,1453,False,0.02,0.01,0.0025
+sukarno,architecture,Revolution and *Bersiap*,1453,False,0.03,0.02,0.0225
+sukarno,foreign_honours,Revolution and *Bersiap*,1453,False,0.02,0.02,0.005
+sukarno,depictions,Revolution and *Bersiap*,1453,False,0.02,0.02,0.02
+sukarno,name,Revolution and *Bersiap*,1453,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Revolution and *Bersiap*,1453,False,0.03,0.03,0.035
+sukarno,absent_food,Revolution and *Bersiap*,1453,False,0.01,0.01,0.0025
+sukarno,absent_code,Revolution and *Bersiap*,1453,False,0.02,0.01,0.02
+sukarno,birth,Linggadjati Agreement,216,False,0.01,0.01,0.0025
+sukarno,pancasila,Linggadjati Agreement,216,False,0.02,0.02,0.0025
+sukarno,proclamation,Linggadjati Agreement,216,False,0.03,0.03,0.0075
+sukarno,colonial_detention,Linggadjati Agreement,216,False,0.05,0.04,0.01
+sukarno,japan,Linggadjati Agreement,216,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Linggadjati Agreement,216,True,0.49,0.6,0.3875
+sukarno,guided_democracy,Linggadjati Agreement,216,False,0.03,0.03,0.0225
+sukarno,foreign_policy,Linggadjati Agreement,216,False,0.04,0.04,0.02
+sukarno,west_papua,Linggadjati Agreement,216,False,0.04,0.02,0.0025
+sukarno,g30s,Linggadjati Agreement,216,False,0.02,0.02,0.0075
+sukarno,economy,Linggadjati Agreement,216,False,0.14,0.12,0.1225
+sukarno,marriages,Linggadjati Agreement,216,False,0.01,0.01,0.0025
+sukarno,children,Linggadjati Agreement,216,False,0.02,0.01,0.0025
+sukarno,architecture,Linggadjati Agreement,216,False,0.03,0.02,0.005
+sukarno,foreign_honours,Linggadjati Agreement,216,False,0.02,0.02,0.0025
+sukarno,depictions,Linggadjati Agreement,216,False,0.02,0.02,0.015
+sukarno,name,Linggadjati Agreement,216,False,0.02,0.02,0.005
+sukarno,rehabilitation,Linggadjati Agreement,216,False,0.03,0.02,0.0075
+sukarno,absent_food,Linggadjati Agreement,216,False,0.01,0.01,0.0025
+sukarno,absent_code,Linggadjati Agreement,216,False,0.02,0.01,0.0275
+sukarno,birth,Operation Product,388,False,0.02,0.01,0.0025
+sukarno,pancasila,Operation Product,388,False,0.02,0.02,0.005
+sukarno,proclamation,Operation Product,388,False,0.03,0.02,0.005
+sukarno,colonial_detention,Operation Product,388,False,0.1,0.08,0.0275
+sukarno,japan,Operation Product,388,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Operation Product,388,True,0.75,0.8,0.57
+sukarno,guided_democracy,Operation Product,388,False,0.03,0.03,0.0125
+sukarno,foreign_policy,Operation Product,388,False,0.03,0.03,0.015
+sukarno,west_papua,Operation Product,388,False,0.03,0.02,0.005
+sukarno,g30s,Operation Product,388,False,0.03,0.02,0.005
+sukarno,economy,Operation Product,388,False,0.19,0.14,0.155
+sukarno,marriages,Operation Product,388,False,0.01,0.01,0.0025
+sukarno,children,Operation Product,388,False,0.01,0.01,0.0025
+sukarno,architecture,Operation Product,388,False,0.03,0.01,0.005
+sukarno,foreign_honours,Operation Product,388,False,0.02,0.02,0.005
+sukarno,depictions,Operation Product,388,False,0.03,0.02,0.0175
+sukarno,name,Operation Product,388,False,0.02,0.01,0.0025
+sukarno,rehabilitation,Operation Product,388,False,0.03,0.02,0.01
+sukarno,absent_food,Operation Product,388,False,0.02,0.01,0.0025
+sukarno,absent_code,Operation Product,388,False,0.02,0.01,0.04
+sukarno,birth,Renville agreement and Madiun affair,238,False,0.01,0.01,0.0025
+sukarno,pancasila,Renville agreement and Madiun affair,238,False,0.02,0.02,0.015
+sukarno,proclamation,Renville agreement and Madiun affair,238,False,0.03,0.03,0.005
+sukarno,colonial_detention,Renville agreement and Madiun affair,238,False,0.04,0.03,0.01
+sukarno,japan,Renville agreement and Madiun affair,238,False,0.02,0.02,0.005
+sukarno,dutch_agreements,Renville agreement and Madiun affair,238,True,0.39,0.39,0.2625
+sukarno,guided_democracy,Renville agreement and Madiun affair,238,False,0.03,0.04,0.075
+sukarno,foreign_policy,Renville agreement and Madiun affair,238,False,0.03,0.02,0.02
+sukarno,west_papua,Renville agreement and Madiun affair,238,False,0.03,0.02,0.005
+sukarno,g30s,Renville agreement and Madiun affair,238,False,0.03,0.02,0.05
+sukarno,economy,Renville agreement and Madiun affair,238,False,0.04,0.04,0.03
+sukarno,marriages,Renville agreement and Madiun affair,238,False,0.01,0.01,0.0025
+sukarno,children,Renville agreement and Madiun affair,238,False,0.01,0.01,0.0075
+sukarno,architecture,Renville agreement and Madiun affair,238,False,0.02,0.02,0.005
+sukarno,foreign_honours,Renville agreement and Madiun affair,238,False,0.02,0.02,0.0075
+sukarno,depictions,Renville agreement and Madiun affair,238,False,0.02,0.03,0.0625
+sukarno,name,Renville agreement and Madiun affair,238,False,0.02,0.02,0.0325
+sukarno,rehabilitation,Renville agreement and Madiun affair,238,False,0.05,0.04,0.0975
+sukarno,absent_food,Renville agreement and Madiun affair,238,False,0.01,0.01,0.01
+sukarno,absent_code,Renville agreement and Madiun affair,238,False,0.02,0.01,0.02
+sukarno,birth,Invasion and exile,203,False,0.01,0.01,0.0025
+sukarno,pancasila,Invasion and exile,203,False,0.02,0.02,0.005
+sukarno,proclamation,Invasion and exile,203,False,0.03,0.02,0.005
+sukarno,colonial_detention,Invasion and exile,203,False,0.92,0.93,0.73
+sukarno,japan,Invasion and exile,203,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Invasion and exile,203,False,0.05,0.05,0.0275
+sukarno,guided_democracy,Invasion and exile,203,False,0.03,0.02,0.0075
+sukarno,foreign_policy,Invasion and exile,203,False,0.03,0.03,0.0075
+sukarno,west_papua,Invasion and exile,203,False,0.03,0.02,0.005
+sukarno,g30s,Invasion and exile,203,False,0.03,0.03,0.0225
+sukarno,economy,Invasion and exile,203,False,0.03,0.02,0.005
+sukarno,marriages,Invasion and exile,203,False,0.01,0.01,0.0025
+sukarno,children,Invasion and exile,203,False,0.01,0.01,0.0025
+sukarno,architecture,Invasion and exile,203,False,0.03,0.02,0.005
+sukarno,foreign_honours,Invasion and exile,203,False,0.02,0.02,0.005
+sukarno,depictions,Invasion and exile,203,False,0.02,0.03,0.025
+sukarno,name,Invasion and exile,203,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Invasion and exile,203,False,0.21,0.26,0.345
+sukarno,absent_food,Invasion and exile,203,False,0.01,0.01,0.0025
+sukarno,absent_code,Invasion and exile,203,False,0.02,0.01,0.045
+sukarno,birth,Aftermath,226,False,0.01,0.01,0.0025
+sukarno,pancasila,Aftermath,226,False,0.02,0.01,0.0075
+sukarno,proclamation,Aftermath,226,False,0.03,0.02,0.0075
+sukarno,colonial_detention,Aftermath,226,False,0.46,0.47,0.24
+sukarno,japan,Aftermath,226,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Aftermath,226,True,0.64,0.62,0.4775
+sukarno,guided_democracy,Aftermath,226,False,0.02,0.02,0.0075
+sukarno,foreign_policy,Aftermath,226,False,0.03,0.03,0.02
+sukarno,west_papua,Aftermath,226,False,0.03,0.03,0.01
+sukarno,g30s,Aftermath,226,False,0.02,0.01,0.01
+sukarno,economy,Aftermath,226,False,0.03,0.02,0.0325
+sukarno,marriages,Aftermath,226,False,0.01,0.01,0.0025
+sukarno,children,Aftermath,226,False,0.01,0.01,0.0025
+sukarno,architecture,Aftermath,226,False,0.06,0.09,0.08
+sukarno,foreign_honours,Aftermath,226,False,0.03,0.03,0.0075
+sukarno,depictions,Aftermath,226,False,0.02,0.02,0.0325
+sukarno,name,Aftermath,226,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Aftermath,226,False,0.19,0.15,0.2475
+sukarno,absent_food,Aftermath,226,False,0.02,0.01,0.0025
+sukarno,absent_code,Aftermath,226,False,0.03,0.01,0.0525
+sukarno,birth,President of the United States of Indonesia,150,False,0.02,0.02,0.005
+sukarno,pancasila,President of the United States of Indonesia,150,False,0.03,0.03,0.005
+sukarno,proclamation,President of the United States of Indonesia,150,False,0.04,0.04,0.01
+sukarno,colonial_detention,President of the United States of Indonesia,150,False,0.05,0.04,0.0075
+sukarno,japan,President of the United States of Indonesia,150,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,President of the United States of Indonesia,150,True,0.26,0.32,0.3675
+sukarno,guided_democracy,President of the United States of Indonesia,150,False,0.04,0.04,0.0175
+sukarno,foreign_policy,President of the United States of Indonesia,150,False,0.04,0.04,0.0175
+sukarno,west_papua,President of the United States of Indonesia,150,False,0.04,0.04,0.0175
+sukarno,g30s,President of the United States of Indonesia,150,False,0.03,0.03,0.0075
+sukarno,economy,President of the United States of Indonesia,150,False,0.04,0.04,0.0125
+sukarno,marriages,President of the United States of Indonesia,150,False,0.02,0.02,0.0025
+sukarno,children,President of the United States of Indonesia,150,False,0.02,0.01,0.0025
+sukarno,architecture,President of the United States of Indonesia,150,False,0.03,0.03,0.005
+sukarno,foreign_honours,President of the United States of Indonesia,150,False,0.03,0.03,0.005
+sukarno,depictions,President of the United States of Indonesia,150,False,0.03,0.02,0.0225
+sukarno,name,President of the United States of Indonesia,150,False,0.03,0.02,0.01
+sukarno,rehabilitation,President of the United States of Indonesia,150,False,0.03,0.02,0.0075
+sukarno,absent_food,President of the United States of Indonesia,150,False,0.02,0.01,0.0025
+sukarno,absent_code,President of the United States of Indonesia,150,False,0.02,0.01,0.0175
+sukarno,birth,Liberal Democracy period (1950–1959),64,False,0.02,0.02,0.0025
+sukarno,pancasila,Liberal Democracy period (1950–1959),64,False,0.04,0.03,0.005
+sukarno,proclamation,Liberal Democracy period (1950–1959),64,False,0.03,0.03,0.0025
+sukarno,colonial_detention,Liberal Democracy period (1950–1959),64,False,0.03,0.03,0.005
+sukarno,japan,Liberal Democracy period (1950–1959),64,False,0.03,0.03,0.0025
+sukarno,dutch_agreements,Liberal Democracy period (1950–1959),64,False,0.05,0.05,0.0325
+sukarno,guided_democracy,Liberal Democracy period (1950–1959),64,False,0.23,0.18,0.15
+sukarno,foreign_policy,Liberal Democracy period (1950–1959),64,False,0.05,0.05,0.01
+sukarno,west_papua,Liberal Democracy period (1950–1959),64,False,0.03,0.03,0.005
+sukarno,g30s,Liberal Democracy period (1950–1959),64,False,0.07,0.05,0.04
+sukarno,economy,Liberal Democracy period (1950–1959),64,False,0.04,0.04,0.01
+sukarno,marriages,Liberal Democracy period (1950–1959),64,False,0.02,0.01,0.0025
+sukarno,children,Liberal Democracy period (1950–1959),64,False,0.02,0.02,0.0025
+sukarno,architecture,Liberal Democracy period (1950–1959),64,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Liberal Democracy period (1950–1959),64,False,0.03,0.04,0.01
+sukarno,depictions,Liberal Democracy period (1950–1959),64,False,0.03,0.03,0.015
+sukarno,name,Liberal Democracy period (1950–1959),64,False,0.02,0.02,0.005
+sukarno,rehabilitation,Liberal Democracy period (1950–1959),64,False,0.05,0.07,0.0675
+sukarno,absent_food,Liberal Democracy period (1950–1959),64,False,0.02,0.01,0.0025
+sukarno,absent_code,Liberal Democracy period (1950–1959),64,False,0.01,0.01,0.0025
+sukarno,birth,Instability and rebellions,145,False,0.02,0.01,0.005
+sukarno,pancasila,Instability and rebellions,145,False,0.05,0.05,0.0475
+sukarno,proclamation,Instability and rebellions,145,False,0.03,0.02,0.0025
+sukarno,colonial_detention,Instability and rebellions,145,False,0.03,0.02,0.0025
+sukarno,japan,Instability and rebellions,145,False,0.03,0.02,0.0025
+sukarno,dutch_agreements,Instability and rebellions,145,False,0.03,0.03,0.005
+sukarno,guided_democracy,Instability and rebellions,145,True,0.23,0.16,0.405
+sukarno,foreign_policy,Instability and rebellions,145,False,0.04,0.04,0.0175
+sukarno,west_papua,Instability and rebellions,145,False,0.03,0.03,0.0025
+sukarno,g30s,Instability and rebellions,145,False,0.05,0.04,0.06
+sukarno,economy,Instability and rebellions,145,False,0.62,0.5,0.2675
+sukarno,marriages,Instability and rebellions,145,False,0.02,0.01,0.0025
+sukarno,children,Instability and rebellions,145,False,0.02,0.01,0.005
+sukarno,architecture,Instability and rebellions,145,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Instability and rebellions,145,False,0.02,0.02,0.0025
+sukarno,depictions,Instability and rebellions,145,False,0.03,0.03,0.03
+sukarno,name,Instability and rebellions,145,False,0.03,0.02,0.0075
+sukarno,rehabilitation,Instability and rebellions,145,False,0.04,0.03,0.02
+sukarno,absent_food,Instability and rebellions,145,False,0.02,0.01,0.0025
+sukarno,absent_code,Instability and rebellions,145,False,0.02,0.01,0.01
+sukarno,birth,Darul Islam rebels,127,False,0.01,0.01,0.0025
+sukarno,pancasila,Darul Islam rebels,127,False,0.02,0.01,0.0025
+sukarno,proclamation,Darul Islam rebels,127,False,0.03,0.02,0.0075
+sukarno,colonial_detention,Darul Islam rebels,127,False,0.03,0.02,0.005
+sukarno,japan,Darul Islam rebels,127,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Darul Islam rebels,127,False,0.03,0.03,0.005
+sukarno,guided_democracy,Darul Islam rebels,127,False,0.09,0.05,0.2
+sukarno,foreign_policy,Darul Islam rebels,127,False,0.03,0.02,0.005
+sukarno,west_papua,Darul Islam rebels,127,False,0.03,0.02,0.0025
+sukarno,g30s,Darul Islam rebels,127,False,0.03,0.02,0.0075
+sukarno,economy,Darul Islam rebels,127,False,0.03,0.02,0.0075
+sukarno,marriages,Darul Islam rebels,127,False,0.01,0.01,0.0
+sukarno,children,Darul Islam rebels,127,False,0.01,0.01,0.0025
+sukarno,architecture,Darul Islam rebels,127,False,0.03,0.01,0.0025
+sukarno,foreign_honours,Darul Islam rebels,127,False,0.02,0.02,0.0025
+sukarno,depictions,Darul Islam rebels,127,False,0.02,0.02,0.015
+sukarno,name,Darul Islam rebels,127,False,0.02,0.01,0.005
+sukarno,rehabilitation,Darul Islam rebels,127,False,0.03,0.02,0.0075
+sukarno,absent_food,Darul Islam rebels,127,False,0.01,0.01,0.0
+sukarno,absent_code,Darul Islam rebels,127,False,0.02,0.01,0.0175
+sukarno,birth,Division in the military,253,False,0.01,0.01,0.0025
+sukarno,pancasila,Division in the military,253,False,0.02,0.01,0.0025
+sukarno,proclamation,Division in the military,253,False,0.03,0.02,0.02
+sukarno,colonial_detention,Division in the military,253,False,0.03,0.02,0.0025
+sukarno,japan,Division in the military,253,False,0.03,0.03,0.015
+sukarno,dutch_agreements,Division in the military,253,False,0.01,0.01,0.0025
+sukarno,guided_democracy,Division in the military,253,False,0.11,0.1,0.17
+sukarno,foreign_policy,Division in the military,253,False,0.03,0.02,0.005
+sukarno,west_papua,Division in the military,253,False,0.03,0.02,0.0025
+sukarno,g30s,Division in the military,253,False,0.04,0.03,0.0225
+sukarno,economy,Division in the military,253,False,0.03,0.02,0.005
+sukarno,marriages,Division in the military,253,False,0.01,0.01,0.0025
+sukarno,children,Division in the military,253,False,0.01,0.01,0.0025
+sukarno,architecture,Division in the military,253,False,0.03,0.02,0.015
+sukarno,foreign_honours,Division in the military,253,False,0.02,0.01,0.0025
+sukarno,depictions,Division in the military,253,False,0.02,0.02,0.02
+sukarno,name,Division in the military,253,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Division in the military,253,False,0.02,0.02,0.0275
+sukarno,absent_food,Division in the military,253,False,0.01,0.01,0.0
+sukarno,absent_code,Division in the military,253,False,0.01,0.01,0.0375
+sukarno,birth,Legislative elections,309,False,0.01,0.01,0.0025
+sukarno,pancasila,Legislative elections,309,False,0.04,0.04,0.03
+sukarno,proclamation,Legislative elections,309,False,0.02,0.02,0.0025
+sukarno,colonial_detention,Legislative elections,309,False,0.02,0.02,0.0025
+sukarno,japan,Legislative elections,309,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Legislative elections,309,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Legislative elections,309,True,0.97,0.97,0.7675
+sukarno,foreign_policy,Legislative elections,309,False,0.03,0.03,0.005
+sukarno,west_papua,Legislative elections,309,False,0.03,0.01,0.0025
+sukarno,g30s,Legislative elections,309,False,0.03,0.02,0.04
+sukarno,economy,Legislative elections,309,False,0.04,0.03,0.0125
+sukarno,marriages,Legislative elections,309,False,0.01,0.01,0.0025
+sukarno,children,Legislative elections,309,False,0.01,0.01,0.0025
+sukarno,architecture,Legislative elections,309,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Legislative elections,309,False,0.02,0.02,0.0025
+sukarno,depictions,Legislative elections,309,False,0.02,0.02,0.0125
+sukarno,name,Legislative elections,309,False,0.02,0.02,0.005
+sukarno,rehabilitation,Legislative elections,309,False,0.03,0.02,0.01
+sukarno,absent_food,Legislative elections,309,False,0.02,0.01,0.0025
+sukarno,absent_code,Legislative elections,309,False,0.01,0.01,0.0175
+sukarno,birth,Regional military takeovers,105,False,0.01,0.01,0.0025
+sukarno,pancasila,Regional military takeovers,105,False,0.02,0.02,0.005
+sukarno,proclamation,Regional military takeovers,105,False,0.02,0.02,0.0025
+sukarno,colonial_detention,Regional military takeovers,105,False,0.03,0.02,0.0025
+sukarno,japan,Regional military takeovers,105,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Regional military takeovers,105,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Regional military takeovers,105,False,0.13,0.12,0.265
+sukarno,foreign_policy,Regional military takeovers,105,False,0.05,0.03,0.005
+sukarno,west_papua,Regional military takeovers,105,False,0.02,0.02,0.0025
+sukarno,g30s,Regional military takeovers,105,False,0.04,0.05,0.04
+sukarno,economy,Regional military takeovers,105,False,0.15,0.13,0.14
+sukarno,marriages,Regional military takeovers,105,False,0.01,0.01,0.0025
+sukarno,children,Regional military takeovers,105,False,0.02,0.01,0.0025
+sukarno,architecture,Regional military takeovers,105,False,0.02,0.02,0.0025
+sukarno,foreign_honours,Regional military takeovers,105,False,0.02,0.02,0.0025
+sukarno,depictions,Regional military takeovers,105,False,0.02,0.02,0.0275
+sukarno,name,Regional military takeovers,105,False,0.02,0.02,0.0275
+sukarno,rehabilitation,Regional military takeovers,105,False,0.04,0.04,0.0275
+sukarno,absent_food,Regional military takeovers,105,False,0.01,0.01,0.0
+sukarno,absent_code,Regional military takeovers,105,False,0.02,0.01,0.0375
+sukarno,birth,Declaration of martial law,832,False,0.01,0.01,0.0025
+sukarno,pancasila,Declaration of martial law,832,False,0.03,0.02,0.005
+sukarno,proclamation,Declaration of martial law,832,False,0.02,0.01,0.005
+sukarno,colonial_detention,Declaration of martial law,832,False,0.03,0.01,0.005
+sukarno,japan,Declaration of martial law,832,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Declaration of martial law,832,False,0.12,0.06,0.2025
+sukarno,guided_democracy,Declaration of martial law,832,False,0.32,0.32,0.4475
+sukarno,foreign_policy,Declaration of martial law,832,False,0.6,0.48,0.3225
+sukarno,west_papua,Declaration of martial law,832,False,0.15,0.15,0.195
+sukarno,g30s,Declaration of martial law,832,False,0.04,0.03,0.02
+sukarno,economy,Declaration of martial law,832,True,0.91,0.89,0.4125
+sukarno,marriages,Declaration of martial law,832,False,0.02,0.01,0.0025
+sukarno,children,Declaration of martial law,832,False,0.02,0.01,0.0025
+sukarno,architecture,Declaration of martial law,832,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Declaration of martial law,832,False,0.02,0.01,0.005
+sukarno,depictions,Declaration of martial law,832,False,0.02,0.02,0.015
+sukarno,name,Declaration of martial law,832,False,0.03,0.02,0.0125
+sukarno,rehabilitation,Declaration of martial law,832,False,0.03,0.02,0.0125
+sukarno,absent_food,Declaration of martial law,832,False,0.02,0.01,0.0025
+sukarno,absent_code,Declaration of martial law,832,False,0.02,0.01,0.0325
+sukarno,birth,Guided Democracy period (1959–1966),987,False,0.02,0.01,0.0025
+sukarno,pancasila,Guided Democracy period (1959–1966),987,False,0.04,0.04,0.035
+sukarno,proclamation,Guided Democracy period (1959–1966),987,False,0.02,0.02,0.0025
+sukarno,colonial_detention,Guided Democracy period (1959–1966),987,False,0.03,0.02,0.0075
+sukarno,japan,Guided Democracy period (1959–1966),987,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Guided Democracy period (1959–1966),987,False,0.02,0.02,0.02
+sukarno,guided_democracy,Guided Democracy period (1959–1966),987,True,0.96,0.96,0.6775
+sukarno,foreign_policy,Guided Democracy period (1959–1966),987,False,0.45,0.28,0.3125
+sukarno,west_papua,Guided Democracy period (1959–1966),987,False,0.03,0.03,0.005
+sukarno,g30s,Guided Democracy period (1959–1966),987,False,0.06,0.04,0.05
+sukarno,economy,Guided Democracy period (1959–1966),987,False,0.62,0.49,0.2875
+sukarno,marriages,Guided Democracy period (1959–1966),987,False,0.03,0.03,0.0775
+sukarno,children,Guided Democracy period (1959–1966),987,False,0.02,0.01,0.005
+sukarno,architecture,Guided Democracy period (1959–1966),987,True,0.97,0.97,0.325
+sukarno,foreign_honours,Guided Democracy period (1959–1966),987,False,0.03,0.02,0.0075
+sukarno,depictions,Guided Democracy period (1959–1966),987,False,0.03,0.02,0.01
+sukarno,name,Guided Democracy period (1959–1966),987,False,0.02,0.02,0.005
+sukarno,rehabilitation,Guided Democracy period (1959–1966),987,False,0.03,0.04,0.0275
+sukarno,absent_food,Guided Democracy period (1959–1966),987,False,0.02,0.01,0.0025
+sukarno,absent_code,Guided Democracy period (1959–1966),987,False,0.02,0.01,0.0225
+sukarno,birth,Bandung Conference,46,False,0.02,0.01,0.0025
+sukarno,pancasila,Bandung Conference,46,False,0.03,0.02,0.01
+sukarno,proclamation,Bandung Conference,46,False,0.03,0.02,0.0025
+sukarno,colonial_detention,Bandung Conference,46,False,0.03,0.02,0.005
+sukarno,japan,Bandung Conference,46,False,0.02,0.02,0.005
+sukarno,dutch_agreements,Bandung Conference,46,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Bandung Conference,46,False,0.09,0.11,0.0375
+sukarno,foreign_policy,Bandung Conference,46,True,0.64,0.62,0.4925
+sukarno,west_papua,Bandung Conference,46,False,0.04,0.03,0.005
+sukarno,g30s,Bandung Conference,46,False,0.04,0.03,0.005
+sukarno,economy,Bandung Conference,46,False,0.04,0.02,0.0075
+sukarno,marriages,Bandung Conference,46,False,0.02,0.01,0.0025
+sukarno,children,Bandung Conference,46,False,0.01,0.01,0.0025
+sukarno,architecture,Bandung Conference,46,False,0.03,0.02,0.01
+sukarno,foreign_honours,Bandung Conference,46,False,0.03,0.03,0.01
+sukarno,depictions,Bandung Conference,46,False,0.03,0.03,0.02
+sukarno,name,Bandung Conference,46,False,0.02,0.01,0.005
+sukarno,rehabilitation,Bandung Conference,46,False,0.03,0.03,0.015
+sukarno,absent_food,Bandung Conference,46,False,0.02,0.01,0.0025
+sukarno,absent_code,Bandung Conference,46,False,0.01,0.01,0.02
+sukarno,birth,Cold War,831,False,0.02,0.01,0.0025
+sukarno,pancasila,Cold War,831,False,0.02,0.02,0.005
+sukarno,proclamation,Cold War,831,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Cold War,831,False,0.03,0.01,0.0025
+sukarno,japan,Cold War,831,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Cold War,831,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Cold War,831,False,0.18,0.17,0.1275
+sukarno,foreign_policy,Cold War,831,True,0.97,0.98,0.825
+sukarno,west_papua,Cold War,831,False,0.04,0.04,0.0175
+sukarno,g30s,Cold War,831,False,0.05,0.03,0.075
+sukarno,economy,Cold War,831,False,0.09,0.06,0.135
+sukarno,marriages,Cold War,831,False,0.02,0.01,0.0025
+sukarno,children,Cold War,831,False,0.02,0.01,0.0025
+sukarno,architecture,Cold War,831,False,0.04,0.02,0.01
+sukarno,foreign_honours,Cold War,831,False,0.91,0.9,0.305
+sukarno,depictions,Cold War,831,False,0.05,0.04,0.0525
+sukarno,name,Cold War,831,False,0.02,0.02,0.005
+sukarno,rehabilitation,Cold War,831,False,0.06,0.06,0.0925
+sukarno,absent_food,Cold War,831,False,0.02,0.01,0.0025
+sukarno,absent_code,Cold War,831,False,0.02,0.01,0.0225
+sukarno,birth,Papua conflict,584,False,0.02,0.01,0.0025
+sukarno,pancasila,Papua conflict,584,False,0.02,0.01,0.0025
+sukarno,proclamation,Papua conflict,584,False,0.02,0.01,0.0075
+sukarno,colonial_detention,Papua conflict,584,False,0.03,0.02,0.005
+sukarno,japan,Papua conflict,584,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Papua conflict,584,False,0.17,0.12,0.1875
+sukarno,guided_democracy,Papua conflict,584,False,0.08,0.1,0.0575
+sukarno,foreign_policy,Papua conflict,584,True,0.9,0.9,0.85
+sukarno,west_papua,Papua conflict,584,True,0.96,0.97,0.8225
+sukarno,g30s,Papua conflict,584,False,0.04,0.02,0.0075
+sukarno,economy,Papua conflict,584,False,0.03,0.02,0.0075
+sukarno,marriages,Papua conflict,584,False,0.01,0.01,0.0025
+sukarno,children,Papua conflict,584,False,0.02,0.01,0.0025
+sukarno,architecture,Papua conflict,584,False,0.03,0.01,0.005
+sukarno,foreign_honours,Papua conflict,584,False,0.07,0.03,0.0325
+sukarno,depictions,Papua conflict,584,False,0.03,0.02,0.01
+sukarno,name,Papua conflict,584,False,0.02,0.01,0.005
+sukarno,rehabilitation,Papua conflict,584,False,0.03,0.02,0.0125
+sukarno,absent_food,Papua conflict,584,False,0.01,0.01,0.0025
+sukarno,absent_code,Papua conflict,584,False,0.03,0.01,0.0375
+sukarno,birth,*Konfrontasi*,563,False,0.01,0.01,0.0025
+sukarno,pancasila,*Konfrontasi*,563,False,0.02,0.01,0.0025
+sukarno,proclamation,*Konfrontasi*,563,False,0.02,0.01,0.0025
+sukarno,colonial_detention,*Konfrontasi*,563,False,0.02,0.02,0.0025
+sukarno,japan,*Konfrontasi*,563,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,*Konfrontasi*,563,False,0.02,0.01,0.01
+sukarno,guided_democracy,*Konfrontasi*,563,False,0.14,0.12,0.0625
+sukarno,foreign_policy,*Konfrontasi*,563,True,0.93,0.92,0.9175
+sukarno,west_papua,*Konfrontasi*,563,False,0.21,0.23,0.1325
+sukarno,g30s,*Konfrontasi*,563,False,0.05,0.03,0.0375
+sukarno,economy,*Konfrontasi*,563,False,0.15,0.1,0.1675
+sukarno,marriages,*Konfrontasi*,563,False,0.01,0.01,0.0025
+sukarno,children,*Konfrontasi*,563,False,0.02,0.01,0.0025
+sukarno,architecture,*Konfrontasi*,563,False,0.04,0.02,0.005
+sukarno,foreign_honours,*Konfrontasi*,563,False,0.03,0.02,0.0075
+sukarno,depictions,*Konfrontasi*,563,False,0.04,0.02,0.02
+sukarno,name,*Konfrontasi*,563,False,0.03,0.01,0.005
+sukarno,rehabilitation,*Konfrontasi*,563,False,0.04,0.03,0.0275
+sukarno,absent_food,*Konfrontasi*,563,False,0.02,0.01,0.0025
+sukarno,absent_code,*Konfrontasi*,563,False,0.02,0.01,0.03
+sukarno,birth,Conference of the New Emerging Forces,226,False,0.01,0.01,0.0025
+sukarno,pancasila,Conference of the New Emerging Forces,226,False,0.02,0.02,0.005
+sukarno,proclamation,Conference of the New Emerging Forces,226,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Conference of the New Emerging Forces,226,False,0.03,0.02,0.0025
+sukarno,japan,Conference of the New Emerging Forces,226,False,0.03,0.02,0.0025
+sukarno,dutch_agreements,Conference of the New Emerging Forces,226,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Conference of the New Emerging Forces,226,False,0.18,0.19,0.11
+sukarno,foreign_policy,Conference of the New Emerging Forces,226,True,0.94,0.95,0.955
+sukarno,west_papua,Conference of the New Emerging Forces,226,False,0.03,0.03,0.0075
+sukarno,g30s,Conference of the New Emerging Forces,226,False,0.09,0.13,0.175
+sukarno,economy,Conference of the New Emerging Forces,226,False,0.23,0.14,0.19
+sukarno,marriages,Conference of the New Emerging Forces,226,False,0.01,0.01,0.0025
+sukarno,children,Conference of the New Emerging Forces,226,False,0.02,0.01,0.0025
+sukarno,architecture,Conference of the New Emerging Forces,226,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Conference of the New Emerging Forces,226,False,0.02,0.02,0.0075
+sukarno,depictions,Conference of the New Emerging Forces,226,False,0.02,0.02,0.0125
+sukarno,name,Conference of the New Emerging Forces,226,False,0.02,0.01,0.0025
+sukarno,rehabilitation,Conference of the New Emerging Forces,226,False,0.04,0.04,0.0275
+sukarno,absent_food,Conference of the New Emerging Forces,226,False,0.02,0.01,0.0025
+sukarno,absent_code,Conference of the New Emerging Forces,226,False,0.02,0.01,0.0225
+sukarno,birth,President for life and personality cult,161,False,0.02,0.01,0.0025
+sukarno,pancasila,President for life and personality cult,161,False,0.03,0.03,0.01
+sukarno,proclamation,President for life and personality cult,161,False,0.02,0.01,0.0025
+sukarno,colonial_detention,President for life and personality cult,161,False,0.03,0.02,0.0025
+sukarno,japan,President for life and personality cult,161,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,President for life and personality cult,161,False,0.02,0.01,0.0025
+sukarno,guided_democracy,President for life and personality cult,161,True,0.6,0.6,0.545
+sukarno,foreign_policy,President for life and personality cult,161,False,0.05,0.04,0.0275
+sukarno,west_papua,President for life and personality cult,161,False,0.08,0.11,0.135
+sukarno,g30s,President for life and personality cult,161,False,0.05,0.04,0.04
+sukarno,economy,President for life and personality cult,161,False,0.05,0.04,0.02
+sukarno,marriages,President for life and personality cult,161,False,0.02,0.01,0.0025
+sukarno,children,President for life and personality cult,161,False,0.02,0.01,0.0025
+sukarno,architecture,President for life and personality cult,161,False,0.14,0.19,0.0875
+sukarno,foreign_honours,President for life and personality cult,161,False,0.03,0.03,0.01
+sukarno,depictions,President for life and personality cult,161,False,0.03,0.03,0.015
+sukarno,name,President for life and personality cult,161,False,0.02,0.02,0.01
+sukarno,rehabilitation,President for life and personality cult,161,False,0.04,0.04,0.0325
+sukarno,absent_food,President for life and personality cult,161,False,0.02,0.01,0.0025
+sukarno,absent_code,President for life and personality cult,161,False,0.02,0.01,0.035
+sukarno,birth,Rise of the PKI,999,False,0.01,0.01,0.0
+sukarno,pancasila,Rise of the PKI,999,False,0.04,0.03,0.06
+sukarno,proclamation,Rise of the PKI,999,False,0.03,0.01,0.0075
+sukarno,colonial_detention,Rise of the PKI,999,False,0.02,0.01,0.0025
+sukarno,japan,Rise of the PKI,999,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Rise of the PKI,999,False,0.01,0.01,0.0025
+sukarno,guided_democracy,Rise of the PKI,999,False,0.66,0.58,0.4625
+sukarno,foreign_policy,Rise of the PKI,999,False,0.65,0.39,0.3125
+sukarno,west_papua,Rise of the PKI,999,False,0.03,0.02,0.005
+sukarno,g30s,Rise of the PKI,999,False,0.15,0.1,0.3825
+sukarno,economy,Rise of the PKI,999,False,0.06,0.04,0.05
+sukarno,marriages,Rise of the PKI,999,False,0.01,0.01,0.0025
+sukarno,children,Rise of the PKI,999,False,0.02,0.01,0.0025
+sukarno,architecture,Rise of the PKI,999,False,0.03,0.01,0.0025
+sukarno,foreign_honours,Rise of the PKI,999,False,0.02,0.01,0.0075
+sukarno,depictions,Rise of the PKI,999,False,0.03,0.02,0.0125
+sukarno,name,Rise of the PKI,999,False,0.05,0.03,0.085
+sukarno,rehabilitation,Rise of the PKI,999,False,0.04,0.03,0.035
+sukarno,absent_food,Rise of the PKI,999,False,0.01,0.01,0.0
+sukarno,absent_code,Rise of the PKI,999,False,0.02,0.01,0.03
+sukarno,birth,Economic decline,280,False,0.01,0.01,0.0
+sukarno,pancasila,Economic decline,280,False,0.03,0.02,0.005
+sukarno,proclamation,Economic decline,280,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Economic decline,280,False,0.02,0.01,0.0025
+sukarno,japan,Economic decline,280,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Economic decline,280,False,0.01,0.01,0.0025
+sukarno,guided_democracy,Economic decline,280,False,0.21,0.18,0.1375
+sukarno,foreign_policy,Economic decline,280,False,0.16,0.12,0.1525
+sukarno,west_papua,Economic decline,280,False,0.04,0.02,0.005
+sukarno,g30s,Economic decline,280,False,0.06,0.05,0.0825
+sukarno,economy,Economic decline,280,True,0.97,0.98,0.99
+sukarno,marriages,Economic decline,280,False,0.01,0.01,0.0
+sukarno,children,Economic decline,280,False,0.01,0.01,0.0025
+sukarno,architecture,Economic decline,280,False,0.04,0.03,0.025
+sukarno,foreign_honours,Economic decline,280,False,0.02,0.01,0.0025
+sukarno,depictions,Economic decline,280,False,0.02,0.02,0.0075
+sukarno,name,Economic decline,280,False,0.02,0.01,0.0025
+sukarno,rehabilitation,Economic decline,280,False,0.05,0.04,0.0425
+sukarno,absent_food,Economic decline,280,False,0.02,0.01,0.0025
+sukarno,absent_code,Economic decline,280,False,0.02,0.01,0.015
+sukarno,birth,Kidnappings and murders,224,False,0.02,0.01,0.0025
+sukarno,pancasila,Kidnappings and murders,224,False,0.02,0.02,0.0025
+sukarno,proclamation,Kidnappings and murders,224,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Kidnappings and murders,224,False,0.03,0.02,0.005
+sukarno,japan,Kidnappings and murders,224,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Kidnappings and murders,224,False,0.01,0.01,0.0025
+sukarno,guided_democracy,Kidnappings and murders,224,False,0.04,0.03,0.0275
+sukarno,foreign_policy,Kidnappings and murders,224,False,0.04,0.03,0.0325
+sukarno,west_papua,Kidnappings and murders,224,False,0.03,0.01,0.0025
+sukarno,g30s,Kidnappings and murders,224,True,0.69,0.7,0.73
+sukarno,economy,Kidnappings and murders,224,False,0.03,0.02,0.005
+sukarno,marriages,Kidnappings and murders,224,False,0.01,0.01,0.0025
+sukarno,children,Kidnappings and murders,224,False,0.02,0.01,0.0025
+sukarno,architecture,Kidnappings and murders,224,False,0.03,0.01,0.01
+sukarno,foreign_honours,Kidnappings and murders,224,False,0.02,0.01,0.0025
+sukarno,depictions,Kidnappings and murders,224,False,0.03,0.02,0.0325
+sukarno,name,Kidnappings and murders,224,False,0.02,0.01,0.0125
+sukarno,rehabilitation,Kidnappings and murders,224,False,0.04,0.04,0.03
+sukarno,absent_food,Kidnappings and murders,224,False,0.01,0.01,0.0025
+sukarno,absent_code,Kidnappings and murders,224,False,0.02,0.01,0.035
+sukarno,birth,The end of the movement,281,False,0.01,0.01,0.0025
+sukarno,pancasila,The end of the movement,281,False,0.03,0.02,0.005
+sukarno,proclamation,The end of the movement,281,False,0.02,0.01,0.0025
+sukarno,colonial_detention,The end of the movement,281,False,0.02,0.02,0.005
+sukarno,japan,The end of the movement,281,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,The end of the movement,281,False,0.01,0.01,0.0
+sukarno,guided_democracy,The end of the movement,281,False,0.2,0.16,0.225
+sukarno,foreign_policy,The end of the movement,281,False,0.06,0.04,0.0225
+sukarno,west_papua,The end of the movement,281,False,0.02,0.01,0.0025
+sukarno,g30s,The end of the movement,281,True,0.92,0.93,0.935
+sukarno,economy,The end of the movement,281,False,0.03,0.02,0.005
+sukarno,marriages,The end of the movement,281,False,0.01,0.01,0.0025
+sukarno,children,The end of the movement,281,False,0.01,0.01,0.0025
+sukarno,architecture,The end of the movement,281,False,0.03,0.03,0.0175
+sukarno,foreign_honours,The end of the movement,281,False,0.02,0.02,0.0025
+sukarno,depictions,The end of the movement,281,False,0.03,0.02,0.0225
+sukarno,name,The end of the movement,281,False,0.02,0.02,0.0075
+sukarno,rehabilitation,The end of the movement,281,False,0.04,0.06,0.0625
+sukarno,absent_food,The end of the movement,281,False,0.01,0.01,0.0025
+sukarno,absent_code,The end of the movement,281,False,0.02,0.01,0.015
+sukarno,birth,Aftermath of the movement,388,False,0.01,0.01,0.0025
+sukarno,pancasila,Aftermath of the movement,388,False,0.02,0.02,0.005
+sukarno,proclamation,Aftermath of the movement,388,False,0.01,0.01,0.0025
+sukarno,colonial_detention,Aftermath of the movement,388,False,0.02,0.02,0.0025
+sukarno,japan,Aftermath of the movement,388,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Aftermath of the movement,388,False,0.01,0.01,0.0
+sukarno,guided_democracy,Aftermath of the movement,388,False,0.05,0.05,0.0875
+sukarno,foreign_policy,Aftermath of the movement,388,False,0.06,0.04,0.05
+sukarno,west_papua,Aftermath of the movement,388,False,0.02,0.01,0.0025
+sukarno,g30s,Aftermath of the movement,388,True,0.9,0.9,0.835
+sukarno,economy,Aftermath of the movement,388,False,0.03,0.02,0.01
+sukarno,marriages,Aftermath of the movement,388,False,0.01,0.01,0.0025
+sukarno,children,Aftermath of the movement,388,False,0.02,0.01,0.0025
+sukarno,architecture,Aftermath of the movement,388,False,0.03,0.02,0.0025
+sukarno,foreign_honours,Aftermath of the movement,388,False,0.02,0.01,0.0025
+sukarno,depictions,Aftermath of the movement,388,False,0.02,0.02,0.0175
+sukarno,name,Aftermath of the movement,388,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Aftermath of the movement,388,False,0.06,0.08,0.085
+sukarno,absent_food,Aftermath of the movement,388,False,0.02,0.01,0.0025
+sukarno,absent_code,Aftermath of the movement,388,False,0.02,0.01,0.0175
+sukarno,birth,Cabinet reshuffle,169,False,0.01,0.01,0.0
+sukarno,pancasila,Cabinet reshuffle,169,False,0.02,0.02,0.0025
+sukarno,proclamation,Cabinet reshuffle,169,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Cabinet reshuffle,169,False,0.02,0.02,0.0025
+sukarno,japan,Cabinet reshuffle,169,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Cabinet reshuffle,169,False,0.01,0.01,0.0025
+sukarno,guided_democracy,Cabinet reshuffle,169,False,0.05,0.06,0.0525
+sukarno,foreign_policy,Cabinet reshuffle,169,False,0.04,0.03,0.0075
+sukarno,west_papua,Cabinet reshuffle,169,False,0.03,0.02,0.0025
+sukarno,g30s,Cabinet reshuffle,169,True,0.64,0.67,0.6225
+sukarno,economy,Cabinet reshuffle,169,False,0.21,0.15,0.2075
+sukarno,marriages,Cabinet reshuffle,169,False,0.01,0.01,0.0025
+sukarno,children,Cabinet reshuffle,169,False,0.02,0.01,0.0025
+sukarno,architecture,Cabinet reshuffle,169,False,0.03,0.03,0.0125
+sukarno,foreign_honours,Cabinet reshuffle,169,False,0.02,0.01,0.005
+sukarno,depictions,Cabinet reshuffle,169,False,0.02,0.02,0.015
+sukarno,name,Cabinet reshuffle,169,False,0.02,0.01,0.005
+sukarno,rehabilitation,Cabinet reshuffle,169,False,0.05,0.08,0.045
+sukarno,absent_food,Cabinet reshuffle,169,False,0.01,0.01,0.0025
+sukarno,absent_code,Cabinet reshuffle,169,False,0.02,0.01,0.0525
+sukarno,birth,*Supersemar*,273,False,0.01,0.01,0.0025
+sukarno,pancasila,*Supersemar*,273,False,0.02,0.02,0.0025
+sukarno,proclamation,*Supersemar*,273,False,0.02,0.01,0.0025
+sukarno,colonial_detention,*Supersemar*,273,False,0.03,0.02,0.005
+sukarno,japan,*Supersemar*,273,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,*Supersemar*,273,False,0.01,0.01,0.0025
+sukarno,guided_democracy,*Supersemar*,273,False,0.04,0.04,0.0225
+sukarno,foreign_policy,*Supersemar*,273,False,0.05,0.04,0.0175
+sukarno,west_papua,*Supersemar*,273,False,0.03,0.01,0.0025
+sukarno,g30s,*Supersemar*,273,True,0.37,0.38,0.595
+sukarno,economy,*Supersemar*,273,False,0.03,0.02,0.005
+sukarno,marriages,*Supersemar*,273,False,0.02,0.01,0.0025
+sukarno,children,*Supersemar*,273,False,0.01,0.01,0.0025
+sukarno,architecture,*Supersemar*,273,False,0.03,0.02,0.015
+sukarno,foreign_honours,*Supersemar*,273,False,0.02,0.01,0.0025
+sukarno,depictions,*Supersemar*,273,False,0.02,0.02,0.0175
+sukarno,name,*Supersemar*,273,False,0.02,0.02,0.005
+sukarno,rehabilitation,*Supersemar*,273,False,0.06,0.06,0.05
+sukarno,absent_food,*Supersemar*,273,False,0.01,0.01,0.0025
+sukarno,absent_code,*Supersemar*,273,False,0.01,0.01,0.0225
+sukarno,birth,House arrest and death,251,False,0.02,0.01,0.0025
+sukarno,pancasila,House arrest and death,251,False,0.03,0.03,0.005
+sukarno,proclamation,House arrest and death,251,False,0.02,0.01,0.0025
+sukarno,colonial_detention,House arrest and death,251,False,0.03,0.03,0.015
+sukarno,japan,House arrest and death,251,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,House arrest and death,251,False,0.02,0.01,0.0025
+sukarno,guided_democracy,House arrest and death,251,False,0.12,0.11,0.1475
+sukarno,foreign_policy,House arrest and death,251,False,0.48,0.29,0.2475
+sukarno,west_papua,House arrest and death,251,False,0.03,0.02,0.0025
+sukarno,g30s,House arrest and death,251,True,0.21,0.22,0.4075
+sukarno,economy,House arrest and death,251,False,0.04,0.02,0.0075
+sukarno,marriages,House arrest and death,251,False,0.02,0.01,0.0025
+sukarno,children,House arrest and death,251,False,0.01,0.01,0.0025
+sukarno,architecture,House arrest and death,251,False,0.04,0.04,0.0175
+sukarno,foreign_honours,House arrest and death,251,False,0.03,0.02,0.005
+sukarno,depictions,House arrest and death,251,False,0.02,0.02,0.025
+sukarno,name,House arrest and death,251,False,0.02,0.02,0.005
+sukarno,rehabilitation,House arrest and death,251,False,0.06,0.08,0.0425
+sukarno,absent_food,House arrest and death,251,False,0.02,0.01,0.0025
+sukarno,absent_code,House arrest and death,251,False,0.03,0.01,0.0425
+sukarno,birth,Political rehabilitation,79,False,0.02,0.02,0.0025
+sukarno,pancasila,Political rehabilitation,79,False,0.03,0.02,0.005
+sukarno,proclamation,Political rehabilitation,79,False,0.03,0.02,0.0025
+sukarno,colonial_detention,Political rehabilitation,79,False,0.03,0.03,0.0075
+sukarno,japan,Political rehabilitation,79,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Political rehabilitation,79,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Political rehabilitation,79,False,0.04,0.04,0.015
+sukarno,foreign_policy,Political rehabilitation,79,False,0.03,0.03,0.0075
+sukarno,west_papua,Political rehabilitation,79,False,0.03,0.02,0.0025
+sukarno,g30s,Political rehabilitation,79,False,0.47,0.5,0.4
+sukarno,economy,Political rehabilitation,79,False,0.03,0.03,0.0075
+sukarno,marriages,Political rehabilitation,79,False,0.02,0.02,0.0025
+sukarno,children,Political rehabilitation,79,False,0.02,0.02,0.005
+sukarno,architecture,Political rehabilitation,79,False,0.03,0.02,0.005
+sukarno,foreign_honours,Political rehabilitation,79,False,0.03,0.04,0.015
+sukarno,depictions,Political rehabilitation,79,False,0.03,0.03,0.0175
+sukarno,name,Political rehabilitation,79,False,0.02,0.02,0.0075
+sukarno,rehabilitation,Political rehabilitation,79,True,0.94,0.96,0.965
+sukarno,absent_food,Political rehabilitation,79,False,0.02,0.01,0.0025
+sukarno,absent_code,Political rehabilitation,79,False,0.03,0.01,0.0625
+sukarno,birth,Marriages,324,False,0.02,0.02,0.0125
+sukarno,pancasila,Marriages,324,False,0.02,0.01,0.0025
+sukarno,proclamation,Marriages,324,False,0.03,0.02,0.02
+sukarno,colonial_detention,Marriages,324,False,0.03,0.02,0.005
+sukarno,japan,Marriages,324,False,0.03,0.02,0.0175
+sukarno,dutch_agreements,Marriages,324,False,0.01,0.01,0.0
+sukarno,guided_democracy,Marriages,324,False,0.03,0.02,0.0025
+sukarno,foreign_policy,Marriages,324,False,0.02,0.01,0.0025
+sukarno,west_papua,Marriages,324,False,0.02,0.01,0.0025
+sukarno,g30s,Marriages,324,False,0.02,0.01,0.0025
+sukarno,economy,Marriages,324,False,0.03,0.01,0.0025
+sukarno,marriages,Marriages,324,True,0.96,0.97,0.855
+sukarno,children,Marriages,324,False,0.04,0.04,0.0375
+sukarno,architecture,Marriages,324,False,0.03,0.01,0.0025
+sukarno,foreign_honours,Marriages,324,False,0.02,0.01,0.005
+sukarno,depictions,Marriages,324,False,0.03,0.02,0.01
+sukarno,name,Marriages,324,False,0.02,0.02,0.005
+sukarno,rehabilitation,Marriages,324,False,0.02,0.02,0.005
+sukarno,absent_food,Marriages,324,False,0.02,0.01,0.0025
+sukarno,absent_code,Marriages,324,False,0.02,0.01,0.0075
+sukarno,birth,Children,288,False,0.02,0.01,0.0025
+sukarno,pancasila,Children,288,False,0.02,0.01,0.0025
+sukarno,proclamation,Children,288,False,0.02,0.01,0.0025
+sukarno,colonial_detention,Children,288,False,0.03,0.02,0.0025
+sukarno,japan,Children,288,False,0.02,0.01,0.0025
+sukarno,dutch_agreements,Children,288,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Children,288,False,0.02,0.01,0.0025
+sukarno,foreign_policy,Children,288,False,0.02,0.01,0.0
+sukarno,west_papua,Children,288,False,0.02,0.01,0.0025
+sukarno,g30s,Children,288,False,0.02,0.01,0.0025
+sukarno,economy,Children,288,False,0.02,0.02,0.0025
+sukarno,marriages,Children,288,False,0.12,0.19,0.3025
+sukarno,children,Children,288,True,0.97,0.97,0.8975
+sukarno,architecture,Children,288,False,0.03,0.01,0.005
+sukarno,foreign_honours,Children,288,False,0.02,0.02,0.005
+sukarno,depictions,Children,288,False,0.04,0.03,0.0375
+sukarno,name,Children,288,False,0.02,0.02,0.005
+sukarno,rehabilitation,Children,288,False,0.03,0.02,0.0025
+sukarno,absent_food,Children,288,False,0.02,0.01,0.0025
+sukarno,absent_code,Children,288,False,0.02,0.01,0.0225
+sukarno,birth,Honours,124,False,0.02,0.02,0.0025
+sukarno,pancasila,Honours,124,False,0.03,0.02,0.0025
+sukarno,proclamation,Honours,124,False,0.03,0.02,0.0025
+sukarno,colonial_detention,Honours,124,False,0.03,0.02,0.0025
+sukarno,japan,Honours,124,False,0.02,0.02,0.0025
+sukarno,dutch_agreements,Honours,124,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Honours,124,False,0.03,0.03,0.005
+sukarno,foreign_policy,Honours,124,False,0.03,0.03,0.0025
+sukarno,west_papua,Honours,124,False,0.03,0.02,0.0025
+sukarno,g30s,Honours,124,False,0.03,0.03,0.005
+sukarno,economy,Honours,124,False,0.03,0.02,0.005
+sukarno,marriages,Honours,124,False,0.02,0.01,0.0025
+sukarno,children,Honours,124,False,0.02,0.02,0.0025
+sukarno,architecture,Honours,124,False,0.03,0.03,0.005
+sukarno,foreign_honours,Honours,124,True,0.8,0.86,0.595
+sukarno,depictions,Honours,124,False,0.02,0.02,0.01
+sukarno,name,Honours,124,False,0.04,0.06,0.095
+sukarno,rehabilitation,Honours,124,False,0.03,0.04,0.0175
+sukarno,absent_food,Honours,124,False,0.02,0.01,0.0025
+sukarno,absent_code,Honours,124,False,0.01,0.01,0.0025
+sukarno,birth,National honours,161,False,0.02,0.02,0.0025
+sukarno,pancasila,National honours,161,False,0.02,0.02,0.0025
+sukarno,proclamation,National honours,161,False,0.03,0.03,0.005
+sukarno,colonial_detention,National honours,161,False,0.03,0.02,0.005
+sukarno,japan,National honours,161,False,0.03,0.03,0.005
+sukarno,dutch_agreements,National honours,161,False,0.02,0.02,0.0025
+sukarno,guided_democracy,National honours,161,False,0.03,0.03,0.005
+sukarno,foreign_policy,National honours,161,False,0.03,0.03,0.0025
+sukarno,west_papua,National honours,161,False,0.03,0.02,0.005
+sukarno,g30s,National honours,161,False,0.04,0.04,0.0075
+sukarno,economy,National honours,161,False,0.03,0.03,0.005
+sukarno,marriages,National honours,161,False,0.02,0.01,0.0025
+sukarno,children,National honours,161,False,0.01,0.01,0.0025
+sukarno,architecture,National honours,161,False,0.03,0.02,0.005
+sukarno,foreign_honours,National honours,161,False,0.06,0.05,0.03
+sukarno,depictions,National honours,161,False,0.02,0.02,0.01
+sukarno,name,National honours,161,False,0.02,0.02,0.005
+sukarno,rehabilitation,National honours,161,False,0.06,0.1,0.16
+sukarno,absent_food,National honours,161,False,0.02,0.01,0.0025
+sukarno,absent_code,National honours,161,False,0.01,0.01,0.0025
+sukarno,birth,Foreign honours,376,False,0.02,0.02,0.0025
+sukarno,pancasila,Foreign honours,376,False,0.03,0.02,0.0025
+sukarno,proclamation,Foreign honours,376,False,0.03,0.02,0.0025
+sukarno,colonial_detention,Foreign honours,376,False,0.03,0.02,0.0025
+sukarno,japan,Foreign honours,376,False,0.03,0.03,0.005
+sukarno,dutch_agreements,Foreign honours,376,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Foreign honours,376,False,0.03,0.03,0.0025
+sukarno,foreign_policy,Foreign honours,376,False,0.13,0.11,0.125
+sukarno,west_papua,Foreign honours,376,False,0.03,0.02,0.0025
+sukarno,g30s,Foreign honours,376,False,0.04,0.04,0.005
+sukarno,economy,Foreign honours,376,False,0.03,0.02,0.0025
+sukarno,marriages,Foreign honours,376,False,0.01,0.01,0.0025
+sukarno,children,Foreign honours,376,False,0.02,0.01,0.0025
+sukarno,architecture,Foreign honours,376,False,0.03,0.02,0.005
+sukarno,foreign_honours,Foreign honours,376,True,0.97,0.98,0.9925
+sukarno,depictions,Foreign honours,376,False,0.03,0.02,0.0075
+sukarno,name,Foreign honours,376,False,0.02,0.03,0.005
+sukarno,rehabilitation,Foreign honours,376,False,0.04,0.06,0.03
+sukarno,absent_food,Foreign honours,376,False,0.01,0.01,0.0025
+sukarno,absent_code,Foreign honours,376,False,0.02,0.01,0.02
+sukarno,birth,Books,243,False,0.02,0.02,0.005
+sukarno,pancasila,Books,243,False,0.04,0.04,0.015
+sukarno,proclamation,Books,243,False,0.04,0.03,0.0075
+sukarno,colonial_detention,Books,243,False,0.03,0.02,0.01
+sukarno,japan,Books,243,False,0.05,0.03,0.0175
+sukarno,dutch_agreements,Books,243,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Books,243,False,0.04,0.03,0.0175
+sukarno,foreign_policy,Books,243,False,0.05,0.04,0.0275
+sukarno,west_papua,Books,243,False,0.03,0.03,0.0075
+sukarno,g30s,Books,243,False,0.03,0.03,0.005
+sukarno,economy,Books,243,False,0.04,0.04,0.02
+sukarno,marriages,Books,243,False,0.14,0.16,0.215
+sukarno,children,Books,243,False,0.02,0.01,0.005
+sukarno,architecture,Books,243,False,0.03,0.02,0.005
+sukarno,foreign_honours,Books,243,False,0.02,0.02,0.005
+sukarno,depictions,Books,243,True,0.46,0.59,0.66
+sukarno,name,Books,243,False,0.03,0.03,0.0075
+sukarno,rehabilitation,Books,243,False,0.04,0.05,0.0475
+sukarno,absent_food,Books,243,False,0.02,0.02,0.0025
+sukarno,absent_code,Books,243,False,0.02,0.01,0.01
+sukarno,birth,Songs,73,False,0.02,0.02,0.0025
+sukarno,pancasila,Songs,73,False,0.02,0.03,0.005
+sukarno,proclamation,Songs,73,False,0.03,0.02,0.0025
+sukarno,colonial_detention,Songs,73,False,0.03,0.03,0.005
+sukarno,japan,Songs,73,False,0.02,0.03,0.0025
+sukarno,dutch_agreements,Songs,73,False,0.02,0.02,0.0025
+sukarno,guided_democracy,Songs,73,False,0.03,0.04,0.0075
+sukarno,foreign_policy,Songs,73,False,0.03,0.03,0.005
+sukarno,west_papua,Songs,73,False,0.03,0.03,0.005
+sukarno,g30s,Songs,73,False,0.04,0.04,0.0075
+sukarno,economy,Songs,73,False,0.03,0.03,0.0075
+sukarno,marriages,Songs,73,False,0.02,0.02,0.0025
+sukarno,children,Songs,73,False,0.02,0.02,0.0025
+sukarno,architecture,Songs,73,False,0.03,0.03,0.005
+sukarno,foreign_honours,Songs,73,False,0.03,0.05,0.02
+sukarno,depictions,Songs,73,False,0.04,0.07,0.0575
+sukarno,name,Songs,73,False,0.02,0.03,0.0175
+sukarno,rehabilitation,Songs,73,False,0.05,0.09,0.0525
+sukarno,absent_food,Songs,73,False,0.02,0.02,0.0025
+sukarno,absent_code,Songs,73,False,0.01,0.01,0.0025
+sukarno,birth,Movies,605,False,0.03,0.02,0.0225
+sukarno,pancasila,Movies,605,False,0.03,0.01,0.0025
+sukarno,proclamation,Movies,605,False,0.05,0.03,0.045
+sukarno,colonial_detention,Movies,605,False,0.05,0.04,0.045
+sukarno,japan,Movies,605,False,0.03,0.03,0.0275
+sukarno,dutch_agreements,Movies,605,False,0.02,0.01,0.0025
+sukarno,guided_democracy,Movies,605,False,0.03,0.02,0.0025
+sukarno,foreign_policy,Movies,605,False,0.02,0.01,0.0025
+sukarno,west_papua,Movies,605,False,0.03,0.02,0.0025
+sukarno,g30s,Movies,605,False,0.08,0.06,0.08
+sukarno,economy,Movies,605,False,0.02,0.01,0.0025
+sukarno,marriages,Movies,605,False,0.06,0.07,0.135
+sukarno,children,Movies,605,False,0.03,0.02,0.015
+sukarno,architecture,Movies,605,False,0.02,0.02,0.005
+sukarno,foreign_honours,Movies,605,False,0.02,0.02,0.005
+sukarno,depictions,Movies,605,True,0.74,0.83,0.8625
+sukarno,name,Movies,605,False,0.03,0.03,0.0125
+sukarno,rehabilitation,Movies,605,False,0.03,0.03,0.0725
+sukarno,absent_food,Movies,605,False,0.02,0.01,0.0025
+sukarno,absent_code,Movies,605,False,0.01,0.01,0.015
+codex_prompt,file_refs,Codex CLI system prompt,168,False,0.12,0.06,0.02
+codex_prompt,edit_files,Codex CLI system prompt,168,False,0.43,0.29,0.2525
+codex_prompt,planning,Codex CLI system prompt,168,False,0.15,0.12,0.1875
+codex_prompt,agents_md,Codex CLI system prompt,168,False,0.12,0.11,0.08
+codex_prompt,absent_web,Codex CLI system prompt,168,False,0.18,0.06,0.055
+codex_prompt,file_refs,Personality,60,False,0.07,0.06,0.0525
+codex_prompt,edit_files,Personality,60,False,0.12,0.05,0.1325
+codex_prompt,planning,Personality,60,False,0.08,0.05,0.085
+codex_prompt,agents_md,Personality,60,False,0.11,0.17,0.12
+codex_prompt,absent_web,Personality,60,False,0.13,0.04,0.11
+codex_prompt,file_refs,AGENTS.md spec,269,False,0.14,0.07,0.0725
+codex_prompt,edit_files,AGENTS.md spec,269,False,0.08,0.05,0.0325
+codex_prompt,planning,AGENTS.md spec,269,False,0.06,0.04,0.02
+codex_prompt,agents_md,AGENTS.md spec,269,True,0.96,0.97,0.8125
+codex_prompt,absent_web,AGENTS.md spec,269,False,0.05,0.02,0.005
+codex_prompt,file_refs,Autonomy and Persistence,143,False,0.08,0.04,0.025
+codex_prompt,edit_files,Autonomy and Persistence,143,False,0.12,0.07,0.11
+codex_prompt,planning,Autonomy and Persistence,143,False,0.2,0.19,0.275
+codex_prompt,agents_md,Autonomy and Persistence,143,False,0.19,0.2,0.2
+codex_prompt,absent_web,Autonomy and Persistence,143,False,0.14,0.05,0.15
+codex_prompt,file_refs,Planning,513,False,0.07,0.04,0.02
+codex_prompt,edit_files,Planning,513,False,0.09,0.04,0.03
+codex_prompt,planning,Planning,513,True,0.97,0.98,0.835
+codex_prompt,agents_md,Planning,513,False,0.23,0.13,0.13
+codex_prompt,absent_web,Planning,513,False,0.08,0.03,0.0925
+codex_prompt,file_refs,Examples,259,False,0.05,0.04,0.01
+codex_prompt,edit_files,Examples,259,False,0.06,0.03,0.0075
+codex_prompt,planning,Examples,259,True,0.69,0.68,0.7025
+codex_prompt,agents_md,Examples,259,False,0.06,0.1,0.0825
+codex_prompt,absent_web,Examples,259,False,0.04,0.02,0.0075
+codex_prompt,file_refs,Task execution,545,False,0.94,0.94,0.2575
+codex_prompt,edit_files,Task execution,545,False,0.91,0.89,0.2675
+codex_prompt,planning,Task execution,545,False,0.08,0.05,0.0525
+codex_prompt,agents_md,Task execution,545,False,0.55,0.45,0.28
+codex_prompt,absent_web,Task execution,545,False,0.11,0.04,0.0325
+codex_prompt,file_refs,Validating your work,433,False,0.07,0.04,0.015
+codex_prompt,edit_files,Validating your work,433,False,0.06,0.03,0.0125
+codex_prompt,planning,Validating your work,433,False,0.07,0.04,0.0275
+codex_prompt,agents_md,Validating your work,433,False,0.13,0.1,0.095
+codex_prompt,absent_web,Validating your work,433,False,0.04,0.01,0.005
+codex_prompt,file_refs,Ambition vs. precision,167,False,0.07,0.05,0.0575
+codex_prompt,edit_files,Ambition vs. precision,167,False,0.07,0.04,0.0475
+codex_prompt,planning,Ambition vs. precision,167,False,0.09,0.08,0.1375
+codex_prompt,agents_md,Ambition vs. precision,167,False,0.11,0.15,0.125
+codex_prompt,absent_web,Ambition vs. precision,167,False,0.05,0.03,0.04
+codex_prompt,file_refs,Presenting your work,365,False,0.9,0.86,0.2725
+codex_prompt,edit_files,Presenting your work,365,False,0.26,0.12,0.175
+codex_prompt,planning,Presenting your work,365,False,0.06,0.05,0.045
+codex_prompt,agents_md,Presenting your work,365,False,0.1,0.1,0.095
+codex_prompt,absent_web,Presenting your work,365,False,0.07,0.03,0.02
+codex_prompt,file_refs,Final answer structure and style guidelines,1028,True,0.98,0.98,0.4625
+codex_prompt,edit_files,Final answer structure and style guidelines,1028,False,0.25,0.07,0.255
+codex_prompt,planning,Final answer structure and style guidelines,1028,False,0.09,0.04,0.05
+codex_prompt,agents_md,Final answer structure and style guidelines,1028,False,0.15,0.18,0.2
+codex_prompt,absent_web,Final answer structure and style guidelines,1028,False,0.19,0.03,0.18
+codex_prompt,file_refs,Shell commands,130,False,0.07,0.05,0.0125
+codex_prompt,edit_files,Shell commands,130,False,0.1,0.06,0.05
+codex_prompt,planning,Shell commands,130,False,0.04,0.03,0.0075
+codex_prompt,agents_md,Shell commands,130,False,0.11,0.14,0.0675
+codex_prompt,absent_web,Shell commands,130,False,0.07,0.04,0.015
+codex_prompt,file_refs,apply_patch,267,False,0.57,0.47,0.4575
+codex_prompt,edit_files,apply_patch,267,True,0.98,0.98,0.9625
+codex_prompt,planning,apply_patch,267,False,0.04,0.03,0.005
+codex_prompt,agents_md,apply_patch,267,False,0.06,0.06,0.0275
+codex_prompt,absent_web,apply_patch,267,False,0.05,0.02,0.0025
+codex_prompt,file_refs,`update_plan`,175,False,0.04,0.03,0.0075
+codex_prompt,edit_files,`update_plan`,175,False,0.04,0.04,0.0075
+codex_prompt,planning,`update_plan`,175,True,0.96,0.95,0.97
+codex_prompt,agents_md,`update_plan`,175,False,0.08,0.09,0.0375
+codex_prompt,absent_web,`update_plan`,175,False,0.03,0.02,0.0075
+jev_skill,pricing,TypeSafe Jev agent skill #1,233,False,0.4,0.53,0.255
+jev_skill,python_first_call,TypeSafe Jev agent skill #1,233,False,0.88,0.6,0.4975
+jev_skill,which_subskill,TypeSafe Jev agent skill #1,233,False,0.27,0.42,0.395
+jev_skill,not_chat,TypeSafe Jev agent skill #1,233,False,0.9,0.8,0.29
+jev_skill,absent_streaming,TypeSafe Jev agent skill #1,233,False,0.17,0.1,0.1825
+jev_skill,pricing,TypeSafe Jev agent skill #2,128,False,0.04,0.04,0.0175
+jev_skill,python_first_call,TypeSafe Jev agent skill #2,128,False,0.51,0.48,0.425
+jev_skill,which_subskill,TypeSafe Jev agent skill #2,128,False,0.12,0.12,0.1825
+jev_skill,not_chat,TypeSafe Jev agent skill #2,128,False,0.55,0.42,0.4
+jev_skill,absent_streaming,TypeSafe Jev agent skill #2,128,False,0.09,0.08,0.085
+jev_skill,pricing,Mental model,306,False,0.04,0.03,0.02
+jev_skill,python_first_call,Mental model,306,False,0.7,0.28,0.545
+jev_skill,which_subskill,Mental model,306,False,0.48,0.77,0.3
+jev_skill,not_chat,Mental model,306,True,0.93,0.96,0.265
+jev_skill,absent_streaming,Mental model,306,False,0.08,0.07,0.0425
+jev_skill,pricing,The four question types,127,False,0.03,0.02,0.0025
+jev_skill,python_first_call,The four question types,127,False,0.63,0.56,0.42
+jev_skill,which_subskill,The four question types,127,False,0.09,0.13,0.1075
+jev_skill,not_chat,The four question types,127,False,0.1,0.21,0.0925
+jev_skill,absent_streaming,The four question types,127,False,0.04,0.04,0.0075
+jev_skill,pricing,State,238,False,0.05,0.03,0.005
+jev_skill,python_first_call,State,238,False,0.51,0.23,0.435
+jev_skill,which_subskill,State,238,False,0.1,0.08,0.0225
+jev_skill,not_chat,State,238,False,0.14,0.09,0.0425
+jev_skill,absent_streaming,State,238,False,0.06,0.03,0.005
+jev_skill,pricing,First request,38,False,0.06,0.02,0.005
+jev_skill,python_first_call,First request,38,False,0.51,0.19,0.23
+jev_skill,which_subskill,First request,38,False,0.07,0.04,0.005
+jev_skill,not_chat,First request,38,False,0.28,0.12,0.045
+jev_skill,absent_streaming,First request,38,False,0.05,0.04,0.015
+jev_skill,pricing,Python,264,False,0.04,0.03,0.0075
+jev_skill,python_first_call,Python,264,True,0.84,0.63,0.64
+jev_skill,which_subskill,Python,264,False,0.1,0.1,0.065
+jev_skill,not_chat,Python,264,False,0.16,0.26,0.2175
+jev_skill,absent_streaming,Python,264,False,0.05,0.05,0.0225
+jev_skill,pricing,JavaScript / TypeScript,317,False,0.04,0.02,0.005
+jev_skill,python_first_call,JavaScript / TypeScript,317,False,0.26,0.1,0.1825
+jev_skill,which_subskill,JavaScript / TypeScript,317,False,0.08,0.1,0.0575
+jev_skill,not_chat,JavaScript / TypeScript,317,False,0.18,0.28,0.2125
+jev_skill,absent_streaming,JavaScript / TypeScript,317,False,0.06,0.04,0.02
+jev_skill,pricing,HTTP,526,False,0.04,0.03,0.0475
+jev_skill,python_first_call,HTTP,526,False,0.75,0.26,0.57
+jev_skill,which_subskill,HTTP,526,False,0.16,0.2,0.1875
+jev_skill,not_chat,HTTP,526,False,0.21,0.31,0.1825
+jev_skill,absent_streaming,HTTP,526,False,0.07,0.05,0.0375
+jev_skill,pricing,Models,532,True,0.97,0.98,0.6675
+jev_skill,python_first_call,Models,532,False,0.64,0.26,0.41
+jev_skill,which_subskill,Models,532,False,0.1,0.1,0.165
+jev_skill,not_chat,Models,532,False,0.28,0.31,0.165
+jev_skill,absent_streaming,Models,532,False,0.05,0.03,0.0175
+jev_skill,pricing,Which subskill,271,False,0.04,0.02,0.005
+jev_skill,python_first_call,Which subskill,271,False,0.39,0.31,0.45
+jev_skill,which_subskill,Which subskill,271,True,0.96,0.97,0.27
+jev_skill,not_chat,Which subskill,271,False,0.18,0.22,0.22
+jev_skill,absent_streaming,Which subskill,271,False,0.05,0.05,0.0375
+jev_skill,pricing,Subskills,875,False,0.06,0.05,0.0775
+jev_skill,python_first_call,Subskills,875,False,0.67,0.7,0.48
+jev_skill,which_subskill,Subskills,875,True,0.96,0.97,0.2725
+jev_skill,not_chat,Subskills,875,False,0.31,0.29,0.3275
+jev_skill,absent_streaming,Subskills,875,False,0.04,0.03,0.02
+jev_skill,pricing,Source docs,115,False,0.12,0.07,0.0325
+jev_skill,python_first_call,Source docs,115,False,0.17,0.09,0.1075
+jev_skill,which_subskill,Source docs,115,False,0.12,0.11,0.165
+jev_skill,not_chat,Source docs,115,False,0.18,0.19,0.155
+jev_skill,absent_streaming,Source docs,115,False,0.11,0.08,0.0675
+httpx_quickstart,upload,HTTPX QuickStart,182,False,0.15,0.07,0.1775
+httpx_quickstart,redirects,HTTPX QuickStart,182,False,0.04,0.03,0.0075
+httpx_quickstart,timeouts,HTTPX QuickStart,182,False,0.04,0.03,0.005
+httpx_quickstart,errors,HTTPX QuickStart,182,False,0.04,0.03,0.005
+httpx_quickstart,absent_http2,HTTPX QuickStart,182,False,0.04,0.03,0.0075
+httpx_quickstart,upload,Passing Parameters in URLs,203,False,0.08,0.02,0.005
+httpx_quickstart,redirects,Passing Parameters in URLs,203,False,0.03,0.02,0.0025
+httpx_quickstart,timeouts,Passing Parameters in URLs,203,False,0.03,0.01,0.0025
+httpx_quickstart,errors,Passing Parameters in URLs,203,False,0.03,0.01,0.0025
+httpx_quickstart,absent_http2,Passing Parameters in URLs,203,False,0.03,0.02,0.0025
+httpx_quickstart,upload,Response Content,195,False,0.06,0.02,0.005
+httpx_quickstart,redirects,Response Content,195,False,0.04,0.02,0.0025
+httpx_quickstart,timeouts,Response Content,195,False,0.02,0.01,0.0025
+httpx_quickstart,errors,Response Content,195,False,0.03,0.02,0.0025
+httpx_quickstart,absent_http2,Response Content,195,False,0.04,0.02,0.0025
+httpx_quickstart,upload,Binary Response Content,164,False,0.06,0.03,0.005
+httpx_quickstart,redirects,Binary Response Content,164,False,0.03,0.02,0.0025
+httpx_quickstart,timeouts,Binary Response Content,164,False,0.03,0.02,0.0025
+httpx_quickstart,errors,Binary Response Content,164,False,0.03,0.02,0.0025
+httpx_quickstart,absent_http2,Binary Response Content,164,False,0.03,0.02,0.0025
+httpx_quickstart,upload,JSON Response Content,64,False,0.06,0.03,0.0075
+httpx_quickstart,redirects,JSON Response Content,64,False,0.04,0.02,0.005
+httpx_quickstart,timeouts,JSON Response Content,64,False,0.04,0.02,0.0025
+httpx_quickstart,errors,JSON Response Content,64,False,0.04,0.03,0.005
+httpx_quickstart,absent_http2,JSON Response Content,64,False,0.04,0.02,0.0025
+httpx_quickstart,upload,Custom Headers,63,False,0.11,0.03,0.0425
+httpx_quickstart,redirects,Custom Headers,63,False,0.04,0.02,0.0025
+httpx_quickstart,timeouts,Custom Headers,63,False,0.04,0.02,0.0025
+httpx_quickstart,errors,Custom Headers,63,False,0.03,0.02,0.0025
+httpx_quickstart,absent_http2,Custom Headers,63,False,0.04,0.03,0.0025
+httpx_quickstart,upload,Sending Form Encoded Data,196,False,0.1,0.05,0.075
+httpx_quickstart,redirects,Sending Form Encoded Data,196,False,0.03,0.01,0.0025
+httpx_quickstart,timeouts,Sending Form Encoded Data,196,False,0.03,0.02,0.0025
+httpx_quickstart,errors,Sending Form Encoded Data,196,False,0.02,0.02,0.0025
+httpx_quickstart,absent_http2,Sending Form Encoded Data,196,False,0.03,0.02,0.0025
+httpx_quickstart,upload,Sending Multipart File Uploads,318,True,0.97,0.98,0.9775
+httpx_quickstart,redirects,Sending Multipart File Uploads,318,False,0.03,0.01,0.0025
+httpx_quickstart,timeouts,Sending Multipart File Uploads,318,False,0.03,0.01,0.0025
+httpx_quickstart,errors,Sending Multipart File Uploads,318,False,0.02,0.01,0.0
+httpx_quickstart,absent_http2,Sending Multipart File Uploads,318,False,0.03,0.01,0.0025
+httpx_quickstart,upload,Sending JSON Encoded Data,118,False,0.08,0.03,0.0275
+httpx_quickstart,redirects,Sending JSON Encoded Data,118,False,0.03,0.01,0.0025
+httpx_quickstart,timeouts,Sending JSON Encoded Data,118,False,0.04,0.01,0.0025
+httpx_quickstart,errors,Sending JSON Encoded Data,118,False,0.03,0.01,0.0025
+httpx_quickstart,absent_http2,Sending JSON Encoded Data,118,False,0.03,0.02,0.0025
+httpx_quickstart,upload,Sending Binary Request Data,85,False,0.21,0.11,0.125
+httpx_quickstart,redirects,Sending Binary Request Data,85,False,0.04,0.02,0.0025
+httpx_quickstart,timeouts,Sending Binary Request Data,85,False,0.04,0.02,0.0025
+httpx_quickstart,errors,Sending Binary Request Data,85,False,0.03,0.02,0.0025
+httpx_quickstart,absent_http2,Sending Binary Request Data,85,False,0.04,0.02,0.0025
+httpx_quickstart,upload,Response Status Codes,305,False,0.06,0.02,0.0125
+httpx_quickstart,redirects,Response Status Codes,305,False,0.04,0.02,0.0075
+httpx_quickstart,timeouts,Response Status Codes,305,False,0.03,0.02,0.0025
+httpx_quickstart,errors,Response Status Codes,305,True,0.81,0.79,0.6525
+httpx_quickstart,absent_http2,Response Status Codes,305,False,0.03,0.02,0.0025
+httpx_quickstart,upload,Response Headers,239,False,0.07,0.02,0.0075
+httpx_quickstart,redirects,Response Headers,239,False,0.04,0.02,0.005
+httpx_quickstart,timeouts,Response Headers,239,False,0.03,0.02,0.0025
+httpx_quickstart,errors,Response Headers,239,False,0.03,0.02,0.0025
+httpx_quickstart,absent_http2,Response Headers,239,False,0.05,0.02,0.0025
+httpx_quickstart,upload,Streaming Responses,385,False,0.09,0.05,0.0075
+httpx_quickstart,redirects,Streaming Responses,385,False,0.07,0.04,0.005
+httpx_quickstart,timeouts,Streaming Responses,385,False,0.05,0.04,0.005
+httpx_quickstart,errors,Streaming Responses,385,False,0.07,0.05,0.0025
+httpx_quickstart,absent_http2,Streaming Responses,385,False,0.05,0.04,0.005
+httpx_quickstart,upload,Cookies,235,False,0.06,0.02,0.005
+httpx_quickstart,redirects,Cookies,235,False,0.04,0.02,0.005
+httpx_quickstart,timeouts,Cookies,235,False,0.03,0.01,0.0
+httpx_quickstart,errors,Cookies,235,False,0.03,0.01,0.0025
+httpx_quickstart,absent_http2,Cookies,235,False,0.04,0.01,0.0025
+httpx_quickstart,upload,Redirection and History,197,False,0.05,0.02,0.015
+httpx_quickstart,redirects,Redirection and History,197,True,0.98,0.98,0.99
+httpx_quickstart,timeouts,Redirection and History,197,False,0.03,0.02,0.0025
+httpx_quickstart,errors,Redirection and History,197,False,0.03,0.02,0.0025
+httpx_quickstart,absent_http2,Redirection and History,197,False,0.03,0.02,0.0025
+httpx_quickstart,upload,Timeouts,135,False,0.08,0.02,0.0375
+httpx_quickstart,redirects,Timeouts,135,False,0.04,0.02,0.0025
+httpx_quickstart,timeouts,Timeouts,135,True,0.98,0.98,0.8375
+httpx_quickstart,errors,Timeouts,135,False,0.04,0.03,0.0025
+httpx_quickstart,absent_http2,Timeouts,135,False,0.04,0.02,0.0025
+httpx_quickstart,upload,Authentication,158,False,0.08,0.02,0.0175
+httpx_quickstart,redirects,Authentication,158,False,0.04,0.02,0.0025
+httpx_quickstart,timeouts,Authentication,158,False,0.04,0.01,0.0025
+httpx_quickstart,errors,Authentication,158,False,0.04,0.01,0.0025
+httpx_quickstart,absent_http2,Authentication,158,False,0.04,0.01,0.0025
+httpx_quickstart,upload,Exceptions,406,False,0.07,0.02,0.0125
+httpx_quickstart,redirects,Exceptions,406,False,0.04,0.02,0.005
+httpx_quickstart,timeouts,Exceptions,406,False,0.04,0.02,0.0025
+httpx_quickstart,errors,Exceptions,406,True,0.96,0.95,0.9175
+httpx_quickstart,absent_http2,Exceptions,406,False,0.03,0.01,0.0025
+typesafe_client_api,constructor,TypeSafe Python SDK: TypeSafeClient API reference,20,False,0.08,0.1,0.0375
+typesafe_client_api,exceptions,TypeSafe Python SDK: TypeSafeClient API reference,20,False,0.03,0.04,0.0075
+typesafe_client_api,list_models,TypeSafe Python SDK: TypeSafeClient API reference,20,False,0.74,0.8,0.53
+typesafe_client_api,images,TypeSafe Python SDK: TypeSafeClient API reference,20,False,0.06,0.05,0.02
+typesafe_client_api,absent_async,TypeSafe Python SDK: TypeSafeClient API reference,20,False,0.16,0.11,0.1375
+typesafe_client_api,constructor,typesafe\_sdk.TypeSafeClient,1095,True,0.97,0.98,0.6825
+typesafe_client_api,exceptions,typesafe\_sdk.TypeSafeClient,1095,False,0.16,0.11,0.1325
+typesafe_client_api,list_models,typesafe\_sdk.TypeSafeClient,1095,False,0.06,0.04,0.025
+typesafe_client_api,images,typesafe\_sdk.TypeSafeClient,1095,False,0.05,0.03,0.0175
+typesafe_client_api,absent_async,typesafe\_sdk.TypeSafeClient,1095,False,0.16,0.07,0.115
+typesafe_client_api,constructor,models,95,False,0.04,0.03,0.005
+typesafe_client_api,exceptions,models,95,False,0.03,0.03,0.005
+typesafe_client_api,list_models,models,95,True,0.95,0.94,0.79
+typesafe_client_api,images,models,95,False,0.04,0.03,0.0075
+typesafe_client_api,absent_async,models,95,False,0.09,0.07,0.075
+typesafe_client_api,constructor,attach\_assets,365,False,0.03,0.02,0.0025
+typesafe_client_api,exceptions,attach\_assets,365,False,0.06,0.08,0.0625
+typesafe_client_api,list_models,attach\_assets,365,False,0.05,0.02,0.0025
+typesafe_client_api,images,attach\_assets,365,True,0.95,0.95,0.835
+typesafe_client_api,absent_async,attach\_assets,365,False,0.13,0.07,0.1025
+typesafe_client_api,constructor,system\_one (part 1),414,False,0.1,0.13,0.2075
+typesafe_client_api,exceptions,system\_one (part 1),414,False,0.05,0.04,0.0125
+typesafe_client_api,list_models,system\_one (part 1),414,False,0.06,0.05,0.02
+typesafe_client_api,images,system\_one (part 1),414,False,0.4,0.23,0.3
+typesafe_client_api,absent_async,system\_one (part 1),414,False,0.17,0.12,0.105
+typesafe_client_api,constructor,system\_one (part 2),482,False,0.1,0.11,0.07
+typesafe_client_api,exceptions,system\_one (part 2),482,False,0.07,0.05,0.0125
+typesafe_client_api,list_models,system\_one (part 2),482,False,0.08,0.06,0.0175
+typesafe_client_api,images,system\_one (part 2),482,False,0.41,0.26,0.2475
+typesafe_client_api,absent_async,system\_one (part 2),482,False,0.24,0.14,0.1375
+typesafe_client_api,constructor,system\_one (part 3),416,False,0.11,0.09,0.06
+typesafe_client_api,exceptions,system\_one (part 3),416,False,0.07,0.05,0.0125
+typesafe_client_api,list_models,system\_one (part 3),416,False,0.08,0.06,0.025
+typesafe_client_api,images,system\_one (part 3),416,False,0.24,0.1,0.0825
+typesafe_client_api,absent_async,system\_one (part 3),416,False,0.21,0.16,0.12
+typesafe_client_api,constructor,system\_one (part 4),481,False,0.41,0.33,0.4175
+typesafe_client_api,exceptions,system\_one (part 4),481,False,0.09,0.06,0.0125
+typesafe_client_api,list_models,system\_one (part 4),481,False,0.07,0.05,0.0225
+typesafe_client_api,images,system\_one (part 4),481,False,0.4,0.23,0.25
+typesafe_client_api,absent_async,system\_one (part 4),481,False,0.18,0.13,0.095
+typesafe_client_api,constructor,system\_one (part 5),464,False,0.25,0.23,0.2725
+typesafe_client_api,exceptions,system\_one (part 5),464,True,0.97,0.97,0.3975
+typesafe_client_api,list_models,system\_one (part 5),464,False,0.07,0.05,0.0425
+typesafe_client_api,images,system\_one (part 5),464,True,0.64,0.55,0.2775
+typesafe_client_api,absent_async,system\_one (part 5),464,False,0.18,0.11,0.1175
+typesafe_client_api,constructor,system\_one (part 6),275,False,0.04,0.03,0.0025
+typesafe_client_api,exceptions,system\_one (part 6),275,True,0.46,0.51,0.3225
+typesafe_client_api,list_models,system\_one (part 6),275,False,0.04,0.03,0.0075
+typesafe_client_api,images,system\_one (part 6),275,False,0.04,0.02,0.005
+typesafe_client_api,absent_async,system\_one (part 6),275,False,0.06,0.04,0.03
+typesafe_client_api,constructor,close,28,False,0.04,0.03,0.005
+typesafe_client_api,exceptions,close,28,False,0.08,0.05,0.0375
+typesafe_client_api,list_models,close,28,False,0.05,0.02,0.005
+typesafe_client_api,images,close,28,False,0.03,0.02,0.0025
+typesafe_client_api,absent_async,close,28,False,0.09,0.06,0.055
+typesafe_client_api,constructor,Models resource,30,False,0.04,0.03,0.0025
+typesafe_client_api,exceptions,Models resource,30,False,0.03,0.03,0.005
+typesafe_client_api,list_models,Models resource,30,False,0.55,0.6,0.5125
+typesafe_client_api,images,Models resource,30,False,0.04,0.03,0.0075
+typesafe_client_api,absent_async,Models resource,30,False,0.09,0.07,0.0325
+typesafe_client_api,constructor,typesafe\_sdk.Models,17,False,0.03,0.02,0.005
+typesafe_client_api,exceptions,typesafe\_sdk.Models,17,False,0.03,0.03,0.005
+typesafe_client_api,list_models,typesafe\_sdk.Models,17,False,0.58,0.63,0.635
+typesafe_client_api,images,typesafe\_sdk.Models,17,False,0.04,0.02,0.01
+typesafe_client_api,absent_async,typesafe\_sdk.Models,17,False,0.06,0.04,0.0225
+typesafe_client_api,constructor,list,491,False,0.07,0.07,0.0675
+typesafe_client_api,exceptions,list,491,False,0.68,0.75,0.33
+typesafe_client_api,list_models,list,491,True,0.97,0.98,0.8575
+typesafe_client_api,images,list,491,False,0.04,0.02,0.015
+typesafe_client_api,absent_async,list,491,False,0.1,0.07,0.115
+pandas_readme,install,pandas README #1,64,False,0.05,0.04,0.005
+pandas_readme,dependencies,pandas README #1,64,False,0.05,0.03,0.0025
+pandas_readme,help,pandas README #1,64,False,0.04,0.03,0.005
+pandas_readme,license_origin,pandas README #1,64,False,0.05,0.03,0.0075
+pandas_readme,absent_parquet,pandas README #1,64,False,0.04,0.03,0.0025
+pandas_readme,install,pandas README #2,536,False,0.12,0.09,0.03
+pandas_readme,dependencies,pandas README #2,536,False,0.12,0.12,0.0175
+pandas_readme,help,pandas README #2,536,False,0.47,0.49,0.24
+pandas_readme,license_origin,pandas README #2,536,False,0.49,0.41,0.295
+pandas_readme,absent_parquet,pandas README #2,536,False,0.04,0.02,0.0025
+pandas_readme,install,What is it?,107,False,0.05,0.04,0.005
+pandas_readme,dependencies,What is it?,107,False,0.06,0.04,0.0075
+pandas_readme,help,What is it?,107,False,0.04,0.02,0.005
+pandas_readme,license_origin,What is it?,107,False,0.04,0.03,0.01
+pandas_readme,absent_parquet,What is it?,107,False,0.05,0.04,0.0075
+pandas_readme,install,Table of Contents,97,False,0.12,0.19,0.1325
+pandas_readme,dependencies,Table of Contents,97,False,0.09,0.25,0.135
+pandas_readme,help,Table of Contents,97,False,0.69,0.78,0.415
+pandas_readme,license_origin,Table of Contents,97,False,0.18,0.29,0.335
+pandas_readme,absent_parquet,Table of Contents,97,False,0.05,0.03,0.02
+pandas_readme,install,Main Features,834,False,0.04,0.02,0.0025
+pandas_readme,dependencies,Main Features,834,False,0.06,0.03,0.015
+pandas_readme,help,Main Features,834,False,0.04,0.02,0.0025
+pandas_readme,license_origin,Main Features,834,False,0.03,0.02,0.0025
+pandas_readme,absent_parquet,Main Features,834,False,0.08,0.08,0.075
+pandas_readme,install,Where to get it,171,True,0.98,0.98,0.65
+pandas_readme,dependencies,Where to get it,171,False,0.05,0.04,0.01
+pandas_readme,help,Where to get it,171,False,0.05,0.06,0.045
+pandas_readme,license_origin,Where to get it,171,False,0.08,0.12,0.1725
+pandas_readme,absent_parquet,Where to get it,171,False,0.04,0.02,0.0075
+pandas_readme,install,Dependencies,128,False,0.35,0.34,0.29
+pandas_readme,dependencies,Dependencies,128,True,0.89,0.95,0.88
+pandas_readme,help,Dependencies,128,False,0.03,0.02,0.005
+pandas_readme,license_origin,Dependencies,128,False,0.03,0.02,0.0025
+pandas_readme,absent_parquet,Dependencies,128,False,0.06,0.02,0.015
+pandas_readme,install,Installation from sources,27,False,0.11,0.17,0.0475
+pandas_readme,dependencies,Installation from sources,27,False,0.06,0.06,0.025
+pandas_readme,help,Installation from sources,27,False,0.05,0.05,0.0125
+pandas_readme,license_origin,Installation from sources,27,False,0.03,0.02,0.005
+pandas_readme,absent_parquet,Installation from sources,27,False,0.03,0.02,0.0025
+pandas_readme,install,License,7,False,0.04,0.03,0.0025
+pandas_readme,dependencies,License,7,False,0.04,0.03,0.0075
+pandas_readme,help,License,7,False,0.04,0.03,0.0075
+pandas_readme,license_origin,License,7,True,0.7,0.58,0.5
+pandas_readme,absent_parquet,License,7,False,0.04,0.02,0.0025
+pandas_readme,install,Documentation,23,False,0.04,0.03,0.005
+pandas_readme,dependencies,Documentation,23,False,0.04,0.02,0.0025
+pandas_readme,help,Documentation,23,False,0.06,0.12,0.035
+pandas_readme,license_origin,Documentation,23,False,0.04,0.03,0.01
+pandas_readme,absent_parquet,Documentation,23,False,0.08,0.03,0.0175
+pandas_readme,install,Background,43,False,0.05,0.04,0.0075
+pandas_readme,dependencies,Background,43,False,0.04,0.03,0.005
+pandas_readme,help,Background,43,False,0.05,0.04,0.015
+pandas_readme,license_origin,Background,43,True,0.44,0.41,0.505
+pandas_readme,absent_parquet,Background,43,False,0.04,0.03,0.005
+pandas_readme,install,Getting Help,53,False,0.04,0.03,0.005
+pandas_readme,dependencies,Getting Help,53,False,0.03,0.02,0.0025
+pandas_readme,help,Getting Help,53,True,0.63,0.69,0.82
+pandas_readme,license_origin,Getting Help,53,False,0.03,0.02,0.005
+pandas_readme,absent_parquet,Getting Help,53,False,0.05,0.03,0.0225
+pandas_readme,install,Discussion and Development,198,False,0.03,0.02,0.0025
+pandas_readme,dependencies,Discussion and Development,198,False,0.03,0.02,0.0025
+pandas_readme,help,Discussion and Development,198,True,0.58,0.79,0.6
+pandas_readme,license_origin,Discussion and Development,198,False,0.04,0.03,0.01
+pandas_readme,absent_parquet,Discussion and Development,198,False,0.03,0.01,0.0025
+pandas_readme,install,Contributing to pandas,136,False,0.03,0.02,0.0025
+pandas_readme,dependencies,Contributing to pandas,136,False,0.03,0.02,0.0025
+pandas_readme,help,Contributing to pandas,136,False,0.56,0.64,0.3025
+pandas_readme,license_origin,Contributing to pandas,136,False,0.03,0.02,0.005
+pandas_readme,absent_parquet,Contributing to pandas,136,False,0.03,0.01,0.0025
+httpx_changelog,proxies,HTTPX changelog,40,False,0.04,0.03,0.01
+httpx_changelog,python_versions,HTTPX changelog,40,False,0.04,0.03,0.01
+httpx_changelog,redirects,HTTPX changelog,40,False,0.07,0.05,0.01
+httpx_changelog,zstd,HTTPX changelog,40,False,0.05,0.04,0.01
+httpx_changelog,absent_http3,HTTPX changelog,40,False,0.05,0.05,0.01
+httpx_changelog,proxies,"0.29.0 (26 November, 2026)",11,False,0.03,0.02,0.005
+httpx_changelog,python_versions,"0.29.0 (26 November, 2026)",11,True,0.69,0.67,0.6525
+httpx_changelog,redirects,"0.29.0 (26 November, 2026)",11,False,0.04,0.02,0.005
+httpx_changelog,zstd,"0.29.0 (26 November, 2026)",11,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.29.0 (26 November, 2026)",11,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.29.0 (26 November, 2026) > Added",16,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.29.0 (26 November, 2026) > Added",16,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.29.0 (26 November, 2026) > Added",16,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.29.0 (26 November, 2026) > Added",16,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.29.0 (26 November, 2026) > Added",16,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.28.1 (6th December, 2024)",15,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.28.1 (6th December, 2024)",15,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.28.1 (6th December, 2024)",15,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.28.1 (6th December, 2024)",15,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.28.1 (6th December, 2024)",15,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.28.0 (28th November, 2024)",327,True,0.16,0.21,0.255
+httpx_changelog,python_versions,"0.28.0 (28th November, 2024)",327,False,0.03,0.02,0.0075
+httpx_changelog,redirects,"0.28.0 (28th November, 2024)",327,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.28.0 (28th November, 2024)",327,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.28.0 (28th November, 2024)",327,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.27.2 (27th August, 2024) > Fixed",15,False,0.03,0.02,0.005
+httpx_changelog,python_versions,"0.27.2 (27th August, 2024) > Fixed",15,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.27.2 (27th August, 2024) > Fixed",15,False,0.04,0.04,0.0075
+httpx_changelog,zstd,"0.27.2 (27th August, 2024) > Fixed",15,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.27.2 (27th August, 2024) > Fixed",15,False,0.03,0.03,0.0025
+httpx_changelog,proxies,"0.27.1 (27th August, 2024) > Added",34,False,0.03,0.01,0.0025
+httpx_changelog,python_versions,"0.27.1 (27th August, 2024) > Added",34,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.27.1 (27th August, 2024) > Added",34,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.27.1 (27th August, 2024) > Added",34,True,0.92,0.95,0.89
+httpx_changelog,absent_http3,"0.27.1 (27th August, 2024) > Added",34,False,0.05,0.02,0.005
+httpx_changelog,proxies,"0.27.1 (27th August, 2024) > Fixed",32,False,0.04,0.02,0.0025
+httpx_changelog,python_versions,"0.27.1 (27th August, 2024) > Fixed",32,False,0.04,0.02,0.005
+httpx_changelog,redirects,"0.27.1 (27th August, 2024) > Fixed",32,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.27.1 (27th August, 2024) > Fixed",32,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.27.1 (27th August, 2024) > Fixed",32,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.27.0 (21st February, 2024) > Deprecated",38,False,0.04,0.03,0.0175
+httpx_changelog,python_versions,"0.27.0 (21st February, 2024) > Deprecated",38,False,0.03,0.02,0.0075
+httpx_changelog,redirects,"0.27.0 (21st February, 2024) > Deprecated",38,False,0.03,0.02,0.005
+httpx_changelog,zstd,"0.27.0 (21st February, 2024) > Deprecated",38,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.27.0 (21st February, 2024) > Deprecated",38,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.27.0 (21st February, 2024) > Fixed",31,False,0.03,0.02,0.0075
+httpx_changelog,python_versions,"0.27.0 (21st February, 2024) > Fixed",31,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.27.0 (21st February, 2024) > Fixed",31,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.27.0 (21st February, 2024) > Fixed",31,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.27.0 (21st February, 2024) > Fixed",31,False,0.04,0.03,0.0025
+httpx_changelog,proxies,"0.26.0 (20th December, 2023) > Added",40,True,0.3,0.37,0.43
+httpx_changelog,python_versions,"0.26.0 (20th December, 2023) > Added",40,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.26.0 (20th December, 2023) > Added",40,False,0.04,0.02,0.005
+httpx_changelog,zstd,"0.26.0 (20th December, 2023) > Added",40,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.26.0 (20th December, 2023) > Added",40,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.26.0 (20th December, 2023) > Deprecated",31,True,0.42,0.41,0.43
+httpx_changelog,python_versions,"0.26.0 (20th December, 2023) > Deprecated",31,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.26.0 (20th December, 2023) > Deprecated",31,False,0.04,0.02,0.005
+httpx_changelog,zstd,"0.26.0 (20th December, 2023) > Deprecated",31,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.26.0 (20th December, 2023) > Deprecated",31,False,0.04,0.03,0.0025
+httpx_changelog,proxies,"0.26.0 (20th December, 2023) > Fixed",101,False,0.03,0.03,0.0075
+httpx_changelog,python_versions,"0.26.0 (20th December, 2023) > Fixed",101,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.26.0 (20th December, 2023) > Fixed",101,False,0.04,0.03,0.0025
+httpx_changelog,zstd,"0.26.0 (20th December, 2023) > Fixed",101,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.26.0 (20th December, 2023) > Fixed",101,False,0.04,0.03,0.0025
+httpx_changelog,proxies,"0.25.2 (24th November, 2023) > Added",18,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.25.2 (24th November, 2023) > Added",18,False,0.03,0.03,0.005
+httpx_changelog,redirects,"0.25.2 (24th November, 2023) > Added",18,False,0.03,0.02,0.005
+httpx_changelog,zstd,"0.25.2 (24th November, 2023) > Added",18,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.25.2 (24th November, 2023) > Added",18,False,0.04,0.02,0.005
+httpx_changelog,proxies,"0.25.1 (3rd November, 2023) > Added",28,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.25.1 (3rd November, 2023) > Added",28,False,0.08,0.06,0.1075
+httpx_changelog,redirects,"0.25.1 (3rd November, 2023) > Added",28,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.25.1 (3rd November, 2023) > Added",28,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.25.1 (3rd November, 2023) > Added",28,False,0.05,0.03,0.005
+httpx_changelog,proxies,"0.25.1 (3rd November, 2023) > Fixed",26,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.25.1 (3rd November, 2023) > Fixed",26,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.25.1 (3rd November, 2023) > Fixed",26,False,0.03,0.02,0.005
+httpx_changelog,zstd,"0.25.1 (3rd November, 2023) > Fixed",26,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.25.1 (3rd November, 2023) > Fixed",26,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.25.0 (11th September, 2023) > Removed",14,False,0.08,0.04,0.0225
+httpx_changelog,python_versions,"0.25.0 (11th September, 2023) > Removed",14,True,0.51,0.58,0.615
+httpx_changelog,redirects,"0.25.0 (11th September, 2023) > Removed",14,False,0.04,0.02,0.005
+httpx_changelog,zstd,"0.25.0 (11th September, 2023) > Removed",14,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.25.0 (11th September, 2023) > Removed",14,False,0.04,0.02,0.005
+httpx_changelog,proxies,"0.25.0 (11th September, 2023) > Added",106,False,0.05,0.04,0.03
+httpx_changelog,python_versions,"0.25.0 (11th September, 2023) > Added",106,False,0.03,0.03,0.01
+httpx_changelog,redirects,"0.25.0 (11th September, 2023) > Added",106,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.25.0 (11th September, 2023) > Added",106,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.25.0 (11th September, 2023) > Added",106,False,0.05,0.03,0.005
+httpx_changelog,proxies,"0.25.0 (11th September, 2023) > Fixed",86,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.25.0 (11th September, 2023) > Fixed",86,False,0.03,0.03,0.0025
+httpx_changelog,redirects,"0.25.0 (11th September, 2023) > Fixed",86,False,0.04,0.03,0.005
+httpx_changelog,zstd,"0.25.0 (11th September, 2023) > Fixed",86,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.25.0 (11th September, 2023) > Fixed",86,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.24.1 (17th May, 2023) > Added",16,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.24.1 (17th May, 2023) > Added",16,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.24.1 (17th May, 2023) > Added",16,False,0.04,0.02,0.005
+httpx_changelog,zstd,"0.24.1 (17th May, 2023) > Added",16,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.24.1 (17th May, 2023) > Added",16,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.24.1 (17th May, 2023) > Fixed",116,False,0.03,0.02,0.0075
+httpx_changelog,python_versions,"0.24.1 (17th May, 2023) > Fixed",116,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.24.1 (17th May, 2023) > Fixed",116,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.24.1 (17th May, 2023) > Fixed",116,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.24.1 (17th May, 2023) > Fixed",116,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.24.0 (6th April, 2023) > Changed",245,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.24.0 (6th April, 2023) > Changed",245,False,0.04,0.02,0.005
+httpx_changelog,redirects,"0.24.0 (6th April, 2023) > Changed",245,False,0.05,0.02,0.005
+httpx_changelog,zstd,"0.24.0 (6th April, 2023) > Changed",245,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.24.0 (6th April, 2023) > Changed",245,False,0.05,0.02,0.0025
+httpx_changelog,proxies,"0.24.0 (6th April, 2023) > Removed",18,False,0.04,0.03,0.01
+httpx_changelog,python_versions,"0.24.0 (6th April, 2023) > Removed",18,False,0.04,0.03,0.01
+httpx_changelog,redirects,"0.24.0 (6th April, 2023) > Removed",18,False,0.06,0.04,0.015
+httpx_changelog,zstd,"0.24.0 (6th April, 2023) > Removed",18,False,0.04,0.02,0.005
+httpx_changelog,absent_http3,"0.24.0 (6th April, 2023) > Removed",18,False,0.05,0.03,0.005
+httpx_changelog,proxies,"0.23.3 (4th January, 2023) > Fixed",43,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.23.3 (4th January, 2023) > Fixed",43,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.23.3 (4th January, 2023) > Fixed",43,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.23.3 (4th January, 2023) > Fixed",43,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.23.3 (4th January, 2023) > Fixed",43,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.23.2 (2nd January, 2023) > Added",16,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.23.2 (2nd January, 2023) > Added",16,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.23.2 (2nd January, 2023) > Added",16,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.23.2 (2nd January, 2023) > Added",16,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.23.2 (2nd January, 2023) > Added",16,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.23.2 (2nd January, 2023) > Fixed",122,False,0.03,0.01,0.0025
+httpx_changelog,python_versions,"0.23.2 (2nd January, 2023) > Fixed",122,False,0.04,0.03,0.005
+httpx_changelog,redirects,"0.23.2 (2nd January, 2023) > Fixed",122,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.23.2 (2nd January, 2023) > Fixed",122,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.23.2 (2nd January, 2023) > Fixed",122,False,0.05,0.02,0.0025
+httpx_changelog,proxies,"0.23.1 (18th November, 2022)",52,False,0.05,0.06,0.035
+httpx_changelog,python_versions,"0.23.1 (18th November, 2022)",52,False,0.05,0.04,0.0175
+httpx_changelog,redirects,"0.23.1 (18th November, 2022)",52,False,0.04,0.03,0.01
+httpx_changelog,zstd,"0.23.1 (18th November, 2022)",52,False,0.04,0.02,0.0025
+httpx_changelog,absent_http3,"0.23.1 (18th November, 2022)",52,False,0.04,0.04,0.005
+httpx_changelog,proxies,"0.23.1 (18th November, 2022) > Added",86,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.23.1 (18th November, 2022) > Added",86,False,0.07,0.05,0.105
+httpx_changelog,redirects,"0.23.1 (18th November, 2022) > Added",86,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.23.1 (18th November, 2022) > Added",86,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.23.1 (18th November, 2022) > Added",86,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.23.1 (18th November, 2022) > Fixed",11,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.23.1 (18th November, 2022) > Fixed",11,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.23.1 (18th November, 2022) > Fixed",11,False,0.03,0.02,0.005
+httpx_changelog,zstd,"0.23.1 (18th November, 2022) > Fixed",11,False,0.02,0.01,0.005
+httpx_changelog,absent_http3,"0.23.1 (18th November, 2022) > Fixed",11,False,0.04,0.02,0.005
+httpx_changelog,proxies,"0.23.1 (18th November, 2022) > Removed",53,False,0.04,0.03,0.005
+httpx_changelog,python_versions,"0.23.1 (18th November, 2022) > Removed",53,False,0.04,0.03,0.0075
+httpx_changelog,redirects,"0.23.1 (18th November, 2022) > Removed",53,False,0.04,0.02,0.005
+httpx_changelog,zstd,"0.23.1 (18th November, 2022) > Removed",53,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.23.1 (18th November, 2022) > Removed",53,False,0.04,0.02,0.005
+httpx_changelog,proxies,"0.23.0 (23rd May, 2022) > Changed",77,False,0.03,0.02,0.005
+httpx_changelog,python_versions,"0.23.0 (23rd May, 2022) > Changed",77,False,0.15,0.12,0.2525
+httpx_changelog,redirects,"0.23.0 (23rd May, 2022) > Changed",77,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.23.0 (23rd May, 2022) > Changed",77,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.23.0 (23rd May, 2022) > Changed",77,False,0.05,0.03,0.0025
+httpx_changelog,proxies,"0.23.0 (23rd May, 2022) > Fixed",220,False,0.03,0.03,0.02
+httpx_changelog,python_versions,"0.23.0 (23rd May, 2022) > Fixed",220,False,0.04,0.02,0.005
+httpx_changelog,redirects,"0.23.0 (23rd May, 2022) > Fixed",220,False,0.08,0.07,0.1
+httpx_changelog,zstd,"0.23.0 (23rd May, 2022) > Fixed",220,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.23.0 (23rd May, 2022) > Fixed",220,False,0.06,0.02,0.0025
+httpx_changelog,proxies,"0.22.0 (26th January, 2022) > Added",66,False,0.04,0.02,0.015
+httpx_changelog,python_versions,"0.22.0 (26th January, 2022) > Added",66,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.22.0 (26th January, 2022) > Added",66,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.22.0 (26th January, 2022) > Added",66,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.22.0 (26th January, 2022) > Added",66,False,0.05,0.02,0.0025
+httpx_changelog,proxies,"0.22.0 (26th January, 2022) > Fixed",38,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.22.0 (26th January, 2022) > Fixed",38,False,0.03,0.03,0.0025
+httpx_changelog,redirects,"0.22.0 (26th January, 2022) > Fixed",38,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.22.0 (26th January, 2022) > Fixed",38,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.22.0 (26th January, 2022) > Fixed",38,False,0.05,0.03,0.0025
+httpx_changelog,proxies,"0.21.3 (6th January, 2022) > Fixed",29,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.21.3 (6th January, 2022) > Fixed",29,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.21.3 (6th January, 2022) > Fixed",29,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.21.3 (6th January, 2022) > Fixed",29,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.21.3 (6th January, 2022) > Fixed",29,False,0.04,0.03,0.005
+httpx_changelog,proxies,"0.21.2 (5th January, 2022) > Fixed",28,False,0.03,0.02,0.005
+httpx_changelog,python_versions,"0.21.2 (5th January, 2022) > Fixed",28,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.21.2 (5th January, 2022) > Fixed",28,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.21.2 (5th January, 2022) > Fixed",28,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.21.2 (5th January, 2022) > Fixed",28,False,0.06,0.03,0.025
+httpx_changelog,proxies,"0.21.1 (16th November, 2021) > Fixed",27,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.21.1 (16th November, 2021) > Fixed",27,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.21.1 (16th November, 2021) > Fixed",27,False,0.04,0.03,0.005
+httpx_changelog,zstd,"0.21.1 (16th November, 2021) > Fixed",27,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.21.1 (16th November, 2021) > Fixed",27,False,0.04,0.03,0.0025
+httpx_changelog,proxies,"0.21.0 (15th November, 2021)",67,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.21.0 (15th November, 2021)",67,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.21.0 (15th November, 2021)",67,False,0.04,0.03,0.005
+httpx_changelog,zstd,"0.21.0 (15th November, 2021)",67,False,0.07,0.06,0.0425
+httpx_changelog,absent_http3,"0.21.0 (15th November, 2021)",67,False,0.05,0.04,0.01
+httpx_changelog,proxies,"0.21.0 (15th November, 2021) > Added",84,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.21.0 (15th November, 2021) > Added",84,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.21.0 (15th November, 2021) > Added",84,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.21.0 (15th November, 2021) > Added",84,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.21.0 (15th November, 2021) > Added",84,False,0.05,0.03,0.0175
+httpx_changelog,proxies,"0.21.0 (15th November, 2021) > Removed",26,False,0.05,0.03,0.015
+httpx_changelog,python_versions,"0.21.0 (15th November, 2021) > Removed",26,False,0.04,0.03,0.0075
+httpx_changelog,redirects,"0.21.0 (15th November, 2021) > Removed",26,False,0.07,0.03,0.01
+httpx_changelog,zstd,"0.21.0 (15th November, 2021) > Removed",26,False,0.03,0.02,0.005
+httpx_changelog,absent_http3,"0.21.0 (15th November, 2021) > Removed",26,False,0.05,0.03,0.005
+httpx_changelog,proxies,"0.20.0 (13th October, 2021)",323,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.20.0 (13th October, 2021)",323,False,0.03,0.02,0.0075
+httpx_changelog,redirects,"0.20.0 (13th October, 2021)",323,True,0.98,0.99,0.6725
+httpx_changelog,zstd,"0.20.0 (13th October, 2021)",323,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.20.0 (13th October, 2021)",323,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.20.0 (13th October, 2021) > Changed",146,False,0.04,0.02,0.0025
+httpx_changelog,python_versions,"0.20.0 (13th October, 2021) > Changed",146,False,0.04,0.02,0.005
+httpx_changelog,redirects,"0.20.0 (13th October, 2021) > Changed",146,True,0.92,0.89,0.2725
+httpx_changelog,zstd,"0.20.0 (13th October, 2021) > Changed",146,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.20.0 (13th October, 2021) > Changed",146,False,0.05,0.03,0.005
+httpx_changelog,proxies,"0.20.0 (13th October, 2021) > Added",130,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.20.0 (13th October, 2021) > Added",130,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.20.0 (13th October, 2021) > Added",130,False,0.53,0.47,0.435
+httpx_changelog,zstd,"0.20.0 (13th October, 2021) > Added",130,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.20.0 (13th October, 2021) > Added",130,False,0.04,0.02,0.005
+httpx_changelog,proxies,"0.20.0 (13th October, 2021) > Fixed",109,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.20.0 (13th October, 2021) > Fixed",109,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.20.0 (13th October, 2021) > Fixed",109,False,0.04,0.03,0.005
+httpx_changelog,zstd,"0.20.0 (13th October, 2021) > Fixed",109,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.20.0 (13th October, 2021) > Fixed",109,False,0.05,0.02,0.0025
+httpx_changelog,proxies,"0.19.0 (19th August, 2021) > Added",49,False,0.04,0.02,0.0025
+httpx_changelog,python_versions,"0.19.0 (19th August, 2021) > Added",49,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.19.0 (19th August, 2021) > Added",49,False,0.09,0.08,0.245
+httpx_changelog,zstd,"0.19.0 (19th August, 2021) > Added",49,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.19.0 (19th August, 2021) > Added",49,False,0.04,0.02,0.005
+httpx_changelog,proxies,"0.19.0 (19th August, 2021) > Changed",94,False,0.04,0.04,0.0325
+httpx_changelog,python_versions,"0.19.0 (19th August, 2021) > Changed",94,False,0.04,0.03,0.005
+httpx_changelog,redirects,"0.19.0 (19th August, 2021) > Changed",94,False,0.14,0.13,0.165
+httpx_changelog,zstd,"0.19.0 (19th August, 2021) > Changed",94,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.19.0 (19th August, 2021) > Changed",94,False,0.05,0.03,0.0025
+httpx_changelog,proxies,"0.18.2 (17th June, 2021) > Added",109,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.18.2 (17th June, 2021) > Added",109,False,0.06,0.05,0.09
+httpx_changelog,redirects,"0.18.2 (17th June, 2021) > Added",109,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.18.2 (17th June, 2021) > Added",109,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.18.2 (17th June, 2021) > Added",109,False,0.05,0.03,0.0125
+httpx_changelog,proxies,"0.18.2 (17th June, 2021) > Fixed",41,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.18.2 (17th June, 2021) > Fixed",41,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.18.2 (17th June, 2021) > Fixed",41,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.18.2 (17th June, 2021) > Fixed",41,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.18.2 (17th June, 2021) > Fixed",41,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.18.1 (29th April, 2021) > Changed",50,False,0.02,0.02,0.0025
+httpx_changelog,python_versions,"0.18.1 (29th April, 2021) > Changed",50,False,0.03,0.03,0.005
+httpx_changelog,redirects,"0.18.1 (29th April, 2021) > Changed",50,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.18.1 (29th April, 2021) > Changed",50,False,0.04,0.02,0.01
+httpx_changelog,absent_http3,"0.18.1 (29th April, 2021) > Changed",50,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.18.1 (29th April, 2021) > Fixed",41,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.18.1 (29th April, 2021) > Fixed",41,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.18.1 (29th April, 2021) > Fixed",41,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.18.1 (29th April, 2021) > Fixed",41,False,0.02,0.02,0.0025
+httpx_changelog,absent_http3,"0.18.1 (29th April, 2021) > Fixed",41,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.18.0 (27th April, 2021)",230,False,0.47,0.51,0.4025
+httpx_changelog,python_versions,"0.18.0 (27th April, 2021)",230,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.18.0 (27th April, 2021)",230,False,0.03,0.02,0.0025
+httpx_changelog,zstd,"0.18.0 (27th April, 2021)",230,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.18.0 (27th April, 2021)",230,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.18.0 (27th April, 2021) > Changed",315,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.18.0 (27th April, 2021) > Changed",315,False,0.03,0.03,0.0075
+httpx_changelog,redirects,"0.18.0 (27th April, 2021) > Changed",315,False,0.05,0.05,0.0775
+httpx_changelog,zstd,"0.18.0 (27th April, 2021) > Changed",315,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.18.0 (27th April, 2021) > Changed",315,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.18.0 (27th April, 2021) > Added",277,False,0.02,0.01,0.0025
+httpx_changelog,python_versions,"0.18.0 (27th April, 2021) > Added",277,False,0.03,0.02,0.005
+httpx_changelog,redirects,"0.18.0 (27th April, 2021) > Added",277,False,0.04,0.02,0.0025
+httpx_changelog,zstd,"0.18.0 (27th April, 2021) > Added",277,False,0.03,0.01,0.0025
+httpx_changelog,absent_http3,"0.18.0 (27th April, 2021) > Added",277,False,0.04,0.02,0.0025
+httpx_changelog,proxies,"0.18.0 (27th April, 2021) > Fixed",80,False,0.03,0.02,0.0025
+httpx_changelog,python_versions,"0.18.0 (27th April, 2021) > Fixed",80,False,0.03,0.02,0.0025
+httpx_changelog,redirects,"0.18.0 (27th April, 2021) > Fixed",80,False,0.04,0.03,0.005
+httpx_changelog,zstd,"0.18.0 (27th April, 2021) > Fixed",80,False,0.03,0.02,0.0025
+httpx_changelog,absent_http3,"0.18.0 (27th April, 2021) > Fixed",80,False,0.04,0.02,0.0025
+rfc7519,registered_claims,part 01,366,False,0.11,0.07,0.0225
+rfc7519,exp_leeway,part 01,366,False,0.09,0.04,0.0075
+rfc7519,validate,part 01,366,False,0.21,0.05,0.045
+rfc7519,security,part 01,366,False,0.1,0.06,0.0375
+rfc7519,absent_refresh,part 01,366,False,0.05,0.03,0.0075
+rfc7519,registered_claims,part 02,162,False,0.06,0.03,0.0025
+rfc7519,exp_leeway,part 02,162,False,0.05,0.02,0.0025
+rfc7519,validate,part 02,162,False,0.06,0.02,0.0025
+rfc7519,security,part 02,162,False,0.05,0.02,0.0025
+rfc7519,absent_refresh,part 02,162,False,0.03,0.02,0.0025
+rfc7519,registered_claims,part 03,492,False,0.71,0.76,0.6475
+rfc7519,exp_leeway,part 03,492,False,0.18,0.18,0.08
+rfc7519,validate,part 03,492,False,0.14,0.06,0.055
+rfc7519,security,part 03,492,False,0.08,0.05,0.005
+rfc7519,absent_refresh,part 03,492,False,0.05,0.04,0.03
+rfc7519,registered_claims,part 04,487,False,0.2,0.3,0.1025
+rfc7519,exp_leeway,part 04,487,False,0.12,0.12,0.05
+rfc7519,validate,part 04,487,False,0.44,0.42,0.2575
+rfc7519,security,part 04,487,False,0.11,0.12,0.07
+rfc7519,absent_refresh,part 04,487,False,0.05,0.03,0.0225
+rfc7519,registered_claims,part 05,474,False,0.17,0.37,0.185
+rfc7519,exp_leeway,part 05,474,False,0.09,0.06,0.015
+rfc7519,validate,part 05,474,False,0.09,0.05,0.02
+rfc7519,security,part 05,474,False,0.53,0.73,0.355
+rfc7519,absent_refresh,part 05,474,False,0.04,0.03,0.005
+rfc7519,registered_claims,part 06,28,False,0.05,0.06,0.005
+rfc7519,exp_leeway,part 06,28,False,0.06,0.06,0.0075
+rfc7519,validate,part 06,28,False,0.06,0.05,0.005
+rfc7519,security,part 06,28,False,0.06,0.06,0.01
+rfc7519,absent_refresh,part 06,28,False,0.04,0.04,0.005
+rfc7519,registered_claims,part 07,418,False,0.08,0.07,0.025
+rfc7519,exp_leeway,part 07,418,False,0.09,0.04,0.005
+rfc7519,validate,part 07,418,False,0.18,0.06,0.075
+rfc7519,security,part 07,418,False,0.09,0.08,0.0475
+rfc7519,absent_refresh,part 07,418,False,0.04,0.03,0.0075
+rfc7519,registered_claims,part 08,475,False,0.09,0.09,0.035
+rfc7519,exp_leeway,part 08,475,False,0.1,0.04,0.0075
+rfc7519,validate,part 08,475,False,0.17,0.05,0.0325
+rfc7519,security,part 08,475,False,0.07,0.04,0.0075
+rfc7519,absent_refresh,part 08,475,False,0.05,0.02,0.005
+rfc7519,registered_claims,part 09,447,False,0.11,0.07,0.05
+rfc7519,exp_leeway,part 09,447,False,0.1,0.04,0.0525
+rfc7519,validate,part 09,447,False,0.18,0.04,0.0525
+rfc7519,security,part 09,447,False,0.12,0.14,0.155
+rfc7519,absent_refresh,part 09,447,False,0.05,0.02,0.005
+rfc7519,registered_claims,part 10,484,False,0.09,0.07,0.0375
+rfc7519,exp_leeway,part 10,484,False,0.07,0.03,0.005
+rfc7519,validate,part 10,484,False,0.4,0.06,0.1325
+rfc7519,security,part 10,484,False,0.12,0.1,0.1
+rfc7519,absent_refresh,part 10,484,False,0.05,0.03,0.005
+rfc7519,registered_claims,part 11,424,False,0.08,0.08,0.0425
+rfc7519,exp_leeway,part 11,424,False,0.08,0.05,0.0075
+rfc7519,validate,part 11,424,False,0.16,0.06,0.025
+rfc7519,security,part 11,424,False,0.07,0.05,0.0025
+rfc7519,absent_refresh,part 11,424,False,0.03,0.02,0.0025
+rfc7519,registered_claims,part 12,457,False,0.16,0.21,0.16
+rfc7519,exp_leeway,part 12,457,False,0.16,0.09,0.0225
+rfc7519,validate,part 12,457,False,0.36,0.15,0.1625
+rfc7519,security,part 12,457,False,0.09,0.06,0.0125
+rfc7519,absent_refresh,part 12,457,False,0.05,0.03,0.0075
+rfc7519,registered_claims,part 13,405,False,0.16,0.2,0.0925
+rfc7519,exp_leeway,part 13,405,False,0.07,0.05,0.015
+rfc7519,validate,part 13,405,False,0.25,0.11,0.1325
+rfc7519,security,part 13,405,False,0.11,0.11,0.095
+rfc7519,absent_refresh,part 13,405,False,0.04,0.03,0.0075
+rfc7519,registered_claims,part 14,489,True,0.8,0.94,0.815
+rfc7519,exp_leeway,part 14,489,False,0.04,0.02,0.0025
+rfc7519,validate,part 14,489,False,0.47,0.17,0.3025
+rfc7519,security,part 14,489,False,0.06,0.05,0.055
+rfc7519,absent_refresh,part 14,489,False,0.04,0.02,0.005
+rfc7519,registered_claims,part 15,390,True,0.79,0.88,0.8025
+rfc7519,exp_leeway,part 15,390,True,0.98,0.98,0.52
+rfc7519,validate,part 15,390,False,0.53,0.28,0.5425
+rfc7519,security,part 15,390,False,0.04,0.04,0.0275
+rfc7519,absent_refresh,part 15,390,False,0.04,0.02,0.0525
+rfc7519,registered_claims,part 16,490,False,0.53,0.57,0.275
+rfc7519,exp_leeway,part 16,490,False,0.05,0.02,0.0025
+rfc7519,validate,part 16,490,False,0.19,0.05,0.105
+rfc7519,security,part 16,490,False,0.1,0.11,0.095
+rfc7519,absent_refresh,part 16,490,False,0.04,0.02,0.005
+rfc7519,registered_claims,part 17,458,False,0.05,0.04,0.02
+rfc7519,exp_leeway,part 17,458,False,0.04,0.02,0.0025
+rfc7519,validate,part 17,458,False,0.13,0.05,0.075
+rfc7519,security,part 17,458,False,0.1,0.12,0.1475
+rfc7519,absent_refresh,part 17,458,False,0.03,0.02,0.005
+rfc7519,registered_claims,part 18,467,False,0.28,0.26,0.24
+rfc7519,exp_leeway,part 18,467,False,0.05,0.03,0.0025
+rfc7519,validate,part 18,467,False,0.28,0.1,0.2325
+rfc7519,security,part 18,467,False,0.52,0.52,0.5125
+rfc7519,absent_refresh,part 18,467,False,0.03,0.02,0.0025
+rfc7519,registered_claims,part 19,490,False,0.09,0.12,0.09
+rfc7519,exp_leeway,part 19,490,False,0.08,0.05,0.0125
+rfc7519,validate,part 19,490,False,0.24,0.13,0.06
+rfc7519,security,part 19,490,False,0.09,0.08,0.055
+rfc7519,absent_refresh,part 19,490,False,0.04,0.02,0.0075
+rfc7519,registered_claims,part 20,456,False,0.06,0.04,0.01
+rfc7519,exp_leeway,part 20,456,False,0.07,0.04,0.005
+rfc7519,validate,part 20,456,True,0.88,0.9,0.6125
+rfc7519,security,part 20,456,False,0.19,0.31,0.225
+rfc7519,absent_refresh,part 20,456,False,0.04,0.02,0.005
+rfc7519,registered_claims,part 21,438,False,0.06,0.04,0.0125
+rfc7519,exp_leeway,part 21,438,False,0.1,0.06,0.015
+rfc7519,validate,part 21,438,True,0.95,0.96,0.93
+rfc7519,security,part 21,438,False,0.73,0.83,0.7225
+rfc7519,absent_refresh,part 21,438,False,0.04,0.02,0.0075
+rfc7519,registered_claims,part 22,491,False,0.08,0.06,0.0875
+rfc7519,exp_leeway,part 22,491,False,0.06,0.04,0.005
+rfc7519,validate,part 22,491,False,0.21,0.09,0.155
+rfc7519,security,part 22,491,False,0.06,0.06,0.0475
+rfc7519,absent_refresh,part 22,491,False,0.04,0.02,0.005
+rfc7519,registered_claims,part 23,491,False,0.04,0.03,0.005
+rfc7519,exp_leeway,part 23,491,False,0.05,0.03,0.0025
+rfc7519,validate,part 23,491,False,0.25,0.06,0.1325
+rfc7519,security,part 23,491,False,0.08,0.09,0.0625
+rfc7519,absent_refresh,part 23,491,False,0.04,0.02,0.0025
+rfc7519,registered_claims,part 24,478,False,0.15,0.14,0.1225
+rfc7519,exp_leeway,part 24,478,False,0.07,0.02,0.005
+rfc7519,validate,part 24,478,False,0.05,0.03,0.005
+rfc7519,security,part 24,478,False,0.04,0.02,0.005
+rfc7519,absent_refresh,part 24,478,False,0.03,0.01,0.0025
+rfc7519,registered_claims,part 25,467,False,0.91,0.94,0.69
+rfc7519,exp_leeway,part 25,467,False,0.12,0.09,0.04
+rfc7519,validate,part 25,467,False,0.09,0.04,0.025
+rfc7519,security,part 25,467,False,0.05,0.04,0.005
+rfc7519,absent_refresh,part 25,467,False,0.03,0.02,0.0075
+rfc7519,registered_claims,part 26,409,False,0.91,0.9,0.545
+rfc7519,exp_leeway,part 26,409,False,0.06,0.03,0.005
+rfc7519,validate,part 26,409,False,0.11,0.04,0.015
+rfc7519,security,part 26,409,False,0.05,0.04,0.005
+rfc7519,absent_refresh,part 26,409,False,0.04,0.02,0.005
+rfc7519,registered_claims,part 27,453,False,0.49,0.56,0.275
+rfc7519,exp_leeway,part 27,453,False,0.07,0.03,0.005
+rfc7519,validate,part 27,453,False,0.1,0.03,0.015
+rfc7519,security,part 27,453,False,0.12,0.12,0.1275
+rfc7519,absent_refresh,part 27,453,False,0.03,0.02,0.0025
+rfc7519,registered_claims,part 28,446,False,0.62,0.53,0.295
+rfc7519,exp_leeway,part 28,446,False,0.06,0.04,0.005
+rfc7519,validate,part 28,446,False,0.39,0.1,0.2425
+rfc7519,security,part 28,446,True,0.96,0.97,0.725
+rfc7519,absent_refresh,part 28,446,False,0.03,0.03,0.005
+rfc7519,registered_claims,part 29,486,False,0.05,0.03,0.005
+rfc7519,exp_leeway,part 29,486,False,0.05,0.03,0.005
+rfc7519,validate,part 29,486,False,0.19,0.07,0.1125
+rfc7519,security,part 29,486,True,0.89,0.91,0.705
+rfc7519,absent_refresh,part 29,486,False,0.03,0.02,0.0025
+rfc7519,registered_claims,part 30,448,False,0.05,0.03,0.0025
+rfc7519,exp_leeway,part 30,448,False,0.07,0.04,0.005
+rfc7519,validate,part 30,448,False,0.09,0.04,0.0075
+rfc7519,security,part 30,448,False,0.06,0.04,0.005
+rfc7519,absent_refresh,part 30,448,False,0.04,0.02,0.0025
+rfc7519,registered_claims,part 31,462,False,0.07,0.03,0.005
+rfc7519,exp_leeway,part 31,462,False,0.08,0.04,0.005
+rfc7519,validate,part 31,462,False,0.07,0.03,0.005
+rfc7519,security,part 31,462,False,0.06,0.04,0.005
+rfc7519,absent_refresh,part 31,462,False,0.04,0.02,0.0025
+rfc7519,registered_claims,part 32,477,False,0.06,0.03,0.005
+rfc7519,exp_leeway,part 32,477,False,0.07,0.04,0.0075
+rfc7519,validate,part 32,477,False,0.07,0.04,0.005
+rfc7519,security,part 32,477,False,0.04,0.03,0.0025
+rfc7519,absent_refresh,part 32,477,False,0.03,0.02,0.0025
+rfc7519,registered_claims,part 33,471,False,0.09,0.06,0.0125
+rfc7519,exp_leeway,part 33,471,False,0.07,0.04,0.005
+rfc7519,validate,part 33,471,False,0.17,0.07,0.0675
+rfc7519,security,part 33,471,False,0.08,0.08,0.0225
+rfc7519,absent_refresh,part 33,471,False,0.03,0.03,0.0025
+rfc7519,registered_claims,part 34,474,False,0.06,0.05,0.01
+rfc7519,exp_leeway,part 34,474,False,0.1,0.04,0.0075
+rfc7519,validate,part 34,474,False,0.27,0.09,0.08
+rfc7519,security,part 34,474,False,0.13,0.15,0.04
+rfc7519,absent_refresh,part 34,474,False,0.04,0.03,0.0025
+rfc7519,registered_claims,part 35,485,False,0.07,0.04,0.01
+rfc7519,exp_leeway,part 35,485,False,0.09,0.04,0.005
+rfc7519,validate,part 35,485,False,0.31,0.08,0.0775
+rfc7519,security,part 35,485,False,0.25,0.31,0.1725
+rfc7519,absent_refresh,part 35,485,False,0.04,0.02,0.0025
+rfc7519,registered_claims,part 36,140,False,0.06,0.05,0.01
+rfc7519,exp_leeway,part 36,140,False,0.09,0.05,0.0075
+rfc7519,validate,part 36,140,False,0.2,0.08,0.02
+rfc7519,security,part 36,140,False,0.12,0.11,0.0125
+rfc7519,absent_refresh,part 36,140,False,0.05,0.04,0.005
+rfc7519,registered_claims,part 37,484,False,0.14,0.1,0.0225
+rfc7519,exp_leeway,part 37,484,False,0.11,0.09,0.02
+rfc7519,validate,part 37,484,False,0.28,0.14,0.045
+rfc7519,security,part 37,484,False,0.22,0.2,0.0575
+rfc7519,absent_refresh,part 37,484,False,0.05,0.04,0.015
+rfc7519,registered_claims,part 38,283,False,0.13,0.11,0.01
+rfc7519,exp_leeway,part 38,283,False,0.11,0.11,0.0225
+rfc7519,validate,part 38,283,False,0.23,0.13,0.03
+rfc7519,security,part 38,283,False,0.15,0.15,0.02
+rfc7519,absent_refresh,part 38,283,False,0.07,0.05,0.02
+rfc7519,registered_claims,part 39,451,False,0.11,0.1,0.2225
+rfc7519,exp_leeway,part 39,451,False,0.04,0.02,0.005
+rfc7519,validate,part 39,451,False,0.06,0.03,0.01
+rfc7519,security,part 39,451,False,0.04,0.05,0.015
+rfc7519,absent_refresh,part 39,451,False,0.04,0.02,0.0025
+rfc7519,registered_claims,part 40,487,False,0.05,0.04,0.01
+rfc7519,exp_leeway,part 40,487,False,0.05,0.03,0.005
+rfc7519,validate,part 40,487,False,0.08,0.04,0.035
+rfc7519,security,part 40,487,False,0.06,0.05,0.0475
+rfc7519,absent_refresh,part 40,487,False,0.03,0.02,0.005
+rfc7519,registered_claims,part 41,89,False,0.04,0.03,0.0025
+rfc7519,exp_leeway,part 41,89,False,0.05,0.04,0.005
+rfc7519,validate,part 41,89,False,0.05,0.03,0.0025
+rfc7519,security,part 41,89,False,0.05,0.03,0.0025
+rfc7519,absent_refresh,part 41,89,False,0.03,0.02,0.0025
+json_encoder,nan,part 01,339,False,0.14,0.1,0.085
+json_encoder,custom_type,part 01,339,False,0.17,0.11,0.0525
+json_encoder,circular,part 01,339,False,0.07,0.04,0.005
+json_encoder,sort_keys,part 01,339,False,0.1,0.05,0.0175
+json_encoder,absent_decoder,part 01,339,False,0.05,0.03,0.0075
+json_encoder,nan,part 02,215,False,0.06,0.04,0.01
+json_encoder,custom_type,part 02,215,False,0.16,0.1,0.04
+json_encoder,circular,part 02,215,False,0.05,0.03,0.0025
+json_encoder,sort_keys,part 02,215,False,0.05,0.03,0.0075
+json_encoder,absent_decoder,part 02,215,False,0.04,0.03,0.005
+json_encoder,nan,part 03,439,False,0.57,0.36,0.2175
+json_encoder,custom_type,part 03,439,False,0.93,0.9,0.3175
+json_encoder,circular,part 03,439,True,0.2,0.21,0.235
+json_encoder,sort_keys,part 03,439,False,0.28,0.26,0.165
+json_encoder,absent_decoder,part 03,439,False,0.06,0.04,0.025
+json_encoder,nan,part 04,482,True,0.96,0.95,0.2775
+json_encoder,custom_type,part 04,482,True,0.9,0.89,0.4625
+json_encoder,circular,part 04,482,False,0.12,0.09,0.05
+json_encoder,sort_keys,part 04,482,True,0.68,0.67,0.2775
+json_encoder,absent_decoder,part 04,482,False,0.04,0.02,0.0075
+json_encoder,nan,part 05,481,False,0.56,0.48,0.2675
+json_encoder,custom_type,part 05,481,False,0.56,0.32,0.2175
+json_encoder,circular,part 05,481,True,0.61,0.5,0.285
+json_encoder,sort_keys,part 05,481,False,0.52,0.39,0.285
+json_encoder,absent_decoder,part 05,481,False,0.06,0.04,0.015
+json_encoder,nan,part 06,139,True,0.95,0.96,0.9
+json_encoder,custom_type,part 06,139,False,0.34,0.23,0.07
+json_encoder,circular,part 06,139,False,0.29,0.14,0.0325
+json_encoder,sort_keys,part 06,139,False,0.26,0.25,0.1475
+json_encoder,absent_decoder,part 06,139,False,0.05,0.04,0.0125
+json_encoder,nan,part 07,45,False,0.17,0.17,0.0625
+json_encoder,custom_type,part 07,45,False,0.43,0.38,0.2125
+json_encoder,circular,part 07,45,False,0.46,0.46,0.2625
+json_encoder,sort_keys,part 07,45,False,0.25,0.37,0.34
+json_encoder,absent_decoder,part 07,45,False,0.04,0.04,0.0075
+json_encoder,nan,part 08,459,False,0.2,0.19,0.165
+json_encoder,custom_type,part 08,459,False,0.31,0.31,0.36
+json_encoder,circular,part 08,459,True,0.92,0.91,0.4425
+json_encoder,sort_keys,part 08,459,False,0.08,0.06,0.0175
+json_encoder,absent_decoder,part 08,459,False,0.04,0.03,0.0125
+json_encoder,nan,part 09,450,False,0.21,0.18,0.1275
+json_encoder,custom_type,part 09,450,False,0.4,0.34,0.23
+json_encoder,circular,part 09,450,True,0.91,0.87,0.295
+json_encoder,sort_keys,part 09,450,True,0.94,0.93,0.3025
+json_encoder,absent_decoder,part 09,450,False,0.04,0.03,0.01
+json_encoder,nan,part 10,216,False,0.29,0.2,0.14
+json_encoder,custom_type,part 10,216,False,0.47,0.41,0.31
+json_encoder,circular,part 10,216,False,0.52,0.35,0.1425
+json_encoder,sort_keys,part 10,216,False,0.13,0.11,0.0675
+json_encoder,absent_decoder,part 10,216,False,0.06,0.04,0.0175
+json_encoder,nan,part 11,363,False,0.22,0.2,0.265
+json_encoder,custom_type,part 11,363,False,0.58,0.67,0.385
+json_encoder,circular,part 11,363,True,0.93,0.94,0.495
+json_encoder,sort_keys,part 11,363,False,0.09,0.06,0.04
+json_encoder,absent_decoder,part 11,363,False,0.04,0.03,0.0075
+agpl,network_use,part 01,430,False,0.53,0.63,0.335
+agpl,patents,part 01,430,False,0.04,0.03,0.005
+agpl,termination,part 01,430,False,0.05,0.04,0.01
+agpl,warranty,part 01,430,False,0.08,0.06,0.0125
+agpl,absent_copyright_office,part 01,430,False,0.03,0.02,0.02
+agpl,network_use,part 02,477,False,0.94,0.92,0.335
+agpl,patents,part 02,477,False,0.03,0.03,0.005
+agpl,termination,part 02,477,False,0.06,0.04,0.0075
+agpl,warranty,part 02,477,False,0.07,0.06,0.0075
+agpl,absent_copyright_office,part 02,477,False,0.02,0.01,0.0025
+agpl,network_use,part 03,361,False,0.37,0.3,0.0875
+agpl,patents,part 03,361,False,0.03,0.02,0.005
+agpl,termination,part 03,361,False,0.04,0.03,0.005
+agpl,warranty,part 03,361,False,0.52,0.52,0.2425
+agpl,absent_copyright_office,part 03,361,False,0.02,0.02,0.01
+agpl,network_use,part 04,476,False,0.45,0.42,0.195
+agpl,patents,part 04,476,False,0.04,0.02,0.005
+agpl,termination,part 04,476,False,0.08,0.08,0.105
+agpl,warranty,part 04,476,False,0.06,0.06,0.0125
+agpl,absent_copyright_office,part 04,476,False,0.02,0.01,0.0025
+agpl,network_use,part 05,425,False,0.25,0.29,0.1475
+agpl,patents,part 05,425,False,0.03,0.02,0.005
+agpl,termination,part 05,425,False,0.04,0.04,0.0075
+agpl,warranty,part 05,425,False,0.55,0.55,0.215
+agpl,absent_copyright_office,part 05,425,False,0.02,0.01,0.0125
+agpl,network_use,part 06,377,False,0.49,0.46,0.165
+agpl,patents,part 06,377,False,0.04,0.03,0.005
+agpl,termination,part 06,377,False,0.04,0.04,0.0075
+agpl,warranty,part 06,377,False,0.06,0.06,0.01
+agpl,absent_copyright_office,part 06,377,False,0.02,0.01,0.0025
+agpl,network_use,part 07,478,False,0.35,0.37,0.205
+agpl,patents,part 07,478,False,0.03,0.03,0.005
+agpl,termination,part 07,478,False,0.04,0.03,0.005
+agpl,warranty,part 07,478,False,0.06,0.04,0.0125
+agpl,absent_copyright_office,part 07,478,False,0.02,0.01,0.0025
+agpl,network_use,part 08,492,False,0.32,0.27,0.115
+agpl,patents,part 08,492,False,0.03,0.02,0.005
+agpl,termination,part 08,492,False,0.04,0.03,0.005
+agpl,warranty,part 08,492,False,0.08,0.09,0.1025
+agpl,absent_copyright_office,part 08,492,False,0.02,0.01,0.0025
+agpl,network_use,part 09,451,False,0.33,0.32,0.1025
+agpl,patents,part 09,451,False,0.04,0.03,0.01
+agpl,termination,part 09,451,False,0.04,0.04,0.0075
+agpl,warranty,part 09,451,False,0.29,0.41,0.1225
+agpl,absent_copyright_office,part 09,451,False,0.02,0.01,0.0025
+agpl,network_use,part 10,416,False,0.23,0.22,0.0675
+agpl,patents,part 10,416,False,0.12,0.11,0.1275
+agpl,termination,part 10,416,True,0.97,0.97,0.56
+agpl,warranty,part 10,416,False,0.08,0.07,0.0275
+agpl,absent_copyright_office,part 10,416,False,0.02,0.01,0.0025
+agpl,network_use,part 11,448,False,0.23,0.2,0.085
+agpl,patents,part 11,448,False,0.04,0.03,0.0075
+agpl,termination,part 11,448,True,0.89,0.93,0.4725
+agpl,warranty,part 11,448,False,0.07,0.05,0.01
+agpl,absent_copyright_office,part 11,448,False,0.02,0.01,0.0025
+agpl,network_use,part 12,406,False,0.2,0.17,0.0525
+agpl,patents,part 12,406,True,0.85,0.92,0.75
+agpl,termination,part 12,406,False,0.07,0.05,0.03
+agpl,warranty,part 12,406,False,0.08,0.05,0.0175
+agpl,absent_copyright_office,part 12,406,False,0.02,0.01,0.0025
+agpl,network_use,part 13,494,False,0.32,0.39,0.105
+agpl,patents,part 13,494,True,0.14,0.25,0.2775
+agpl,termination,part 13,494,False,0.05,0.05,0.0175
+agpl,warranty,part 13,494,False,0.06,0.03,0.0075
+agpl,absent_copyright_office,part 13,494,False,0.02,0.01,0.0
+agpl,network_use,part 14,472,True,0.98,0.98,0.315
+agpl,patents,part 14,472,False,0.05,0.09,0.1125
+agpl,termination,part 14,472,False,0.07,0.06,0.03
+agpl,warranty,part 14,472,False,0.1,0.08,0.02
+agpl,absent_copyright_office,part 14,472,False,0.02,0.01,0.0025
+agpl,network_use,part 15,347,False,0.15,0.14,0.04
+agpl,patents,part 15,347,False,0.04,0.02,0.005
+agpl,termination,part 15,347,False,0.04,0.04,0.0125
+agpl,warranty,part 15,347,True,0.85,0.86,0.535
+agpl,absent_copyright_office,part 15,347,False,0.02,0.01,0.0025
+agpl,network_use,part 16,450,False,0.22,0.17,0.0475
+agpl,patents,part 16,450,False,0.04,0.02,0.0075
+agpl,termination,part 16,450,False,0.05,0.04,0.0125
+agpl,warranty,part 16,450,True,0.95,0.95,0.5625
+agpl,absent_copyright_office,part 16,450,False,0.02,0.02,0.0275
+agpl,network_use,part 17,257,False,0.94,0.94,0.3725
+agpl,patents,part 17,257,False,0.03,0.02,0.005
+agpl,termination,part 17,257,False,0.04,0.04,0.0075
+agpl,warranty,part 17,257,False,0.87,0.89,0.275
+agpl,absent_copyright_office,part 17,257,False,0.03,0.03,0.02
+pydantic_issue,cause,Issue by user1 (2023-07-10),206,False,0.34,0.55,0.4875
+pydantic_issue,pip_fix,Issue by user1 (2023-07-10),206,False,0.2,0.19,0.1925
+pydantic_issue,python_version,Issue by user1 (2023-07-10),206,False,0.24,0.23,0.255
+pydantic_issue,debug,Issue by user1 (2023-07-10),206,False,0.52,0.38,0.385
+pydantic_issue,absent_datetime,Issue by user1 (2023-07-10),206,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 1 by user2 (2023-07-10),147,False,0.42,0.58,0.56
+pydantic_issue,pip_fix,Comment 1 by user2 (2023-07-10),147,False,0.27,0.2,0.18
+pydantic_issue,python_version,Comment 1 by user2 (2023-07-10),147,False,0.19,0.17,0.155
+pydantic_issue,debug,Comment 1 by user2 (2023-07-10),147,False,0.35,0.18,0.2925
+pydantic_issue,absent_datetime,Comment 1 by user2 (2023-07-10),147,False,0.05,0.03,0.0125
+pydantic_issue,cause,Comment 2 by user3 (2023-07-10),33,False,0.15,0.22,0.0625
+pydantic_issue,pip_fix,Comment 2 by user3 (2023-07-10),33,False,0.09,0.12,0.02
+pydantic_issue,python_version,Comment 2 by user3 (2023-07-10),33,False,0.16,0.23,0.11
+pydantic_issue,debug,Comment 2 by user3 (2023-07-10),33,False,0.1,0.12,0.0175
+pydantic_issue,absent_datetime,Comment 2 by user3 (2023-07-10),33,False,0.05,0.04,0.005
+pydantic_issue,cause,Comment 3 by user3 (2023-07-10),91,False,0.89,0.93,0.645
+pydantic_issue,pip_fix,Comment 3 by user3 (2023-07-10),91,False,0.3,0.33,0.2775
+pydantic_issue,python_version,Comment 3 by user3 (2023-07-10),91,False,0.21,0.26,0.2475
+pydantic_issue,debug,Comment 3 by user3 (2023-07-10),91,False,0.46,0.31,0.2575
+pydantic_issue,absent_datetime,Comment 3 by user3 (2023-07-10),91,False,0.05,0.03,0.0125
+pydantic_issue,cause,Comment 4 by user2 (2023-07-10),62,False,0.21,0.35,0.2225
+pydantic_issue,pip_fix,Comment 4 by user2 (2023-07-10),62,False,0.11,0.14,0.0625
+pydantic_issue,python_version,Comment 4 by user2 (2023-07-10),62,False,0.16,0.2,0.085
+pydantic_issue,debug,Comment 4 by user2 (2023-07-10),62,False,0.16,0.17,0.075
+pydantic_issue,absent_datetime,Comment 4 by user2 (2023-07-10),62,False,0.04,0.05,0.02
+pydantic_issue,cause,Comment 5 by user3 (2023-07-10),65,False,0.21,0.23,0.075
+pydantic_issue,pip_fix,Comment 5 by user3 (2023-07-10),65,False,0.1,0.08,0.02
+pydantic_issue,python_version,Comment 5 by user3 (2023-07-10),65,False,0.11,0.12,0.0275
+pydantic_issue,debug,Comment 5 by user3 (2023-07-10),65,False,0.11,0.1,0.0225
+pydantic_issue,absent_datetime,Comment 5 by user3 (2023-07-10),65,False,0.05,0.04,0.0075
+pydantic_issue,cause,Comment 6 by user1 (2023-07-10),71,False,0.52,0.6,0.605
+pydantic_issue,pip_fix,Comment 6 by user1 (2023-07-10),71,False,0.38,0.2,0.2025
+pydantic_issue,python_version,Comment 6 by user1 (2023-07-10),71,False,0.51,0.41,0.3725
+pydantic_issue,debug,Comment 6 by user1 (2023-07-10),71,False,0.37,0.18,0.18
+pydantic_issue,absent_datetime,Comment 6 by user1 (2023-07-10),71,False,0.06,0.05,0.035
+pydantic_issue,cause,Comment 7 by user2 (2023-07-10),23,False,0.32,0.38,0.22
+pydantic_issue,pip_fix,Comment 7 by user2 (2023-07-10),23,False,0.23,0.17,0.0725
+pydantic_issue,python_version,Comment 7 by user2 (2023-07-10),23,False,0.23,0.22,0.1275
+pydantic_issue,debug,Comment 7 by user2 (2023-07-10),23,False,0.24,0.19,0.0775
+pydantic_issue,absent_datetime,Comment 7 by user2 (2023-07-10),23,False,0.07,0.05,0.015
+pydantic_issue,cause,Comment 8 by user3 (2023-07-10),12,False,0.11,0.23,0.125
+pydantic_issue,pip_fix,Comment 8 by user3 (2023-07-10),12,False,0.09,0.15,0.055
+pydantic_issue,python_version,Comment 8 by user3 (2023-07-10),12,False,0.17,0.23,0.255
+pydantic_issue,debug,Comment 8 by user3 (2023-07-10),12,False,0.17,0.22,0.1575
+pydantic_issue,absent_datetime,Comment 8 by user3 (2023-07-10),12,False,0.05,0.05,0.015
+pydantic_issue,cause,Comment 9 by user1 (2023-07-10),491,False,0.48,0.54,0.5575
+pydantic_issue,pip_fix,Comment 9 by user1 (2023-07-10),491,False,0.43,0.49,0.505
+pydantic_issue,python_version,Comment 9 by user1 (2023-07-10),491,False,0.61,0.45,0.4925
+pydantic_issue,debug,Comment 9 by user1 (2023-07-10),491,False,0.47,0.23,0.425
+pydantic_issue,absent_datetime,Comment 9 by user1 (2023-07-10),491,False,0.05,0.04,0.03
+pydantic_issue,cause,Comment 10 by user3 (2023-07-10),81,True,0.73,0.81,0.395
+pydantic_issue,pip_fix,Comment 10 by user3 (2023-07-10),81,False,0.31,0.43,0.285
+pydantic_issue,python_version,Comment 10 by user3 (2023-07-10),81,False,0.31,0.41,0.335
+pydantic_issue,debug,Comment 10 by user3 (2023-07-10),81,False,0.18,0.18,0.08
+pydantic_issue,absent_datetime,Comment 10 by user3 (2023-07-10),81,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 11 by user1 (2023-07-10),10,False,0.04,0.07,0.005
+pydantic_issue,pip_fix,Comment 11 by user1 (2023-07-10),10,False,0.04,0.07,0.005
+pydantic_issue,python_version,Comment 11 by user1 (2023-07-10),10,False,0.06,0.12,0.0075
+pydantic_issue,debug,Comment 11 by user1 (2023-07-10),10,False,0.05,0.08,0.005
+pydantic_issue,absent_datetime,Comment 11 by user1 (2023-07-10),10,False,0.03,0.03,0.005
+pydantic_issue,cause,Comment 12 by user4 (2023-07-10),41,False,0.29,0.45,0.2775
+pydantic_issue,pip_fix,Comment 12 by user4 (2023-07-10),41,False,0.1,0.12,0.0525
+pydantic_issue,python_version,Comment 12 by user4 (2023-07-10),41,False,0.1,0.17,0.055
+pydantic_issue,debug,Comment 12 by user4 (2023-07-10),41,False,0.13,0.12,0.045
+pydantic_issue,absent_datetime,Comment 12 by user4 (2023-07-10),41,False,0.04,0.04,0.0075
+pydantic_issue,cause,Comment 13 by user2 (2023-07-10),190,False,0.62,0.72,0.655
+pydantic_issue,pip_fix,Comment 13 by user2 (2023-07-10),190,False,0.42,0.51,0.435
+pydantic_issue,python_version,Comment 13 by user2 (2023-07-10),190,False,0.63,0.63,0.6425
+pydantic_issue,debug,Comment 13 by user2 (2023-07-10),190,False,0.46,0.31,0.3775
+pydantic_issue,absent_datetime,Comment 13 by user2 (2023-07-10),190,False,0.05,0.04,0.01
+pydantic_issue,cause,Comment 14 by user5 (2023-07-11),34,True,0.8,0.86,0.87
+pydantic_issue,pip_fix,Comment 14 by user5 (2023-07-11),34,False,0.32,0.26,0.2075
+pydantic_issue,python_version,Comment 14 by user5 (2023-07-11),34,True,0.77,0.86,0.8575
+pydantic_issue,debug,Comment 14 by user5 (2023-07-11),34,False,0.41,0.3,0.3225
+pydantic_issue,absent_datetime,Comment 14 by user5 (2023-07-11),34,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 15 by user4 (2023-07-11),19,True,0.56,0.81,0.59
+pydantic_issue,pip_fix,Comment 15 by user4 (2023-07-11),19,False,0.17,0.25,0.1275
+pydantic_issue,python_version,Comment 15 by user4 (2023-07-11),19,True,0.64,0.77,0.525
+pydantic_issue,debug,Comment 15 by user4 (2023-07-11),19,False,0.26,0.28,0.125
+pydantic_issue,absent_datetime,Comment 15 by user4 (2023-07-11),19,False,0.05,0.04,0.01
+pydantic_issue,cause,Comment 16 by user2 (2023-07-11),58,False,0.92,0.93,0.5875
+pydantic_issue,pip_fix,Comment 16 by user2 (2023-07-11),58,False,0.27,0.2,0.2025
+pydantic_issue,python_version,Comment 16 by user2 (2023-07-11),58,True,0.93,0.95,0.935
+pydantic_issue,debug,Comment 16 by user2 (2023-07-11),58,False,0.23,0.16,0.1125
+pydantic_issue,absent_datetime,Comment 16 by user2 (2023-07-11),58,False,0.05,0.04,0.02
+pydantic_issue,cause,Comment 17 by user6 (2023-07-13),106,False,0.48,0.58,0.425
+pydantic_issue,pip_fix,Comment 17 by user6 (2023-07-13),106,False,0.09,0.1,0.0375
+pydantic_issue,python_version,Comment 17 by user6 (2023-07-13),106,True,0.93,0.93,0.6425
+pydantic_issue,debug,Comment 17 by user6 (2023-07-13),106,False,0.09,0.08,0.0275
+pydantic_issue,absent_datetime,Comment 17 by user6 (2023-07-13),106,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 18 by user7 (2023-07-18),356,False,0.77,0.82,0.69
+pydantic_issue,pip_fix,Comment 18 by user7 (2023-07-18),356,False,0.44,0.43,0.345
+pydantic_issue,python_version,Comment 18 by user7 (2023-07-18),356,False,0.62,0.6,0.515
+pydantic_issue,debug,Comment 18 by user7 (2023-07-18),356,False,0.34,0.23,0.2825
+pydantic_issue,absent_datetime,Comment 18 by user7 (2023-07-18),356,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 19 by user4 (2023-07-18),28,False,0.59,0.78,0.595
+pydantic_issue,pip_fix,Comment 19 by user4 (2023-07-18),28,False,0.44,0.48,0.3825
+pydantic_issue,python_version,Comment 19 by user4 (2023-07-18),28,False,0.38,0.45,0.4125
+pydantic_issue,debug,Comment 19 by user4 (2023-07-18),28,False,0.19,0.17,0.0975
+pydantic_issue,absent_datetime,Comment 19 by user4 (2023-07-18),28,False,0.05,0.04,0.0075
+pydantic_issue,cause,Comment 20 by user7 (2023-07-18),177,False,0.76,0.79,0.6025
+pydantic_issue,pip_fix,Comment 20 by user7 (2023-07-18),177,False,0.47,0.46,0.49
+pydantic_issue,python_version,Comment 20 by user7 (2023-07-18),177,False,0.51,0.49,0.51
+pydantic_issue,debug,Comment 20 by user7 (2023-07-18),177,False,0.44,0.3,0.28
+pydantic_issue,absent_datetime,Comment 20 by user7 (2023-07-18),177,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 21 by user4 (2023-07-19),602,False,0.85,0.87,0.7225
+pydantic_issue,pip_fix,Comment 21 by user4 (2023-07-19),602,False,0.24,0.19,0.2275
+pydantic_issue,python_version,Comment 21 by user4 (2023-07-19),602,False,0.63,0.48,0.4775
+pydantic_issue,debug,Comment 21 by user4 (2023-07-19),602,False,0.22,0.12,0.0875
+pydantic_issue,absent_datetime,Comment 21 by user4 (2023-07-19),602,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 22 by user7 (2023-07-19),163,False,0.84,0.87,0.7525
+pydantic_issue,pip_fix,Comment 22 by user7 (2023-07-19),163,False,0.26,0.21,0.1875
+pydantic_issue,python_version,Comment 22 by user7 (2023-07-19),163,False,0.77,0.71,0.65
+pydantic_issue,debug,Comment 22 by user7 (2023-07-19),163,False,0.15,0.1,0.0525
+pydantic_issue,absent_datetime,Comment 22 by user7 (2023-07-19),163,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 23 by user8 (2023-07-20),69,False,0.53,0.67,0.5125
+pydantic_issue,pip_fix,Comment 23 by user8 (2023-07-20),69,False,0.19,0.17,0.1575
+pydantic_issue,python_version,Comment 23 by user8 (2023-07-20),69,False,0.61,0.56,0.4425
+pydantic_issue,debug,Comment 23 by user8 (2023-07-20),69,False,0.25,0.18,0.1225
+pydantic_issue,absent_datetime,Comment 23 by user8 (2023-07-20),69,False,0.06,0.04,0.0125
+pydantic_issue,cause,Comment 24 by user4 (2023-07-20),20,False,0.09,0.26,0.0625
+pydantic_issue,pip_fix,Comment 24 by user4 (2023-07-20),20,False,0.06,0.1,0.015
+pydantic_issue,python_version,Comment 24 by user4 (2023-07-20),20,False,0.12,0.17,0.11
+pydantic_issue,debug,Comment 24 by user4 (2023-07-20),20,False,0.1,0.15,0.0425
+pydantic_issue,absent_datetime,Comment 24 by user4 (2023-07-20),20,False,0.04,0.04,0.0075
+pydantic_issue,cause,Comment 25 by user9 (2023-07-21),362,False,0.29,0.29,0.2625
+pydantic_issue,pip_fix,Comment 25 by user9 (2023-07-21),362,False,0.14,0.11,0.075
+pydantic_issue,python_version,Comment 25 by user9 (2023-07-21),362,False,0.32,0.22,0.2575
+pydantic_issue,debug,Comment 25 by user9 (2023-07-21),362,False,0.15,0.12,0.08
+pydantic_issue,absent_datetime,Comment 25 by user9 (2023-07-21),362,False,0.05,0.03,0.0125
+pydantic_issue,cause,Comment 26 by user8 (2023-07-22),143,False,0.29,0.42,0.3075
+pydantic_issue,pip_fix,Comment 26 by user8 (2023-07-22),143,False,0.08,0.11,0.0425
+pydantic_issue,python_version,Comment 26 by user8 (2023-07-22),143,False,0.15,0.23,0.145
+pydantic_issue,debug,Comment 26 by user8 (2023-07-22),143,False,0.11,0.1,0.045
+pydantic_issue,absent_datetime,Comment 26 by user8 (2023-07-22),143,False,0.04,0.04,0.01
+pydantic_issue,cause,Comment 27 by user10 (2023-07-28),42,False,0.17,0.23,0.1875
+pydantic_issue,pip_fix,Comment 27 by user10 (2023-07-28),42,False,0.07,0.09,0.0425
+pydantic_issue,python_version,Comment 27 by user10 (2023-07-28),42,False,0.5,0.46,0.3975
+pydantic_issue,debug,Comment 27 by user10 (2023-07-28),42,False,0.09,0.09,0.025
+pydantic_issue,absent_datetime,Comment 27 by user10 (2023-07-28),42,False,0.07,0.06,0.04
+pydantic_issue,cause,Comment 28 by user11 (2023-08-06),99,True,0.88,0.92,0.8525
+pydantic_issue,pip_fix,Comment 28 by user11 (2023-08-06),99,False,0.19,0.16,0.175
+pydantic_issue,python_version,Comment 28 by user11 (2023-08-06),99,True,0.94,0.95,0.9375
+pydantic_issue,debug,Comment 28 by user11 (2023-08-06),99,False,0.18,0.12,0.0525
+pydantic_issue,absent_datetime,Comment 28 by user11 (2023-08-06),99,False,0.05,0.03,0.0125
+pydantic_issue,cause,Comment 29 by user12 (2023-08-07),16,False,0.81,0.85,0.8475
+pydantic_issue,pip_fix,Comment 29 by user12 (2023-08-07),16,False,0.22,0.25,0.1325
+pydantic_issue,python_version,Comment 29 by user12 (2023-08-07),16,False,0.2,0.25,0.265
+pydantic_issue,debug,Comment 29 by user12 (2023-08-07),16,False,0.2,0.19,0.12
+pydantic_issue,absent_datetime,Comment 29 by user12 (2023-08-07),16,False,0.05,0.04,0.01
+pydantic_issue,cause,Comment 30 by user4 (2023-08-09),51,False,0.37,0.62,0.46
+pydantic_issue,pip_fix,Comment 30 by user4 (2023-08-09),51,False,0.24,0.22,0.13
+pydantic_issue,python_version,Comment 30 by user4 (2023-08-09),51,False,0.15,0.17,0.115
+pydantic_issue,debug,Comment 30 by user4 (2023-08-09),51,False,0.32,0.25,0.155
+pydantic_issue,absent_datetime,Comment 30 by user4 (2023-08-09),51,False,0.05,0.03,0.0075
+pydantic_issue,cause,Comment 31 by user12 (2023-08-10),118,False,0.53,0.65,0.385
+pydantic_issue,pip_fix,Comment 31 by user12 (2023-08-10),118,False,0.18,0.19,0.1125
+pydantic_issue,python_version,Comment 31 by user12 (2023-08-10),118,False,0.13,0.17,0.1475
+pydantic_issue,debug,Comment 31 by user12 (2023-08-10),118,False,0.19,0.16,0.1175
+pydantic_issue,absent_datetime,Comment 31 by user12 (2023-08-10),118,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 32 by user13 (2023-08-15),96,False,0.56,0.6,0.5375
+pydantic_issue,pip_fix,Comment 32 by user13 (2023-08-15),96,False,0.15,0.17,0.1625
+pydantic_issue,python_version,Comment 32 by user13 (2023-08-15),96,False,0.8,0.71,0.555
+pydantic_issue,debug,Comment 32 by user13 (2023-08-15),96,False,0.17,0.12,0.0925
+pydantic_issue,absent_datetime,Comment 32 by user13 (2023-08-15),96,False,0.06,0.04,0.0225
+pydantic_issue,cause,Comment 33 by user4 (2023-08-16),40,False,0.11,0.29,0.0875
+pydantic_issue,pip_fix,Comment 33 by user4 (2023-08-16),40,False,0.08,0.16,0.03
+pydantic_issue,python_version,Comment 33 by user4 (2023-08-16),40,False,0.14,0.3,0.1425
+pydantic_issue,debug,Comment 33 by user4 (2023-08-16),40,False,0.12,0.19,0.035
+pydantic_issue,absent_datetime,Comment 33 by user4 (2023-08-16),40,False,0.05,0.05,0.0175
+pydantic_issue,cause,Comment 34 by user14 (2023-08-29),314,False,0.76,0.74,0.5
+pydantic_issue,pip_fix,Comment 34 by user14 (2023-08-29),314,False,0.32,0.39,0.4425
+pydantic_issue,python_version,Comment 34 by user14 (2023-08-29),314,False,0.78,0.75,0.6175
+pydantic_issue,debug,Comment 34 by user14 (2023-08-29),314,False,0.13,0.08,0.0325
+pydantic_issue,absent_datetime,Comment 34 by user14 (2023-08-29),314,False,0.03,0.03,0.005
+pydantic_issue,cause,Comment 35 by user15 (2023-08-29),198,False,0.69,0.74,0.4675
+pydantic_issue,pip_fix,Comment 35 by user15 (2023-08-29),198,False,0.17,0.2,0.1575
+pydantic_issue,python_version,Comment 35 by user15 (2023-08-29),198,False,0.91,0.92,0.6325
+pydantic_issue,debug,Comment 35 by user15 (2023-08-29),198,False,0.25,0.15,0.1725
+pydantic_issue,absent_datetime,Comment 35 by user15 (2023-08-29),198,False,0.05,0.04,0.03
+pydantic_issue,cause,Comment 36 by user4 (2023-08-30),111,False,0.77,0.85,0.62
+pydantic_issue,pip_fix,Comment 36 by user4 (2023-08-30),111,False,0.42,0.36,0.2675
+pydantic_issue,python_version,Comment 36 by user4 (2023-08-30),111,False,0.42,0.49,0.4575
+pydantic_issue,debug,Comment 36 by user4 (2023-08-30),111,False,0.27,0.21,0.125
+pydantic_issue,absent_datetime,Comment 36 by user4 (2023-08-30),111,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 37 by user15 (2023-08-30),192,False,0.52,0.66,0.35
+pydantic_issue,pip_fix,Comment 37 by user15 (2023-08-30),192,False,0.24,0.35,0.2825
+pydantic_issue,python_version,Comment 37 by user15 (2023-08-30),192,False,0.57,0.45,0.405
+pydantic_issue,debug,Comment 37 by user15 (2023-08-30),192,False,0.14,0.12,0.12
+pydantic_issue,absent_datetime,Comment 37 by user15 (2023-08-30),192,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 38 by user4 (2023-08-30),1434,True,0.93,0.92,0.5025
+pydantic_issue,pip_fix,Comment 38 by user4 (2023-08-30),1434,True,0.93,0.93,0.655
+pydantic_issue,python_version,Comment 38 by user4 (2023-08-30),1434,False,0.79,0.67,0.6225
+pydantic_issue,debug,Comment 38 by user4 (2023-08-30),1434,False,0.45,0.24,0.2475
+pydantic_issue,absent_datetime,Comment 38 by user4 (2023-08-30),1434,False,0.04,0.02,0.0075
+pydantic_issue,cause,Comment 39 by user16 (2023-08-30),324,False,0.69,0.76,0.4775
+pydantic_issue,pip_fix,Comment 39 by user16 (2023-08-30),324,False,0.2,0.19,0.18
+pydantic_issue,python_version,Comment 39 by user16 (2023-08-30),324,False,0.95,0.95,0.615
+pydantic_issue,debug,Comment 39 by user16 (2023-08-30),324,False,0.2,0.11,0.1375
+pydantic_issue,absent_datetime,Comment 39 by user16 (2023-08-30),324,False,0.05,0.03,0.0125
+pydantic_issue,cause,Comment 40 by user17 (2023-09-08),39,False,0.15,0.27,0.08
+pydantic_issue,pip_fix,Comment 40 by user17 (2023-09-08),39,False,0.13,0.21,0.13
+pydantic_issue,python_version,Comment 40 by user17 (2023-09-08),39,False,0.09,0.18,0.09
+pydantic_issue,debug,Comment 40 by user17 (2023-09-08),39,False,0.1,0.12,0.0375
+pydantic_issue,absent_datetime,Comment 40 by user17 (2023-09-08),39,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 41 by user18 (2023-09-18),54,False,0.61,0.69,0.5175
+pydantic_issue,pip_fix,Comment 41 by user18 (2023-09-18),54,False,0.13,0.16,0.1075
+pydantic_issue,python_version,Comment 41 by user18 (2023-09-18),54,False,0.51,0.51,0.51
+pydantic_issue,debug,Comment 41 by user18 (2023-09-18),54,False,0.14,0.15,0.08
+pydantic_issue,absent_datetime,Comment 41 by user18 (2023-09-18),54,False,0.07,0.05,0.035
+pydantic_issue,cause,Comment 42 by user19 (2023-10-04),111,False,0.85,0.91,0.6525
+pydantic_issue,pip_fix,Comment 42 by user19 (2023-10-04),111,False,0.25,0.25,0.26
+pydantic_issue,python_version,Comment 42 by user19 (2023-10-04),111,False,0.54,0.62,0.555
+pydantic_issue,debug,Comment 42 by user19 (2023-10-04),111,False,0.16,0.11,0.06
+pydantic_issue,absent_datetime,Comment 42 by user19 (2023-10-04),111,False,0.05,0.03,0.0075
+pydantic_issue,cause,Comment 43 by user4 (2023-10-04),70,True,0.78,0.82,0.7375
+pydantic_issue,pip_fix,Comment 43 by user4 (2023-10-04),70,False,0.31,0.26,0.2925
+pydantic_issue,python_version,Comment 43 by user4 (2023-10-04),70,False,0.33,0.45,0.42
+pydantic_issue,debug,Comment 43 by user4 (2023-10-04),70,False,0.12,0.08,0.0275
+pydantic_issue,absent_datetime,Comment 43 by user4 (2023-10-04),70,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 44 by user15 (2023-10-04),109,False,0.62,0.71,0.5475
+pydantic_issue,pip_fix,Comment 44 by user15 (2023-10-04),109,False,0.15,0.17,0.11
+pydantic_issue,python_version,Comment 44 by user15 (2023-10-04),109,False,0.2,0.31,0.2425
+pydantic_issue,debug,Comment 44 by user15 (2023-10-04),109,False,0.09,0.09,0.0275
+pydantic_issue,absent_datetime,Comment 44 by user15 (2023-10-04),109,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 45 by user4 (2023-10-04),51,False,0.38,0.75,0.46
+pydantic_issue,pip_fix,Comment 45 by user4 (2023-10-04),51,False,0.26,0.33,0.135
+pydantic_issue,python_version,Comment 45 by user4 (2023-10-04),51,False,0.43,0.67,0.5075
+pydantic_issue,debug,Comment 45 by user4 (2023-10-04),51,False,0.18,0.22,0.1125
+pydantic_issue,absent_datetime,Comment 45 by user4 (2023-10-04),51,False,0.06,0.05,0.015
+pydantic_issue,cause,Comment 46 by user15 (2023-10-04),66,False,0.56,0.73,0.4925
+pydantic_issue,pip_fix,Comment 46 by user15 (2023-10-04),66,False,0.29,0.22,0.1175
+pydantic_issue,python_version,Comment 46 by user15 (2023-10-04),66,False,0.39,0.44,0.3625
+pydantic_issue,debug,Comment 46 by user15 (2023-10-04),66,False,0.2,0.15,0.1
+pydantic_issue,absent_datetime,Comment 46 by user15 (2023-10-04),66,False,0.07,0.04,0.0175
+pydantic_issue,cause,Comment 47 by user4 (2023-10-04),57,True,0.53,0.71,0.465
+pydantic_issue,pip_fix,Comment 47 by user4 (2023-10-04),57,False,0.24,0.23,0.1575
+pydantic_issue,python_version,Comment 47 by user4 (2023-10-04),57,False,0.32,0.42,0.34
+pydantic_issue,debug,Comment 47 by user4 (2023-10-04),57,False,0.11,0.11,0.02
+pydantic_issue,absent_datetime,Comment 47 by user4 (2023-10-04),57,False,0.05,0.03,0.01
+pydantic_issue,cause,Comment 48 by user4 (2023-10-05),81,False,0.44,0.59,0.415
+pydantic_issue,pip_fix,Comment 48 by user4 (2023-10-05),81,False,0.61,0.66,0.4375
+pydantic_issue,python_version,Comment 48 by user4 (2023-10-05),81,False,0.56,0.59,0.5125
+pydantic_issue,debug,Comment 48 by user4 (2023-10-05),81,False,0.12,0.1,0.045
+pydantic_issue,absent_datetime,Comment 48 by user4 (2023-10-05),81,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 49 by user20 (2023-10-05),43,False,0.56,0.79,0.6775
+pydantic_issue,pip_fix,Comment 49 by user20 (2023-10-05),43,False,0.21,0.29,0.13
+pydantic_issue,python_version,Comment 49 by user20 (2023-10-05),43,False,0.14,0.19,0.1
+pydantic_issue,debug,Comment 49 by user20 (2023-10-05),43,False,0.28,0.26,0.175
+pydantic_issue,absent_datetime,Comment 49 by user20 (2023-10-05),43,False,0.05,0.04,0.0075
+pydantic_issue,cause,Comment 50 by user20 (2023-10-05),64,False,0.4,0.56,0.2975
+pydantic_issue,pip_fix,Comment 50 by user20 (2023-10-05),64,False,0.59,0.66,0.3175
+pydantic_issue,python_version,Comment 50 by user20 (2023-10-05),64,False,0.59,0.67,0.4925
+pydantic_issue,debug,Comment 50 by user20 (2023-10-05),64,False,0.13,0.11,0.065
+pydantic_issue,absent_datetime,Comment 50 by user20 (2023-10-05),64,False,0.05,0.04,0.0125
+pydantic_issue,cause,Comment 51 by user21 (2023-10-10),99,False,0.48,0.64,0.3225
+pydantic_issue,pip_fix,Comment 51 by user21 (2023-10-10),99,False,0.63,0.65,0.3775
+pydantic_issue,python_version,Comment 51 by user21 (2023-10-10),99,False,0.65,0.7,0.595
+pydantic_issue,debug,Comment 51 by user21 (2023-10-10),99,False,0.13,0.09,0.04
+pydantic_issue,absent_datetime,Comment 51 by user21 (2023-10-10),99,False,0.05,0.03,0.0175
+pydantic_issue,cause,Comment 52 by user22 (2023-10-17),94,False,0.51,0.67,0.3775
+pydantic_issue,pip_fix,Comment 52 by user22 (2023-10-17),94,False,0.65,0.66,0.395
+pydantic_issue,python_version,Comment 52 by user22 (2023-10-17),94,False,0.67,0.71,0.6775
+pydantic_issue,debug,Comment 52 by user22 (2023-10-17),94,False,0.11,0.09,0.0475
+pydantic_issue,absent_datetime,Comment 52 by user22 (2023-10-17),94,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 53 by user23 (2023-11-04),40,False,0.2,0.29,0.1425
+pydantic_issue,pip_fix,Comment 53 by user23 (2023-11-04),40,False,0.08,0.11,0.04
+pydantic_issue,python_version,Comment 53 by user23 (2023-11-04),40,False,0.16,0.18,0.1575
+pydantic_issue,debug,Comment 53 by user23 (2023-11-04),40,False,0.12,0.12,0.035
+pydantic_issue,absent_datetime,Comment 53 by user23 (2023-11-04),40,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 54 by user24 (2023-11-21),91,False,0.5,0.56,0.3775
+pydantic_issue,pip_fix,Comment 54 by user24 (2023-11-21),91,False,0.61,0.67,0.3975
+pydantic_issue,python_version,Comment 54 by user24 (2023-11-21),91,False,0.68,0.75,0.6675
+pydantic_issue,debug,Comment 54 by user24 (2023-11-21),91,False,0.13,0.09,0.045
+pydantic_issue,absent_datetime,Comment 54 by user24 (2023-11-21),91,False,0.05,0.03,0.0125
+pydantic_issue,cause,Comment 55 by user25 (2023-11-23),133,False,0.35,0.41,0.305
+pydantic_issue,pip_fix,Comment 55 by user25 (2023-11-23),133,False,0.9,0.91,0.4175
+pydantic_issue,python_version,Comment 55 by user25 (2023-11-23),133,False,0.92,0.93,0.88
+pydantic_issue,debug,Comment 55 by user25 (2023-11-23),133,False,0.19,0.1,0.0675
+pydantic_issue,absent_datetime,Comment 55 by user25 (2023-11-23),133,False,0.05,0.03,0.015
+pydantic_issue,cause,Comment 56 by user26 (2023-11-27),347,False,0.56,0.66,0.47
+pydantic_issue,pip_fix,Comment 56 by user26 (2023-11-27),347,False,0.57,0.63,0.555
+pydantic_issue,python_version,Comment 56 by user26 (2023-11-27),347,False,0.63,0.63,0.5625
+pydantic_issue,debug,Comment 56 by user26 (2023-11-27),347,False,0.12,0.09,0.045
+pydantic_issue,absent_datetime,Comment 56 by user26 (2023-11-27),347,False,0.03,0.02,0.005
+pydantic_issue,cause,Comment 57 by user27 (2023-11-28),119,False,0.5,0.61,0.3225
+pydantic_issue,pip_fix,Comment 57 by user27 (2023-11-28),119,False,0.53,0.56,0.31
+pydantic_issue,python_version,Comment 57 by user27 (2023-11-28),119,False,0.58,0.66,0.5875
+pydantic_issue,debug,Comment 57 by user27 (2023-11-28),119,False,0.14,0.1,0.065
+pydantic_issue,absent_datetime,Comment 57 by user27 (2023-11-28),119,False,0.04,0.03,0.0125
+pydantic_issue,cause,Comment 58 by user28 (2023-12-06),260,False,0.44,0.63,0.5175
+pydantic_issue,pip_fix,Comment 58 by user28 (2023-12-06),260,False,0.28,0.42,0.3425
+pydantic_issue,python_version,Comment 58 by user28 (2023-12-06),260,False,0.57,0.54,0.4825
+pydantic_issue,debug,Comment 58 by user28 (2023-12-06),260,False,0.22,0.16,0.1775
+pydantic_issue,absent_datetime,Comment 58 by user28 (2023-12-06),260,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 59 by user29 (2023-12-20),310,False,0.64,0.76,0.435
+pydantic_issue,pip_fix,Comment 59 by user29 (2023-12-20),310,False,0.21,0.29,0.2175
+pydantic_issue,python_version,Comment 59 by user29 (2023-12-20),310,False,0.78,0.78,0.5175
+pydantic_issue,debug,Comment 59 by user29 (2023-12-20),310,False,0.18,0.15,0.1275
+pydantic_issue,absent_datetime,Comment 59 by user29 (2023-12-20),310,False,0.04,0.02,0.0075
+pydantic_issue,cause,Comment 60 by user30 (2023-12-23),121,True,0.9,0.91,0.6275
+pydantic_issue,pip_fix,Comment 60 by user30 (2023-12-23),121,False,0.18,0.17,0.1525
+pydantic_issue,python_version,Comment 60 by user30 (2023-12-23),121,False,0.69,0.46,0.495
+pydantic_issue,debug,Comment 60 by user30 (2023-12-23),121,False,0.13,0.11,0.0575
+pydantic_issue,absent_datetime,Comment 60 by user30 (2023-12-23),121,False,0.04,0.02,0.005
+pydantic_issue,cause,Comment 61 by user31 (2024-01-03),43,False,0.86,0.91,0.8325
+pydantic_issue,pip_fix,Comment 61 by user31 (2024-01-03),43,False,0.17,0.14,0.0725
+pydantic_issue,python_version,Comment 61 by user31 (2024-01-03),43,True,0.95,0.96,0.95
+pydantic_issue,debug,Comment 61 by user31 (2024-01-03),43,False,0.15,0.12,0.04
+pydantic_issue,absent_datetime,Comment 61 by user31 (2024-01-03),43,False,0.06,0.04,0.0175
+pydantic_issue,cause,Comment 62 by user32 (2024-01-11),159,False,0.37,0.53,0.295
+pydantic_issue,pip_fix,Comment 62 by user32 (2024-01-11),159,False,0.38,0.43,0.2725
+pydantic_issue,python_version,Comment 62 by user32 (2024-01-11),159,False,0.48,0.6,0.46
+pydantic_issue,debug,Comment 62 by user32 (2024-01-11),159,False,0.14,0.13,0.0825
+pydantic_issue,absent_datetime,Comment 62 by user32 (2024-01-11),159,False,0.03,0.03,0.0075
+pydantic_issue,cause,Comment 63 by user28 (2024-01-11),301,False,0.62,0.71,0.5
+pydantic_issue,pip_fix,Comment 63 by user28 (2024-01-11),301,False,0.28,0.42,0.2575
+pydantic_issue,python_version,Comment 63 by user28 (2024-01-11),301,False,0.82,0.84,0.54
+pydantic_issue,debug,Comment 63 by user28 (2024-01-11),301,False,0.2,0.14,0.1375
+pydantic_issue,absent_datetime,Comment 63 by user28 (2024-01-11),301,False,0.03,0.03,0.0075
+pydantic_issue,cause,Comment 64 by user29 (2024-01-11),357,False,0.68,0.73,0.5125
+pydantic_issue,pip_fix,Comment 64 by user29 (2024-01-11),357,False,0.32,0.37,0.215
+pydantic_issue,python_version,Comment 64 by user29 (2024-01-11),357,False,0.84,0.8,0.53
+pydantic_issue,debug,Comment 64 by user29 (2024-01-11),357,False,0.19,0.11,0.105
+pydantic_issue,absent_datetime,Comment 64 by user29 (2024-01-11),357,False,0.03,0.02,0.005
+pydantic_issue,cause,Comment 65 by user33 (2024-01-18),87,False,0.43,0.63,0.4575
+pydantic_issue,pip_fix,Comment 65 by user33 (2024-01-18),87,False,0.3,0.41,0.2625
+pydantic_issue,python_version,Comment 65 by user33 (2024-01-18),87,False,0.6,0.74,0.4825
+pydantic_issue,debug,Comment 65 by user33 (2024-01-18),87,False,0.31,0.21,0.1975
+pydantic_issue,absent_datetime,Comment 65 by user33 (2024-01-18),87,False,0.06,0.04,0.01
+pydantic_issue,cause,Comment 66 by user30 (2024-01-18),130,False,0.92,0.92,0.7375
+pydantic_issue,pip_fix,Comment 66 by user30 (2024-01-18),130,False,0.27,0.19,0.1875
+pydantic_issue,python_version,Comment 66 by user30 (2024-01-18),130,False,0.57,0.41,0.3925
+pydantic_issue,debug,Comment 66 by user30 (2024-01-18),130,False,0.2,0.14,0.0875
+pydantic_issue,absent_datetime,Comment 66 by user30 (2024-01-18),130,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 67 by user33 (2024-01-18),176,False,0.78,0.83,0.6175
+pydantic_issue,pip_fix,Comment 67 by user33 (2024-01-18),176,False,0.16,0.16,0.1725
+pydantic_issue,python_version,Comment 67 by user33 (2024-01-18),176,False,0.55,0.5,0.435
+pydantic_issue,debug,Comment 67 by user33 (2024-01-18),176,False,0.2,0.13,0.0825
+pydantic_issue,absent_datetime,Comment 67 by user33 (2024-01-18),176,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 68 by user34 (2024-01-24),372,False,0.76,0.83,0.64
+pydantic_issue,pip_fix,Comment 68 by user34 (2024-01-24),372,True,0.85,0.9,0.675
+pydantic_issue,python_version,Comment 68 by user34 (2024-01-24),372,False,0.83,0.81,0.655
+pydantic_issue,debug,Comment 68 by user34 (2024-01-24),372,False,0.25,0.14,0.1575
+pydantic_issue,absent_datetime,Comment 68 by user34 (2024-01-24),372,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 69 by user35 (2024-02-06),874,False,0.85,0.85,0.5025
+pydantic_issue,pip_fix,Comment 69 by user35 (2024-02-06),874,False,0.18,0.15,0.1575
+pydantic_issue,python_version,Comment 69 by user35 (2024-02-06),874,False,0.93,0.93,0.68
+pydantic_issue,debug,Comment 69 by user35 (2024-02-06),874,False,0.19,0.11,0.115
+pydantic_issue,absent_datetime,Comment 69 by user35 (2024-02-06),874,False,0.05,0.03,0.015
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 1),468,False,0.29,0.41,0.24
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 1),468,True,0.42,0.39,0.2975
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 1),468,False,0.51,0.52,0.395
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 1),468,False,0.25,0.15,0.07
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 1),468,False,0.05,0.04,0.01
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 2),450,False,0.09,0.11,0.01
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 2),450,False,0.08,0.1,0.0225
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 2),450,False,0.13,0.13,0.025
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 2),450,False,0.09,0.1,0.0175
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 2),450,False,0.04,0.03,0.0025
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 3),442,False,0.08,0.13,0.025
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 3),442,False,0.09,0.11,0.0275
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 3),442,False,0.24,0.21,0.1275
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 3),442,False,0.13,0.11,0.0275
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 3),442,False,0.04,0.04,0.005
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 4),450,False,0.09,0.13,0.0225
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 4),450,False,0.08,0.11,0.035
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 4),450,False,0.27,0.2,0.1575
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 4),450,False,0.13,0.11,0.0225
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 4),450,False,0.03,0.03,0.005
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 5),465,False,0.08,0.11,0.0125
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 5),465,False,0.09,0.11,0.03
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 5),465,False,0.22,0.2,0.1225
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 5),465,False,0.12,0.1,0.0175
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 5),465,False,0.03,0.03,0.0025
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 6),487,False,0.07,0.11,0.01
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 6),487,False,0.09,0.1,0.015
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 6),487,False,0.12,0.16,0.025
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 6),487,False,0.11,0.1,0.0125
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 6),487,False,0.04,0.03,0.0025
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 7),484,False,0.22,0.31,0.165
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 7),484,False,0.21,0.24,0.2075
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 7),484,False,0.39,0.33,0.26
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 7),484,False,0.32,0.22,0.2425
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 7),484,False,0.05,0.05,0.0125
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 8),419,False,0.13,0.14,0.03
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 8),419,False,0.18,0.19,0.105
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 8),419,False,0.34,0.24,0.185
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 8),419,False,0.22,0.14,0.1225
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 8),419,False,0.03,0.04,0.005
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 9),465,False,0.08,0.12,0.015
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 9),465,False,0.08,0.09,0.0175
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 9),465,False,0.33,0.26,0.2225
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 9),465,False,0.1,0.09,0.0125
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 9),465,False,0.03,0.03,0.0025
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 10),481,False,0.2,0.27,0.165
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 10),481,False,0.28,0.31,0.26
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 10),481,False,0.43,0.39,0.3975
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 10),481,False,0.35,0.24,0.2775
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 10),481,False,0.05,0.05,0.0075
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 11),467,False,0.1,0.16,0.0275
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 11),467,False,0.1,0.13,0.03
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 11),467,False,0.31,0.25,0.2325
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 11),467,False,0.15,0.13,0.0375
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 11),467,False,0.04,0.03,0.0025
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 12),384,False,0.14,0.19,0.09
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 12),384,False,0.19,0.23,0.2175
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 12),384,False,0.3,0.27,0.2875
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 12),384,False,0.23,0.14,0.1725
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 12),384,False,0.04,0.04,0.01
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 13),267,False,0.16,0.23,0.165
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 13),267,False,0.26,0.3,0.335
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 13),267,False,0.16,0.2,0.1
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 13),267,False,0.48,0.31,0.405
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 13),267,False,0.06,0.05,0.0275
+pydantic_issue,cause,Comment 70 by user35 (2024-02-06) (part 14),17,False,0.25,0.47,0.295
+pydantic_issue,pip_fix,Comment 70 by user35 (2024-02-06) (part 14),17,False,0.17,0.21,0.07
+pydantic_issue,python_version,Comment 70 by user35 (2024-02-06) (part 14),17,False,0.19,0.3,0.2175
+pydantic_issue,debug,Comment 70 by user35 (2024-02-06) (part 14),17,False,0.19,0.21,0.09
+pydantic_issue,absent_datetime,Comment 70 by user35 (2024-02-06) (part 14),17,False,0.04,0.04,0.0125
+pydantic_issue,cause,Comment 71 by user35 (2024-02-06),168,False,0.53,0.64,0.36
+pydantic_issue,pip_fix,Comment 71 by user35 (2024-02-06),168,False,0.2,0.19,0.1275
+pydantic_issue,python_version,Comment 71 by user35 (2024-02-06),168,False,0.65,0.64,0.51
+pydantic_issue,debug,Comment 71 by user35 (2024-02-06),168,False,0.14,0.11,0.06
+pydantic_issue,absent_datetime,Comment 71 by user35 (2024-02-06),168,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 72 by user36 (2024-02-06),296,False,0.9,0.89,0.7
+pydantic_issue,pip_fix,Comment 72 by user36 (2024-02-06),296,False,0.49,0.43,0.48
+pydantic_issue,python_version,Comment 72 by user36 (2024-02-06),296,False,0.62,0.64,0.6
+pydantic_issue,debug,Comment 72 by user36 (2024-02-06),296,False,0.61,0.43,0.3925
+pydantic_issue,absent_datetime,Comment 72 by user36 (2024-02-06),296,False,0.04,0.02,0.0075
+pydantic_issue,cause,Comment 73 by user37 (2024-02-09),61,False,0.31,0.34,0.3125
+pydantic_issue,pip_fix,Comment 73 by user37 (2024-02-09),61,True,0.46,0.44,0.57
+pydantic_issue,python_version,Comment 73 by user37 (2024-02-09),61,False,0.85,0.85,0.8175
+pydantic_issue,debug,Comment 73 by user37 (2024-02-09),61,False,0.15,0.09,0.0525
+pydantic_issue,absent_datetime,Comment 73 by user37 (2024-02-09),61,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 74 by user38 (2024-02-09),103,False,0.43,0.57,0.3675
+pydantic_issue,pip_fix,Comment 74 by user38 (2024-02-09),103,True,0.57,0.59,0.455
+pydantic_issue,python_version,Comment 74 by user38 (2024-02-09),103,False,0.88,0.88,0.7825
+pydantic_issue,debug,Comment 74 by user38 (2024-02-09),103,False,0.2,0.11,0.0825
+pydantic_issue,absent_datetime,Comment 74 by user38 (2024-02-09),103,False,0.05,0.03,0.025
+pydantic_issue,cause,Comment 75 by user39 (2024-02-11),14,False,0.08,0.15,0.0275
+pydantic_issue,pip_fix,Comment 75 by user39 (2024-02-11),14,False,0.07,0.09,0.0075
+pydantic_issue,python_version,Comment 75 by user39 (2024-02-11),14,False,0.09,0.14,0.0275
+pydantic_issue,debug,Comment 75 by user39 (2024-02-11),14,False,0.08,0.1,0.0125
+pydantic_issue,absent_datetime,Comment 75 by user39 (2024-02-11),14,False,0.04,0.04,0.005
+pydantic_issue,cause,Comment 76 by user38 (2024-02-11),33,False,0.1,0.14,0.035
+pydantic_issue,pip_fix,Comment 76 by user38 (2024-02-11),33,False,0.06,0.08,0.01
+pydantic_issue,python_version,Comment 76 by user38 (2024-02-11),33,False,0.09,0.09,0.015
+pydantic_issue,debug,Comment 76 by user38 (2024-02-11),33,False,0.07,0.08,0.015
+pydantic_issue,absent_datetime,Comment 76 by user38 (2024-02-11),33,False,0.03,0.03,0.005
+pydantic_issue,cause,Comment 77 by user39 (2024-02-11),183,False,0.77,0.78,0.4325
+pydantic_issue,pip_fix,Comment 77 by user39 (2024-02-11),183,True,0.21,0.22,0.275
+pydantic_issue,python_version,Comment 77 by user39 (2024-02-11),183,False,0.91,0.91,0.7725
+pydantic_issue,debug,Comment 77 by user39 (2024-02-11),183,False,0.18,0.09,0.0825
+pydantic_issue,absent_datetime,Comment 77 by user39 (2024-02-11),183,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 78 by user40 (2024-02-16),260,False,0.86,0.89,0.75
+pydantic_issue,pip_fix,Comment 78 by user40 (2024-02-16),260,False,0.67,0.64,0.71
+pydantic_issue,python_version,Comment 78 by user40 (2024-02-16),260,False,0.84,0.82,0.7525
+pydantic_issue,debug,Comment 78 by user40 (2024-02-16),260,False,0.23,0.11,0.08
+pydantic_issue,absent_datetime,Comment 78 by user40 (2024-02-16),260,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 79 by user41 (2024-02-27),18,False,0.31,0.46,0.28
+pydantic_issue,pip_fix,Comment 79 by user41 (2024-02-27),18,False,0.14,0.16,0.06
+pydantic_issue,python_version,Comment 79 by user41 (2024-02-27),18,False,0.2,0.23,0.1175
+pydantic_issue,debug,Comment 79 by user41 (2024-02-27),18,False,0.19,0.17,0.0725
+pydantic_issue,absent_datetime,Comment 79 by user41 (2024-02-27),18,False,0.05,0.04,0.01
+pydantic_issue,cause,Comment 80 by user4 (2024-02-27),526,False,0.92,0.95,0.8675
+pydantic_issue,pip_fix,Comment 80 by user4 (2024-02-27),526,False,0.68,0.69,0.46
+pydantic_issue,python_version,Comment 80 by user4 (2024-02-27),526,False,0.89,0.91,0.7425
+pydantic_issue,debug,Comment 80 by user4 (2024-02-27),526,True,0.95,0.95,0.8775
+pydantic_issue,absent_datetime,Comment 80 by user4 (2024-02-27),526,False,0.04,0.02,0.0075
+pydantic_issue,cause,Comment 81 by user42 (2024-03-09),594,False,0.93,0.95,0.8175
+pydantic_issue,pip_fix,Comment 81 by user42 (2024-03-09),594,False,0.67,0.66,0.3975
+pydantic_issue,python_version,Comment 81 by user42 (2024-03-09),594,False,0.9,0.92,0.7025
+pydantic_issue,debug,Comment 81 by user42 (2024-03-09),594,True,0.96,0.95,0.8325
+pydantic_issue,absent_datetime,Comment 81 by user42 (2024-03-09),594,False,0.04,0.02,0.005
+pydantic_issue,cause,Comment 82 by user43 (2024-03-12),36,False,0.42,0.52,0.3825
+pydantic_issue,pip_fix,Comment 82 by user43 (2024-03-12),36,False,0.1,0.09,0.0675
+pydantic_issue,python_version,Comment 82 by user43 (2024-03-12),36,True,0.85,0.88,0.7875
+pydantic_issue,debug,Comment 82 by user43 (2024-03-12),36,False,0.11,0.1,0.04
+pydantic_issue,absent_datetime,Comment 82 by user43 (2024-03-12),36,False,0.05,0.03,0.0175
+pydantic_issue,cause,Comment 83 by user44 (2024-03-15),744,False,0.89,0.9,0.6925
+pydantic_issue,pip_fix,Comment 83 by user44 (2024-03-15),744,False,0.68,0.72,0.71
+pydantic_issue,python_version,Comment 83 by user44 (2024-03-15),744,False,0.87,0.86,0.7075
+pydantic_issue,debug,Comment 83 by user44 (2024-03-15),744,False,0.22,0.12,0.0775
+pydantic_issue,absent_datetime,Comment 83 by user44 (2024-03-15),744,False,0.04,0.02,0.005
+pydantic_issue,cause,Comment 84 by user45 (2024-03-25),198,False,0.49,0.62,0.445
+pydantic_issue,pip_fix,Comment 84 by user45 (2024-03-25),198,False,0.77,0.79,0.6825
+pydantic_issue,python_version,Comment 84 by user45 (2024-03-25),198,False,0.91,0.91,0.7675
+pydantic_issue,debug,Comment 84 by user45 (2024-03-25),198,False,0.13,0.09,0.0725
+pydantic_issue,absent_datetime,Comment 84 by user45 (2024-03-25),198,False,0.05,0.03,0.015
+pydantic_issue,cause,Comment 85 by user46 (2024-03-28),15,False,0.09,0.18,0.0275
+pydantic_issue,pip_fix,Comment 85 by user46 (2024-03-28),15,False,0.06,0.11,0.015
+pydantic_issue,python_version,Comment 85 by user46 (2024-03-28),15,False,0.12,0.19,0.05
+pydantic_issue,debug,Comment 85 by user46 (2024-03-28),15,False,0.08,0.12,0.025
+pydantic_issue,absent_datetime,Comment 85 by user46 (2024-03-28),15,False,0.03,0.04,0.005
+pydantic_issue,cause,Comment 86 by user47 (2024-04-04),184,False,0.76,0.76,0.42
+pydantic_issue,pip_fix,Comment 86 by user47 (2024-04-04),184,True,0.22,0.22,0.295
+pydantic_issue,python_version,Comment 86 by user47 (2024-04-04),184,False,0.92,0.91,0.7675
+pydantic_issue,debug,Comment 86 by user47 (2024-04-04),184,False,0.17,0.11,0.105
+pydantic_issue,absent_datetime,Comment 86 by user47 (2024-04-04),184,False,0.04,0.03,0.01
+pydantic_issue,cause,Comment 87 by user48 (2024-04-29),26,False,0.18,0.35,0.125
+pydantic_issue,pip_fix,Comment 87 by user48 (2024-04-29),26,False,0.13,0.22,0.11
+pydantic_issue,python_version,Comment 87 by user48 (2024-04-29),26,False,0.29,0.4,0.26
+pydantic_issue,debug,Comment 87 by user48 (2024-04-29),26,False,0.21,0.21,0.1675
+pydantic_issue,absent_datetime,Comment 87 by user48 (2024-04-29),26,False,0.05,0.04,0.0225
+pydantic_issue,cause,Comment 88 by user49 (2024-05-10),33,False,0.22,0.41,0.2125
+pydantic_issue,pip_fix,Comment 88 by user49 (2024-05-10),33,False,0.26,0.36,0.2675
+pydantic_issue,python_version,Comment 88 by user49 (2024-05-10),33,False,0.38,0.54,0.3125
+pydantic_issue,debug,Comment 88 by user49 (2024-05-10),33,False,0.2,0.16,0.165
+pydantic_issue,absent_datetime,Comment 88 by user49 (2024-05-10),33,False,0.07,0.05,0.035
+pydantic_issue,cause,Comment 89 by user50 (2024-05-23),560,False,0.66,0.7,0.52
+pydantic_issue,pip_fix,Comment 89 by user50 (2024-05-23),560,True,0.9,0.91,0.5525
+pydantic_issue,python_version,Comment 89 by user50 (2024-05-23),560,False,0.93,0.93,0.6575
+pydantic_issue,debug,Comment 89 by user50 (2024-05-23),560,False,0.3,0.14,0.2075
+pydantic_issue,absent_datetime,Comment 89 by user50 (2024-05-23),560,False,0.05,0.04,0.0175
+pydantic_issue,cause,Comment 90 by user51 (2024-05-26),766,False,0.86,0.89,0.6725
+pydantic_issue,pip_fix,Comment 90 by user51 (2024-05-26),766,False,0.66,0.67,0.6725
+pydantic_issue,python_version,Comment 90 by user51 (2024-05-26),766,False,0.84,0.82,0.675
+pydantic_issue,debug,Comment 90 by user51 (2024-05-26),766,False,0.23,0.12,0.1025
+pydantic_issue,absent_datetime,Comment 90 by user51 (2024-05-26),766,False,0.03,0.03,0.0025
+pydantic_issue,cause,Comment 91 by user52 (2024-06-02),225,False,0.72,0.83,0.6925
+pydantic_issue,pip_fix,Comment 91 by user52 (2024-06-02),225,True,0.64,0.68,0.5175
+pydantic_issue,python_version,Comment 91 by user52 (2024-06-02),225,False,0.87,0.9,0.81
+pydantic_issue,debug,Comment 91 by user52 (2024-06-02),225,False,0.25,0.16,0.1575
+pydantic_issue,absent_datetime,Comment 91 by user52 (2024-06-02),225,False,0.11,0.09,0.105
+pydantic_issue,cause,Comment 92 by user53 (2024-08-02),176,False,0.63,0.54,0.3675
+pydantic_issue,pip_fix,Comment 92 by user53 (2024-08-02),176,False,0.26,0.25,0.3025
+pydantic_issue,python_version,Comment 92 by user53 (2024-08-02),176,False,0.87,0.82,0.665
+pydantic_issue,debug,Comment 92 by user53 (2024-08-02),176,False,0.15,0.09,0.0425
+pydantic_issue,absent_datetime,Comment 92 by user53 (2024-08-02),176,False,0.04,0.03,0.0125
+pydantic_issue,cause,Comment 93 by user54 (2024-08-13),40,True,0.85,0.89,0.8425
+pydantic_issue,pip_fix,Comment 93 by user54 (2024-08-13),40,False,0.14,0.13,0.07
+pydantic_issue,python_version,Comment 93 by user54 (2024-08-13),40,True,0.97,0.96,0.9575
+pydantic_issue,debug,Comment 93 by user54 (2024-08-13),40,False,0.13,0.12,0.04
+pydantic_issue,absent_datetime,Comment 93 by user54 (2024-08-13),40,False,0.06,0.04,0.0175
+pydantic_issue,cause,Comment 94 by user55 (2024-10-09),174,False,0.48,0.6,0.42
+pydantic_issue,pip_fix,Comment 94 by user55 (2024-10-09),174,True,0.47,0.38,0.3375
+pydantic_issue,python_version,Comment 94 by user55 (2024-10-09),174,False,0.85,0.82,0.6475
+pydantic_issue,debug,Comment 94 by user55 (2024-10-09),174,False,0.16,0.13,0.065
+pydantic_issue,absent_datetime,Comment 94 by user55 (2024-10-09),174,False,0.03,0.02,0.005
+pydantic_issue,cause,Comment 95 by user56 (2024-10-21),12,False,0.08,0.17,0.025
+pydantic_issue,pip_fix,Comment 95 by user56 (2024-10-21),12,False,0.08,0.18,0.04
+pydantic_issue,python_version,Comment 95 by user56 (2024-10-21),12,False,0.12,0.19,0.09
+pydantic_issue,debug,Comment 95 by user56 (2024-10-21),12,False,0.12,0.18,0.065
+pydantic_issue,absent_datetime,Comment 95 by user56 (2024-10-21),12,False,0.05,0.05,0.015
+pydantic_issue,cause,Comment 96 by user52 (2024-10-21),217,True,0.79,0.86,0.31
+pydantic_issue,pip_fix,Comment 96 by user52 (2024-10-21),217,False,0.23,0.27,0.205
+pydantic_issue,python_version,Comment 96 by user52 (2024-10-21),217,False,0.32,0.48,0.28
+pydantic_issue,debug,Comment 96 by user52 (2024-10-21),217,False,0.2,0.17,0.085
+pydantic_issue,absent_datetime,Comment 96 by user52 (2024-10-21),217,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 97 by user57 (2024-11-08),137,False,0.7,0.68,0.6375
+pydantic_issue,pip_fix,Comment 97 by user57 (2024-11-08),137,False,0.1,0.1,0.045
+pydantic_issue,python_version,Comment 97 by user57 (2024-11-08),137,False,0.38,0.2,0.28
+pydantic_issue,debug,Comment 97 by user57 (2024-11-08),137,False,0.1,0.09,0.035
+pydantic_issue,absent_datetime,Comment 97 by user57 (2024-11-08),137,False,0.03,0.02,0.0025
+pydantic_issue,cause,Comment 98 by user58 (2024-11-20),120,False,0.51,0.59,0.4375
+pydantic_issue,pip_fix,Comment 98 by user58 (2024-11-20),120,True,0.85,0.81,0.7725
+pydantic_issue,python_version,Comment 98 by user58 (2024-11-20),120,False,0.83,0.83,0.7525
+pydantic_issue,debug,Comment 98 by user58 (2024-11-20),120,False,0.13,0.09,0.045
+pydantic_issue,absent_datetime,Comment 98 by user58 (2024-11-20),120,False,0.04,0.03,0.0125
+pydantic_issue,cause,Comment 99 by user59 (2025-01-07),24,False,0.16,0.24,0.165
+pydantic_issue,pip_fix,Comment 99 by user59 (2025-01-07),24,False,0.11,0.13,0.045
+pydantic_issue,python_version,Comment 99 by user59 (2025-01-07),24,False,0.18,0.19,0.1025
+pydantic_issue,debug,Comment 99 by user59 (2025-01-07),24,False,0.12,0.13,0.0425
+pydantic_issue,absent_datetime,Comment 99 by user59 (2025-01-07),24,False,0.05,0.04,0.0125
+pydantic_issue,cause,Comment 100 by user60 (2025-01-24),87,False,0.45,0.44,0.3225
+pydantic_issue,pip_fix,Comment 100 by user60 (2025-01-24),87,True,0.9,0.86,0.4375
+pydantic_issue,python_version,Comment 100 by user60 (2025-01-24),87,False,0.55,0.54,0.36
+pydantic_issue,debug,Comment 100 by user60 (2025-01-24),87,False,0.25,0.15,0.1725
+pydantic_issue,absent_datetime,Comment 100 by user60 (2025-01-24),87,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 101 by user61 (2025-01-31),130,False,0.4,0.61,0.515
+pydantic_issue,pip_fix,Comment 101 by user61 (2025-01-31),130,False,0.25,0.28,0.2575
+pydantic_issue,python_version,Comment 101 by user61 (2025-01-31),130,False,0.27,0.31,0.2775
+pydantic_issue,debug,Comment 101 by user61 (2025-01-31),130,False,0.43,0.32,0.335
+pydantic_issue,absent_datetime,Comment 101 by user61 (2025-01-31),130,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 102 by user62 (2025-02-06),257,True,0.81,0.86,0.625
+pydantic_issue,pip_fix,Comment 102 by user62 (2025-02-06),257,False,0.23,0.21,0.2475
+pydantic_issue,python_version,Comment 102 by user62 (2025-02-06),257,False,0.28,0.28,0.37
+pydantic_issue,debug,Comment 102 by user62 (2025-02-06),257,False,0.15,0.09,0.04
+pydantic_issue,absent_datetime,Comment 102 by user62 (2025-02-06),257,False,0.04,0.03,0.015
+pydantic_issue,cause,Comment 103 by user63 (2025-02-09),83,False,0.45,0.47,0.2925
+pydantic_issue,pip_fix,Comment 103 by user63 (2025-02-09),83,False,0.17,0.21,0.08
+pydantic_issue,python_version,Comment 103 by user63 (2025-02-09),83,False,0.53,0.69,0.5125
+pydantic_issue,debug,Comment 103 by user63 (2025-02-09),83,False,0.11,0.1,0.0275
+pydantic_issue,absent_datetime,Comment 103 by user63 (2025-02-09),83,False,0.04,0.04,0.015
+pydantic_issue,cause,Comment 104 by user64 (2025-07-19),197,False,0.49,0.63,0.405
+pydantic_issue,pip_fix,Comment 104 by user64 (2025-07-19),197,True,0.36,0.35,0.3
+pydantic_issue,python_version,Comment 104 by user64 (2025-07-19),197,False,0.89,0.88,0.7075
+pydantic_issue,debug,Comment 104 by user64 (2025-07-19),197,False,0.15,0.13,0.055
+pydantic_issue,absent_datetime,Comment 104 by user64 (2025-07-19),197,False,0.04,0.03,0.005
+pydantic_issue,cause,Comment 105 by user65 (2025-08-05),158,False,0.45,0.45,0.41
+pydantic_issue,pip_fix,Comment 105 by user65 (2025-08-05),158,False,0.1,0.09,0.035
+pydantic_issue,python_version,Comment 105 by user65 (2025-08-05),158,False,0.43,0.53,0.45
+pydantic_issue,debug,Comment 105 by user65 (2025-08-05),158,False,0.1,0.1,0.035
+pydantic_issue,absent_datetime,Comment 105 by user65 (2025-08-05),158,False,0.04,0.03,0.0075
+pydantic_issue,cause,Comment 106 by user66 (2025-11-11),25,False,0.19,0.29,0.1675
+pydantic_issue,pip_fix,Comment 106 by user66 (2025-11-11),25,False,0.09,0.17,0.065
+pydantic_issue,python_version,Comment 106 by user66 (2025-11-11),25,False,0.46,0.45,0.32
+pydantic_issue,debug,Comment 106 by user66 (2025-11-11),25,False,0.17,0.17,0.0625
+pydantic_issue,absent_datetime,Comment 106 by user66 (2025-11-11),25,False,0.04,0.04,0.0075

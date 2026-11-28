@@ -1,0 +1,31 @@
+# Gold set for data/corpus/httpx_changelog.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+
+[[tasks]]
+id = "proxies"
+text = "When was the `proxies` argument deprecated, what replaces it, and when was it removed?"
+gold = [
+  "0.28.0 (28th November, 2024)",
+  "0.26.0 (20th December, 2023) > Added",
+  "0.26.0 (20th December, 2023) > Deprecated",
+]
+
+[[tasks]]
+id = "python_versions"
+text = "Which release dropped support for Python 3.7, and what is the minimum supported Python version now?"
+gold = ["0.25.0 (11th September, 2023) > Removed", "0.29.0 (26 November, 2026)"]
+
+[[tasks]]
+id = "redirects"
+text = "What changed about redirect handling in 0.20.0, and how do I get automatic redirects back?"
+gold = ["0.20.0 (13th October, 2021)", "0.20.0 (13th October, 2021) > Changed"]
+
+[[tasks]]
+id = "zstd"
+text = "When was zstd content decoding added, and what does it need installed?"
+gold = ["0.27.1 (27th August, 2024) > Added"]
+
+[[tasks]]
+id = "absent_http3"
+text = "When was HTTP/3 support added?"
+gold = []

@@ -1,0 +1,27 @@
+# Gold set for data/corpus/httpx_quickstart.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+
+[[tasks]]
+id = "upload"
+text = "Upload a file with a multipart POST request using httpx."
+gold = ["Sending Multipart File Uploads"]
+
+[[tasks]]
+id = "redirects"
+text = "How do I make httpx follow redirects and inspect the redirect history?"
+gold = ["Redirection and History"]
+
+[[tasks]]
+id = "timeouts"
+text = "How do I change or disable the request timeout?"
+gold = ["Timeouts"]
+
+[[tasks]]
+id = "errors"
+text = "How do I raise an exception on 4xx/5xx responses, and which exception classes should I catch?"
+gold = ["Response Status Codes", "Exceptions"]
+
+[[tasks]]
+id = "absent_http2"
+text = "How do I enable HTTP/2 for my requests?"
+gold = []

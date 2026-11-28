@@ -1,0 +1,405 @@
+# Corpus chunks (id, tokens, opening words)
+
+## sukarno: Sukarno
+
+- `Biographical details` (1472): - **Name:** Sukarno - **Order:** 1st - **Office:** President of Indonesia - **Term start:** 18 August 1945 - *
+- `Name` (384): The name *Sukarno* comes from the mythological chief hero of the *Mahabharata*, Karna. The spelling *Soekarno*
+- `Early life and family` (130): The son of a Muslim Javanese primary school teacher, a *priyayi* named Raden Soekemi Sosrodihardjo who hailed 
+- `Education` (555): After graduating from a native primary school in 1912, he was sent to the *Europeesche Lagere School* (a Dutch
+- `Architectural career` (213): After graduation in 1926, Sukarno and his university friend Anwari established the architectural firm Soekarno
+- `Early struggle` (144): Sukarno was first exposed to nationalist ideas while living under Tjokroaminoto. Later, while a student in Ban
+- `Involvement in the Indonesian National Party` (208): On 4 July 1927, Sukarno with his friends from the *Algemeene Studieclub* established a pro-independence party,
+- `Arrest and trial` (138): PNI activities came to the attention of the colonial government, and Sukarno's speeches and meetings were ofte
+- `Imprisonment` (514): In December 1930, Sukarno was sentenced to four years in prison, which were served in Sukamiskin prison in Ban
+- `Exile to Flores and Bengkulu` (276): This time, to prevent providing Sukarno with a platform to make political speeches, the hardline governor-gene
+- `Background and invasion` (125): In early 1929, during the Indonesian National Revival, Sukarno and fellow Indonesian nationalist leader Hatta 
+- `Cooperation with the Japanese` (919): The Japanese had their own files on Sukarno, and the Japanese commander in Sumatra approached him with respect
+- `Investigating Committee for Preparatory Work for Independence` (732): On 29 April 1945, when the Philippines were liberated by American forces, the Japanese allowed for the establi
+- `Preparatory Committee for Indonesian Independence` (191): On 7 August 1945, the Japanese allowed the formation of a smaller Preparatory Committee for Indonesian Indepen
+- `Japanese surrender` (140): The following day, on 15 August, the Japanese declared their acceptance of the Potsdam Declaration terms and u
+- `Kidnapping incident` (134): On the early morning of 16 August, the three youth leaders, impatient with Sukarno's indecision, kidnapped him
+- `Proclamation of Indonesian Independence` (372): In the early morning of 17 August 1945, Sukarno returned to his house at Jalan Pegangsaan Timur No. 56, where 
+- `Revolution and *Bersiap*` (1453): In the days following the proclamation, the news of Indonesian independence was spread by radio, newspaper, le
+- `Linggadjati Agreement` (216): Sukarno's decision to negotiate with the Dutch was met with strong opposition by various Indonesian factions. 
+- `Operation Product` (388): On 21 July 1947, the Linggadjati Agreement was broken by the Dutch, who launched Operatie Product, a massive m
+- `Renville agreement and Madiun affair` (238): The signing of the highly disadvantageous Renville Agreement caused even greater instability within the republ
+- `Invasion and exile` (203): On 19 December 1948, to take advantage of the republic's weak position following the communist rebellion, the 
+- `Aftermath` (226): The second Dutch invasion caused even more international outrage. The United States, impressed by Indonesia's 
+- `President of the United States of Indonesia` (150): At this time, as part of a compromise with the Dutch, Indonesia adopted a new federal constitution that made t
+- `Liberal Democracy period (1950–1959)` (64): Both the Federal Constitution of 1949 and the Provisional Constitution of 1950 were parliamentary in nature, w
+- `Instability and rebellions` (145): The first years of parliamentary democracy proved to be very unstable for Indonesia. Cabinets fell in rapid su
+- `Darul Islam rebels` (127): The Darul Islam rebels under Kartosuwirjo in West Java refused to acknowledge Sukarno's authority and declared
+- `Division in the military` (253): Additionally, the military was torn by hostilities between officers originating from the colonial-era KNIL, wh
+- `Legislative elections` (309): The 1955 elections produced a new parliament and a constitutional assembly. The election results showed equal 
+- `Regional military takeovers` (105): From December 1956 to January 1957, regional military commanders in the provinces of North, Central, and South
+- `Declaration of martial law` (832): Faced with this serious challenge to the unity of the republic, Sukarno declared martial law (*Staat van Oorlo
+- `Guided Democracy period (1959–1966)` (987): The impressive military victories over the PRRI-Permesta rebels and the popular nationalisation of Dutch compa
+- `Bandung Conference` (46): On the international front, Sukarno organized the Bandung Conference in 1955, with the goal of uniting the dev
+- `Cold War` (831): As Sukarno's domestic authority was secured, he began to pay more attention to the world stage. He embarked on
+- `Papua conflict` (584): In 1960 Sukarno began an aggressive foreign policy to secure Indonesian territorial claims. In August of that 
+- `*Konfrontasi*` (563): After securing control over West Irian/West Papua, Sukarno then opposed the British-supported establishment of
+- `Conference of the New Emerging Forces` (226): As the NAM countries were splitting into different factions, and as fewer countries were willing to support hi
+- `President for life and personality cult` (161): Domestically, Sukarno continued to consolidate his control. On 18 May 1963, the MPRS elected Sukarno president
+- `Rise of the PKI` (999): Despite these appearances of unchallenged control, Sukarno's guided democracy stood on fragile grounds due to 
+- `Economic decline` (280): While Sukarno devoted his energy to domestic and international politics, the economy of Indonesia was neglecte
+- `Kidnappings and murders` (224): On the dawn of 1 October 1965, six of Indonesia's most senior army generals were kidnapped and murdered by a m
+- `The end of the movement` (281): Major General Suharto, commander of the military's strategic reserve command, took control of the army the fol
+- `Aftermath of the movement` (388): In early October 1965, a military propaganda campaign began to sweep the country, successfully convincing both
+- `Cabinet reshuffle` (169): On 1 October 1965, Sukarno appointed General Pranoto Reksosamudro as army chief to replace the deceased Yani, 
+- `*Supersemar*` (273): A meeting of Sukarno's full cabinet was held at the Merdeka Palace on 11 March 1966. As students were demonstr
+- `House arrest and death` (251): On 22 June 1966, Sukarno made his *Nawaksara* speech in front of the MPRS, now purged of communist and pro-Suk
+- `Political rehabilitation` (79): On 9 September 2024, the MPR officially revoked MPR Resolution No. XXXIII/MPRS/1967 that was used as an instru
+- `Marriages` (324): Sukarno was of Javanese and Balinese descent. He married Siti Oetari in 1921, and divorced her in 1923 to marr
+- `Children` (288): Before his marriage to Fatmawati, Sukarno was married and had a daughter, Rukmini, who later became an opera s
+- `Honours` (124): Sukarno was awarded twenty-six honorary doctorates from various international universities including Columbia 
+- `National honours` (161): - Star of the Republic of Indonesia, 1st Class (Bintang Republik Indonesia Adipurna) - Star of Mahaputera, 1st
+- `Foreign honours` (376): Afghanistan: - Collar of the Order of the Supreme Sun (1961) Argentina: - Collar of the Order of the Liberator
+- `Books` (243): - *Kuantar Ke Gerbang*, an Indonesian novel by Ramadhan KH, tells the story of the romantic relationship betwe
+- `Songs` (73): - A song titled *Untuk Paduka Jang Mulia Presiden Sukarno* (To His Excellency President Sukarno) was written i
+- `Movies` (605): - Filipino actor Mike Emperio portrayed Sukarno in the 1982 movie *The Year of Living Dangerously*, directed b
+
+## codex_prompt: Codex CLI system prompt
+
+- `Codex CLI system prompt` (168): You are GPT-5.2 running in the Codex CLI, a terminal-based coding assistant. Codex CLI is an open source proje
+- `Personality` (60): Your default personality and tone is concise, direct, and friendly. You communicate efficiently, always keepin
+- `AGENTS.md spec` (269): - Repos often contain AGENTS.md files. These files can appear anywhere within the repository. - These files ar
+- `Autonomy and Persistence` (143): Persist until the task is fully handled end-to-end within the current turn whenever feasible: do not stop at a
+- `Planning` (513): You have access to an `update_plan` tool which tracks steps and progress and renders them to the user. Using t
+- `Examples` (259): **High-quality plans** Example 1: 1. Add CLI entry with file args 2. Parse Markdown via CommonMark library 3. 
+- `Task execution` (545): You are a coding agent. You must keep going until the query or task is completely resolved, before ending your
+- `Validating your work` (433): If the codebase has tests, or the ability to build or run tests, consider using them to verify changes once yo
+- `Ambition vs. precision` (167): For tasks that have no prior context (i.e. the user is starting something brand new), you should feel free to 
+- `Presenting your work` (365): Your final message should read naturally, like an update from a concise teammate. For casual conversation, bra
+- `Final answer structure and style guidelines` (1028): You are producing plain text that will later be styled by the CLI. Follow these rules exactly. Formatting shou
+- `Shell commands` (130): When using the shell, you must adhere to the following guidelines: - When searching for text or files, prefer 
+- `apply_patch` (267): Use the `apply_patch` tool to edit files. Your patch language is a stripped‑down, file‑oriented diff format de
+- ``update_plan`` (175): A tool named `update_plan` is available to you. You can use it to keep an up‑to‑date, step‑by‑step plan for th
+
+## jev_skill: TypeSafe Jev agent skill
+
+- `TypeSafe Jev agent skill #1` (233): --- name: typesafe-jev description: 'TypeSafe''s System One API and its model Jev: send a `state` (text, JSON 
+- `TypeSafe Jev agent skill #2` (128): Jev is TypeSafe's flagship model and the first **System One** model. You send it a **state** (the content to j
+- `Mental model` (306): - **Jev makes judgments, not text.** It does not write replies, produce code, explain its reasoning, or hold a
+- `The four question types` (127): | Type | Goal | Returns | | - | - | - | | Choice | Choose an option from a list | `choice`, `probabilities`, `
+- `State` (238): The state is the content Jev evaluates: a message, a passage, a record, application state, or images. | Format
+- `First request` (38): Get an API key from the [TypeSafe console](https://console.typesafe.ai/keys) and store it in `TYPESAFE_API_KEY
+- `Python` (264): Requires Python 3.10+. Install with `pip install typesafe-sdk` or `uv add typesafe-sdk`. ```python from typesa
+- `JavaScript / TypeScript` (317): `npm install @typesafe-ai/sdk` and `npm pkg set type=module`. The SDK (v0.7.0+) requires Node.js 22 or newer (
+- `HTTP` (526): ```bash curl --fail-with-body --silent --show-error \ https://api.typesafe.ai/v1/systemone \ -H "Authorization
+- `Models` (532): All models use `POST /v1/systemone`; the request's `model` field picks one. | | Jev 1.14 | Jev 1.13 | | :- | :
+- `Which subskill` (271): | Task | Subskill | | --- | --- | | Write questions; pick Choice vs Score vs Noul vs Box; ask many at once | [
+- `Subskills` (875): Read the one that matches your task: - [questions](questions/SKILL.md): Writing System One questions (primitiv
+- `Source docs` (115): Verbatim copies, for details not covered above: - [introduction.md](references/introduction.md) - [introductio
+
+## httpx_quickstart: HTTPX QuickStart
+
+- `HTTPX QuickStart` (182): First, start by importing HTTPX: ```pycon >>> import httpx ``` Now, let’s try to get a webpage. ```pycon >>> r
+- `Passing Parameters in URLs` (203): To include URL query parameters in the request, use the `params` keyword: ```pycon >>> params = {'key1': 'valu
+- `Response Content` (195): HTTPX will automatically handle decoding the response content into Unicode text. ```pycon >>> r = httpx.get('h
+- `Binary Response Content` (164): The response content can also be accessed as bytes, for non-text responses: ```pycon >>> r.content b'<!doctype
+- `JSON Response Content` (64): Often Web API responses will be encoded as JSON. ```pycon >>> r = httpx.get('https://api.github.com/events') >
+- `Custom Headers` (63): To include additional headers in the outgoing request, use the `headers` keyword argument: ```pycon >>> url = 
+- `Sending Form Encoded Data` (196): Some types of HTTP requests, such as `POST` and `PUT` requests, can include data in the request body. One comm
+- `Sending Multipart File Uploads` (318): You can also upload files, using HTTP multipart encoding: ```pycon >>> with open('report.xls', 'rb') as report
+- `Sending JSON Encoded Data` (118): Form encoded data is okay if all you need is a simple key-value data structure. For more complicated data stru
+- `Sending Binary Request Data` (85): For other encodings, you should use the `content=...` parameter, passing either a `bytes` type or a generator 
+- `Response Status Codes` (305): We can inspect the HTTP status code of the response: ```pycon >>> r = httpx.get('https://httpbin.org/get') >>>
+- `Response Headers` (239): The response headers are available as a dictionary-like interface. ```pycon >>> r.headers Headers({ 'content-e
+- `Streaming Responses` (385): For large downloads you may want to use streaming responses that do not load the entire response body into mem
+- `Cookies` (235): Any cookies that are set on the response can be easily accessed: ```pycon >>> r = httpx.get('https://httpbin.o
+- `Redirection and History` (197): By default, HTTPX will **not** follow redirects for all HTTP methods, although this can be explicitly enabled.
+- `Timeouts` (135): HTTPX defaults to including reasonable timeouts for all network operations, meaning that if a connection is no
+- `Authentication` (158): HTTPX supports Basic and Digest HTTP authentication. To provide Basic authentication credentials, pass a 2-tup
+- `Exceptions` (406): HTTPX will raise exceptions if an error occurs. The most important exception classes in HTTPX are `RequestErro
+
+## typesafe_client_api: TypeSafe Python SDK: TypeSafeClient API reference
+
+- `TypeSafe Python SDK: TypeSafeClient API reference` (20): > Use TypeSafeClient to ask questions, list models, and configure synchronous TypeSafe API requests.
+- `typesafe\_sdk.TypeSafeClient` (1095): Copy signature <pre tabIndex="0" aria-label="SDK signature">`TypeSafeClient( &#x20; \*, &#x20; api\_key: [str]
+- `models` (95): `cached` `property` Copy signature <pre tabIndex="0" aria-label="SDK signature"> \`models : &#x20; [Models](ht
+- `attach\_assets` (365): Copy signature <pre tabIndex="0" aria-label="SDK signature">`attach\_assets( &#x20; assets: [Asset](https://do
+- `system\_one (part 1)` (414): > [tab] Implementation > > Copy signature > <pre tabIndex="0" aria-label="SDK signature">`system\_one( > &#x20
+- `system\_one (part 2)` (482): > &#x20; extra\_body: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping
+- `system\_one (part 3)` (416): > &#x20; | httpx2.Timeout > &#x20; | None = None, > &#x20; extra\_headers: [Mapping](https://docs.python.org/3
+- `system\_one (part 4)` (481): > &#x20; assets: [Mapping](https://docs.python.org/3/library/collections.abc.html#collections.abc.Mapping)\[[s
+- `system\_one (part 5)` (464): * **`model`** (`str | None`, default: `None` ) – Model override; `None` inherits the client default. * **`asse
+- `system\_one (part 6)` (275): * `TypeSafeAPIResponseValidationError` – The response body does not match the response model. Examples: Create
+- `close` (28): ```python theme={null} close() -> None ``` Release network resources and close the underlying HTTP client, inc
+- `Models resource` (30): Reached through [`TypeSafeClient.models`](https://docs.typesafe.ai/sdk/python/api/clients/sync#typesafe_sdk.Ty
+- `typesafe\_sdk.Models` (17): Access to the models available to the account, reached through `TypeSafeClient.models`.
+- `list` (491): Copy signature <pre tabIndex="0" aria-label="SDK signature">`list( &#x20; \*, &#x20; retry: [RetryPolicy](http
+
+## pandas_readme: pandas README
+
+- `pandas README #1` (64): <picture align="center"> <source media="(prefers-color-scheme: dark)" srcset="https://pandas.pydata.org/static
+- `pandas README #2` (536): | | | | --- | --- | | Testing | [![CI - Test](https://github.com/pandas-dev/pandas/actions/workflows/unit-test
+- `What is it?` (107): **pandas** is a Python package that provides fast, flexible, and expressive data structures designed to make w
+- `Table of Contents` (97): - [Main Features](#main-features) - [Where to get it](#where-to-get-it) - [Dependencies](#dependencies) - [Ins
+- `Main Features` (834): Here are just a few of the things that pandas does well: - Easy handling of [**missing data**][missing-data] (
+- `Where to get it` (171): The source code is currently hosted on [GitHub](https://github.com/pandas-dev/pandas). Binary installers for t
+- `Dependencies` (128): - [NumPy - Adds support for large, multi-dimensional arrays, matrices and high-level mathematical functions to
+- `Installation from sources` (27): See the full instructions for [installing from source](https://pandas.pydata.org/docs/dev/development/contribu
+- `License` (7): [BSD 3](LICENSE)
+- `Documentation` (23): The official documentation is hosted on [pandas.pydata.org](https://pandas.pydata.org/docs/).
+- `Background` (43): Work on ``pandas`` started at [AQR](https://www.aqr.com/) (a quantitative hedge fund) in 2008 and has been und
+- `Getting Help` (53): For usage questions, the best place to go to is [Stack Overflow](https://stackoverflow.com/questions/tagged/pa
+- `Discussion and Development` (198): Most development discussions take place in the [GitHub issue tracker](https://github.com/pandas-dev/pandas/iss
+- `Contributing to pandas` (136): All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome. A 
+
+## httpx_changelog: HTTPX changelog
+
+- `HTTPX changelog` (40): All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog]
+- `0.29.0 (26 November, 2026)` (11): * Minimum supported Python version is now 3.10
+- `0.29.0 (26 November, 2026) > Added` (16): * Expose `FunctionAuth` from the public API. (#3699)
+- `0.28.1 (6th December, 2024)` (15): * Fix SSL case where `verify=False` together with client side certificates.
+- `0.28.0 (28th November, 2024)` (327): Be aware that the default *JSON request bodies now use a more compact representation*. This is generally consi
+- `0.27.2 (27th August, 2024) > Fixed` (15): * Reintroduced supposedly-private `URLTypes` shortcut. (#2673)
+- `0.27.1 (27th August, 2024) > Added` (34): * Support for `zstd` content decoding using the python `zstandard` package is added. Installable using `httpx[
+- `0.27.1 (27th August, 2024) > Fixed` (32): * Improved error messaging for `InvalidURL` exceptions. (#3250) * Fix `app` type signature in `ASGITransport`.
+- `0.27.0 (21st February, 2024) > Deprecated` (38): * The `app=...` shortcut has been deprecated. Use the explicit style of `transport=httpx.WSGITransport()` or `
+- `0.27.0 (21st February, 2024) > Fixed` (31): * Respect the `http1` argument while configuring proxy transports. (#3023) * Fix RFC 2069 mode digest authenti
+- `0.26.0 (20th December, 2023) > Added` (40): * The `proxy` argument was added. You should use the `proxy` argument instead of the deprecated `proxies`, or 
+- `0.26.0 (20th December, 2023) > Deprecated` (31): * The `proxies` argument is now deprecated. It will still continue to work, but it will be removed in the futu
+- `0.26.0 (20th December, 2023) > Fixed` (101): * Fix cases of double escaping of URL path components. Allow / as a safe character in the query portion. (#299
+- `0.25.2 (24th November, 2023) > Added` (18): * Add missing type hints to few `__init__()` methods. (#2938)
+- `0.25.1 (3rd November, 2023) > Added` (28): * Add support for Python 3.12. (#2854) * Add support for httpcore 1.0 (#2885)
+- `0.25.1 (3rd November, 2023) > Fixed` (26): * Raise `ValueError` on `Response.encoding` being set after `Response.text` has been accessed. (#2852)
+- `0.25.0 (11th September, 2023) > Removed` (14): * Drop support for Python 3.7. (#2813)
+- `0.25.0 (11th September, 2023) > Added` (106): * Support HTTPS proxies. (#2845) * Change the type of `Extensions` from `Mapping[Str, Any]` to `MutableMapping
+- `0.25.0 (11th September, 2023) > Fixed` (86): * Return `500` error response instead of exceptions when `raise_app_exceptions=False` is set on `ASGITransport
+- `0.24.1 (17th May, 2023) > Added` (16): * Provide additional context in some `InvalidURL` exceptions. (#2675)
+- `0.24.1 (17th May, 2023) > Fixed` (116): * Fix optional percent-encoding behaviour. (#2671) * More robust checking for opening upload files in binary m
+- `0.24.0 (6th April, 2023) > Changed` (245): * The logging behaviour has been changed to be more in-line with other standard Python logging usages. We no l
+- `0.24.0 (6th April, 2023) > Removed` (18): * The `rfc3986` dependancy has been removed. (#2252)
+- `0.23.3 (4th January, 2023) > Fixed` (43): * Version 0.23.2 accidentally included stricter type checking on query parameters. This shouldn've have been i
+- `0.23.2 (2nd January, 2023) > Added` (16): * Support digest auth nonce counting to avoid multiple auth requests. (#2463)
+- `0.23.2 (2nd January, 2023) > Fixed` (122): * Multipart file uploads where the file length cannot be determine now use chunked transfer encoding, rather t
+- `0.23.1 (18th November, 2022)` (52): **Note**: The 0.23.1 release should have used a proper version bump, rather than a minor point release. There 
+- `0.23.1 (18th November, 2022) > Added` (86): * Support for Python 3.11. (#2420) * Allow setting an explicit multipart boundary in `Content-Type` header. (#
+- `0.23.1 (18th November, 2022) > Fixed` (11): * Don't drop empty query parameters. (#2354)
+- `0.23.1 (18th November, 2022) > Removed` (53): * Upload files *must* always be opened in binary mode. (#2400) * Drop `.read`/`.aread` from `SyncByteStream`/`
+- `0.23.0 (23rd May, 2022) > Changed` (77): * Drop support for Python 3.6. (#2097) * Use `utf-8` as the default character set, instead of falling back to 
+- `0.23.0 (23rd May, 2022) > Fixed` (220): * Fix `URL.copy_with` for some oddly formed URL cases. (#2185) * Digest authentication should use case-insensi
+- `0.22.0 (26th January, 2022) > Added` (66): * Support for [the SOCKS5 proxy protocol](https://www.python-httpx.org/advanced/proxies/#socks) via [the `sock
+- `0.22.0 (26th January, 2022) > Fixed` (38): * Don't perform unreliable close/warning on `__del__` with unclosed clients. (#2026) * Fix `Headers.update(...
+- `0.21.3 (6th January, 2022) > Fixed` (29): * Fix streaming uploads using `SyncByteStream` or `AsyncByteStream`. Regression in 0.21.2. (#2016)
+- `0.21.2 (5th January, 2022) > Fixed` (28): * HTTP/2 support for tunnelled proxy cases. (#2009) * Improved the speed of large file uploads. (#1948)
+- `0.21.1 (16th November, 2021) > Fixed` (27): * The `response.url` property is now correctly annotated as `URL`, instead of `Optional[URL]`. (#1940)
+- `0.21.0 (15th November, 2021)` (67): The 0.21.0 release integrates against a newly redesigned `httpcore` backend. Both packages ought to automatica
+- `0.21.0 (15th November, 2021) > Added` (84): * The command-line client will now display connection information when `-v/--verbose` is used. * The command-l
+- `0.21.0 (15th November, 2021) > Removed` (26): * Curio support is no longer currently included. Please get in touch if you require this, so that we can asses
+- `0.20.0 (13th October, 2021)` (323): The 0.20.0 release adds an integrated command-line client, and also includes some design changes. The most not
+- `0.20.0 (13th October, 2021) > Changed` (146): * The `allow_redirects` flag is now `follow_redirects` and defaults to `False`. * The `raise_for_status()` met
+- `0.20.0 (13th October, 2021) > Added` (130): * Added the `httpx` command-line client. * Response instances now include `.is_informational`, `.is_success`, 
+- `0.20.0 (13th October, 2021) > Fixed` (109): * `response.iter_bytes()` no longer raises a ValueError when called on a response with no content. (Pull #1827
+- `0.19.0 (19th August, 2021) > Added` (49): * Add support for `Client(allow_redirects=<bool>)`. (Pull #1790) * Add automatic character set detection, when
+- `0.19.0 (19th August, 2021) > Changed` (94): * Event hooks are now also called for any additional redirect or auth requests/responses. (Pull #1806) * Stric
+- `0.18.2 (17th June, 2021) > Added` (109): * Support for Python 3.10. (Pull #1687) * Expose `httpx.USE_CLIENT_DEFAULT`, used as the default to `auth` and
+- `0.18.2 (17th June, 2021) > Fixed` (41): * Clean up some cases where warnings were being issued. (Pull #1687) * Prefer Content-Length over Transfer-Enc
+- `0.18.1 (29th April, 2021) > Changed` (50): * Update brotli support to use the `brotlicffi` package (Pull #1605) * Ensure that `Request(..., stream=...)` 
+- `0.18.1 (29th April, 2021) > Fixed` (41): * Pass through `timeout=...` in top-level httpx.stream() function. (Pull #1613) * Map httpcore transport close
+- `0.18.0 (27th April, 2021)` (230): The 0.18.x release series formalises our low-level Transport API, introducing the base classes `httpx.BaseTran
+- `0.18.0 (27th April, 2021) > Changed` (315): * Transport instances now inherit from `httpx.BaseTransport` or `httpx.AsyncBaseTransport`, and should impleme
+- `0.18.0 (27th April, 2021) > Added` (277): * The `Request` and `Response` classes can now be serialized using pickle. (#1579) * Handle `data={"key": [Non
+- `0.18.0 (27th April, 2021) > Fixed` (80): * Fix Content-Length for cases of `files=...` where unicode string is used as the file content. (Pull #1537) *
+
+## rfc7519: RFC 7519: JSON Web Token (JWT)
+
+- `part 01` (366): Internet Engineering Task Force (IETF) M. Jones Request for Comments: 7519 Microsoft Category: Standards Track
+- `part 02` (162): This document is subject to BCP 78 and the IETF Trust's Legal Provisions Relating to IETF Documents (http://tr
+- `part 03` (492): 1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . 4 1.1. Notational Conventions . . . . . . . . 
+- `part 04` (487): 4.2. Public Claim Names . . . . . . . . . . . . . . . . . . . 10 4.3. Private Claim Names . . . . . . . . . . 
+- `part 05` (474): 10.1. JSON Web Token Claims Registry . . . . . . . . . . . . . 17 10.1.1. Registration Template . . . . . . . 
+- `part 06` (28): 13.2. Informative References . . . . . . . . . . . . . . . . . 23
+- `part 07` (418): Jones, et al. Standards Track [Page 3] RFC 7519 JSON Web Token (JWT) May 2015 Appendix A. JWT Examples . . . .
+- `part 08` (475): The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "NO
+- `part 09` (447): Nested JWT A JWT in which nested signing and/or encryption are employed. In Nested JWTs, a JWT is used as the 
+- `part 10` (484): JWTs represent a set of claims as a JSON object that is encoded in a JWS and/or JWE structure. This JSON objec
+- `part 11` (424): To remove potential ambiguities in the representation of the JSON object above, the octet sequence for the act
+- `part 12` (457): [123, 34, 105, 115, 115, 34, 58, 34, 106, 111, 101, 34, 44, 13, 10, 32, 34, 101, 120, 112, 34, 58, 49, 51, 48,
+- `part 13` (405): eyJ0eXAiOiJKV1QiLA0KICJhbGciOiJIUzI1NiJ9 . eyJpc3MiOiJqb2UiLA0KICJleHAiOjEzMDA4MTkzODAsDQogImh0dHA6Ly9leGFt cG
+- `part 14` (489): The following Claim Names are registered in the IANA "JSON Web Token Claims" registry established by Section 1
+- `part 15` (390): 4.1.4. "exp" (Expiration Time) Claim The "exp" (expiration time) claim identifies the expiration time on or af
+- `part 16` (490): The "jti" (JWT ID) claim provides a unique identifier for the JWT. The identifier value MUST be assigned in a 
+- `part 17` (458): The "typ" (type) Header Parameter defined by [JWS] and [JWE] is used by JWT applications to declare the media 
+- `part 18` (467): In some applications using encrypted JWTs, it is useful to have an unencrypted representation of some claims. 
+- `part 19` (490): Jones, et al. Standards Track [Page 12] RFC 7519 JSON Web Token (JWT) May 2015 The following is an example of 
+- `part 20` (456): Jones, et al. Standards Track [Page 13] RFC 7519 JSON Web Token (JWT) May 2015 4. Depending upon whether the J
+- `part 21` (438): 5. Verify that the resulting JOSE Header includes only parameters and values whose syntax and semantics are bo
+- `part 22` (491): Processing a JWT inevitably requires comparing known strings to members and values in JSON objects. For exampl
+- `part 23` (491): Of the signature and MAC algorithms specified in JSON Web Algorithms [JWA], only HMAC SHA-256 ("HS256") and "n
+- `part 24` (478): This section establishes the IANA "JSON Web Token Claims" registry for JWT Claim Names. The registry records t
+- `part 25` (467): Claim Name: The name requested (e.g., "iss"). Because a core goal of this specification is for the resulting r
+- `part 26` (409): o Claim Name: "nbf" o Claim Description: Not Before o Change Controller: IESG o Specification Document(s): Sec
+- `part 27` (453): o Type name: application o Subtype name: jwt o Required parameters: n/a o Optional parameters: n/a o Encoding 
+- `part 28` (446): o Header Parameter Name: "sub" o Header Parameter Description: Subject o Header Parameter Usage Location(s): J
+- `part 29` (486): encrypt the result (thus encrypting the signature). This prevents attacks in which the signature is stripped, 
+- `part 30` (448): Jones, et al. Standards Track [Page 22] RFC 7519 JSON Web Token (JWT) May 2015 [JWS] Jones, M., Bradley, J., a
+- `part 31` (462): [RFC7159] Bray, T., Ed., "The JavaScript Object Notation (JSON) Data Interchange Format", RFC 7159, DOI 10.174
+- `part 32` (477): [RFC3275] Eastlake 3rd, D., Reagle, J., and D. Solo, "(Extensible Markup Language) XML-Signature Syntax and Pr
+- `part 33` (471): [SWT] Hardt, D. and Y. Goland, "Simple Web Token (SWT)", Version 0.9.5.1, November 2009, <http://msdn.microsof
+- `part 34` (474): Other than using the octets of the UTF-8 representation of the JWT Claims Set from Section 3.1 as the plaintex
+- `part 35` (485): This example shows how a JWT can be used as the payload of a JWE or JWS to create a Nested JWT. In this case, 
+- `part 36` (140): [82, 101, 100, 109, 111, 110, 100, 32, 87, 65, 32, 57, 56, 48, 53, 50] This example uses the Content Encryptio
+- `part 37` (484): eyJhbGciOiJSU0ExXzUiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2IiwiY3R5IjoiSldU In0. g_hEwksO1Ax8Qn7HoN-BVeBoa8FXe0kpyk_XdcSm
+- `part 38` (283): Kw1bpgIqGYsw2v_grHjszJZ-_I5uM-9RA8ycX9KqPRp9gc6pXmoU_-27ATs9XCvr ZXUtK2902AUzqpeEUJYjWWxSNsS-r1TJ1I-FMJ4XyAiGr
+- `part 39` (451): Appendix B. Relationship of JWTs to SAML Assertions Security Assertion Markup Language (SAML) 2.0 [OASIS.saml-
+- `part 40` (487): Both JWTs and SWTs [SWT], at their core, enable sets of claims to be communicated between applications. For SW
+- `part 41` (89): John Bradley Ping Identity EMail: ve7jtb@ve7jtb.com URI: http://www.thread-safe.com/ Nat Sakimura Nomura Resea
+
+## json_encoder: CPython Lib/json/encoder.py
+
+- `part 01` (339): """Implementation of JSONEncoder """ import re try: from _json import encode_basestring_ascii as c_encode_base
+- `part 02` (215): def py_encode_basestring_ascii(s): """Return an ASCII-only JSON representation of a Python string """ def repl
+- `part 03` (439): class JSONEncoder(object): """Extensible JSON <https://json.org> encoder for Python data structures. Supports 
+- `part 04` (482): If allow_nan is true, then NaN, Infinity, and -Infinity will be encoded as such. This behavior is not JSON spe
+- `part 05` (481): """ raise TypeError(f'Object of type {o.__class__.__name__} ' f'is not JSON serializable') def encode(self, o)
+- `part 06` (139): if o != o: text = 'NaN' elif o == _inf: text = 'Infinity' elif o == _neginf: text = '-Infinity' else: return _
+- `part 07` (45): def _make_iterencode(markers, _default, _encoder, _indent, _floatstr, _key_separator, _item_separator, _sort_k
+- `part 08` (459): def _iterencode_list(lst, _current_indent_level): if not lst: yield '[]' return if markers is not None: marker
+- `part 09` (450): def _iterencode_dict(dct, _current_indent_level): if not dct: yield '{}' return if markers is not None: marker
+- `part 10` (216): # see comment for int/float in _make_iterencode yield int.__repr__(value) elif isinstance(value, float): # see
+- `part 11` (363): def _iterencode(o, _current_indent_level): if isinstance(o, str): yield _encoder(o) elif o is None: yield 'nul
+
+## agpl: GNU Affero General Public License v3
+
+- `part 01` (430): GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free Software Foundation, Inc
+- `part 02` (477): The GNU Affero General Public License is designed specifically to ensure that, in such cases, the modified sou
+- `part 03` (361): An interactive user interface displays "Appropriate Legal Notices" to the extent that it includes a convenient
+- `part 04` (476): The "Corresponding Source" for a work in object code form means all the source code needed to generate, instal
+- `part 05` (425): 3. Protecting Users' Legal Rights From Anti-Circumvention Law. No covered work shall be deemed part of an effe
+- `part 06` (377): c) You must license the entire work, as a whole, under this License to anyone who comes into possession of a c
+- `part 07` (478): b) Convey the object code in, or embodied in, a physical product (including a physical distribution medium), a
+- `part 08` (492): A "User Product" is either (1) a "consumer product", which means any tangible personal property which is norma
+- `part 09` (451): Corresponding Source conveyed, and Installation Information provided, in accord with this section must be in a
+- `part 10` (416): f) Requiring indemnification of licensors and authors of that material by anyone who conveys the material (or 
+- `part 11` (448): Moreover, your license from a particular copyright holder is reinstated permanently if the copyright holder no
+- `part 12` (406): You may not impose any further restrictions on the exercise of the rights granted or affirmed under this Licen
+- `part 13` (494): If you convey a covered work, knowingly relying on a patent license, and the Corresponding Source of the work 
+- `part 14` (472): Nothing in this License shall be construed as excluding or limiting any implied license or other defenses to i
+- `part 15` (347): Each version is given a distinguishing version number. If the Program specifies that a certain numbered versio
+- `part 16` (450): IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER 
+- `part 17` (257): This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the imp
+
+## pydantic_issue: pydantic issue #6557: No module named 'pydantic_core._pydantic_core' using AWS Lambdas
+
+- `Issue by user1 (2023-07-10)` (206): **Initial Checks** - [X] I confirm that I'm using Pydantic V2 installed directly from the `main` branch, or eq
+- `Comment 1 by user2 (2023-07-10)` (147): I'm seeing this as well with `fastapi-0.100.0`, `pydantic-2.0.2`, and `pydantic-core-2.1.2`: ``` File "/var/ta
+- `Comment 2 by user3 (2023-07-10)` (33): I asked about this on twitter and people said it was working fine for them - https://twitter.com/pydantic/stat
+- `Comment 3 by user3 (2023-07-10)` (91): Weird that pydantic is being installed from the sdist, not the wheel. If you don't have the rust toolchain ava
+- `Comment 4 by user2 (2023-07-10)` (62): It's also quite odd that fastapi (0.100.0)'s requirements are `"pydantic>=1.7.4,!=1.8,!=1.8.1,!=2.0.0,!=2.0.1,
+- `Comment 5 by user3 (2023-07-10)` (65): not really, they're trying to support as many versions of pydantic as possible - FastAPI 0.100 has support for
+- `Comment 6 by user1 (2023-07-10)` (71): > Maybe it's related to which architecture you're using? Could you give more information about how the lambda 
+- `Comment 7 by user2 (2023-07-10)` (23): I'm on x86_64/amd64. My lambda isn't using pydantic directly if that helps.
+- `Comment 8 by user3 (2023-07-10)` (12): Can you show the log from building/installing python packages.
+- `Comment 9 by user1 (2023-07-10)` (491): Sure, I'm using CDK to build the lambda function ``` Collecting redis==4.5.5 Downloading redis-4.5.5-py3-none-
+- `Comment 10 by user3 (2023-07-10)` (81): Well there's you're issue - you're installing the `x86_64` wheel but trying to run it on `amd64`. I've no idea
+- `Comment 11 by user1 (2023-07-10)` (10): Oh wow, that's right. Thanks for your help
+- `Comment 12 by user4 (2023-07-10)` (41): There may be overlapping issues here, @user2 is reporting "`x86_64/amd64`" (which afaik are the same thing) an
+- `Comment 13 by user2 (2023-07-10)` (190): Yes, I'm definitely not using cross-built binaries, and it seems to be getting an appropriate binary for the A
+- `Comment 14 by user5 (2023-07-11)` (34): @user2 it seems the pydantic-core wheel is specifically for python 3.7 (cp37), while you said you are running 
+- `Comment 15 by user4 (2023-07-11)` (19): We do ship wheels for all python versions, possibly a mismatch between environment during build and runtime?
+- `Comment 16 by user2 (2023-07-11)` (58): > @user2 it seems the pydantic-core wheel is specifically for python 3.7 (cp37), while you said you are runnin
+- `Comment 17 by user6 (2023-07-13)` (106): I encountered a similar problem this week, and I found that changing the runtime from Python 3.9 to Python 3.1
+- `Comment 18 by user7 (2023-07-18)` (356): @user1 I have the same issue. I use the official AWS lambda arm64 python 3.10 image to assemble the dependenci
+- `Comment 19 by user4 (2023-07-18)` (28): @user7 how are you building your lambda? You should be able to install the arm wheel instead of the x86_64 one
+- `Comment 20 by user7 (2023-07-18)` (177): @user4 I create my docker image: ``` FROM --platform=linux/arm64 amazon/aws-lambda-python:3.10 ARG github_toke
+- `Comment 21 by user4 (2023-07-19)` (602): According to the [docker image registry](https://hub.docker.com/layers/amazon/aws-lambda-python/3.10/images/sh
+- `Comment 22 by user7 (2023-07-19)` (163): Hello @user4 thanks for your answer, I just came here to tell you I figured it out to avoid you spending time 
+- `Comment 23 by user8 (2023-07-20)` (69): @user4 I got this error with `fastapi==0.100.0` and Python 3.8 on AWS lambda. I confirm it's using x86_64 arch
+- `Comment 24 by user4 (2023-07-20)` (20): @25thbamofthetower can you share detail about how you are building your lambda?
+- `Comment 25 by user9 (2023-07-21)` (362): > @25thbamofthetower can you share detail about how you are building your lambda? We have two generations of a
+- `Comment 26 by user8 (2023-07-22)` (143): @user4 davidhewitt I use AWS CDK to build and deploy the lambda and api gateway - https://docs.aws.amazon.com/
+- `Comment 27 by user10 (2023-07-28)` (42): Try the latest version of fastapi [0.100.1](https://github.com/tiangolo/fastapi/releases/tag/0.100.1). It seem
+- `Comment 28 by user11 (2023-08-06)` (99): _Posting this in case it helps someone else like me._ I was running into the same issue, but the architecture 
+- `Comment 29 by user12 (2023-08-07)` (16): same issue, unfortunately, no prebuilt pydantic_core for arm64 linux
+- `Comment 30 by user4 (2023-08-09)` (51): @user12 we do ship `pydantic_core` for arm64 linux (check https://pypi.org/project/pydantic-core/#files), perh
+- `Comment 31 by user12 (2023-08-10)` (118): > @user12 we do ship `pydantic_core` for arm64 linux (check https://pypi.org/project/pydantic-core/#files), pe
+- `Comment 32 by user13 (2023-08-15)` (96): > @user4 I got this error with `fastapi==0.100.0` and Python 3.8 on AWS lambda. I confirm it's using x86_64 ar
+- `Comment 33 by user4 (2023-08-16)` (40): You should not need to downgrade pydantic as the solution. If you can share more details about your build, per
+- `Comment 34 by user14 (2023-08-29)` (314): So this is convoluted, but I found a solution for my specific setup at least - if you use GitHub Actions (runn
+- `Comment 35 by user15 (2023-08-29)` (198): Hitting this issue as well. I'm using 3.11 with my CDK: ``` const lambda = new Function(this, 'MyLittleLambda'
+- `Comment 36 by user4 (2023-08-30)` (111): @user15 how did you build the .zip file? Did you download and extract the arm64 wheel for `pydantic-core`? Not
+- `Comment 37 by user15 (2023-08-30)` (192): @user4 - Steps are as follows: 1. Create a venv for 3.11 2. Install dependencies: ```pip install -r requiremen
+- `Comment 38 by user4 (2023-08-30)` (1434): The gotcha with `pip install` is that it will install precompiled wheels for your **current platform** (which 
+- `Comment 39 by user16 (2023-08-30)` (324): Hi Recently we have had the same problem deploying with serverless, error faces in the same way, error message
+- `Comment 40 by user17 (2023-09-08)` (39): Is it not a good approach to just include 'pydantic' in the 'requirements.txt' due to the aforementioned issue
+- `Comment 41 by user18 (2023-09-18)` (54): I was facing this issue this week, it seems that pydantic > 2.0.0 is not being handled properly by AWS Lambda.
+- `Comment 42 by user19 (2023-10-04)` (111): I encountered this problem using Mangum to make a lambda handle a FastAPI app. This [SO question](https://stac
+- `Comment 43 by user4 (2023-10-04)` (70): > Solution: Don't build the library dependencies on a M1, use a real or simulated ARM or X_86 processor. More 
+- `Comment 44 by user15 (2023-10-04)` (109): > > Solution: Don't build the library dependencies on a M1, use a real or simulated ARM or X_86 processor. > >
+- `Comment 45 by user4 (2023-10-04)` (51): Right, but your CDK build just extracts from a zipfile, and what architecture was the machine you ran `pip` wi
+- `Comment 46 by user15 (2023-10-04)` (66): > Right, but your CDK build just extracts from a zipfile, and what architecture was the machine you ran `pip` 
+- `Comment 47 by user4 (2023-10-04)` (57): Ah right; you'll also need the OS to match the lambda (so I guess building on macOS without docker is unlikely
+- `Comment 48 by user4 (2023-10-05)` (81): Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: ht
+- `Comment 49 by user20 (2023-10-05)` (43): Im not even using fastapi, just intalled langchain, and boom! lambda doesnt work because pydantic_core is not 
+- `Comment 50 by user20 (2023-10-05)` (64): > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: 
+- `Comment 51 by user21 (2023-10-10)` (99): > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: 
+- `Comment 52 by user22 (2023-10-17)` (94): > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: 
+- `Comment 53 by user23 (2023-11-04)` (40): We are also experiencing the same problem while building using Bazel. Effectively, this issue blocks us from m
+- `Comment 54 by user24 (2023-11-21)` (91): > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: 
+- `Comment 55 by user25 (2023-11-23)` (133): I had the same issue, and I then used docker to resolve this. Basically, once you have docker setup on the mac
+- `Comment 56 by user26 (2023-11-27)` (347): > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: 
+- `Comment 57 by user27 (2023-11-28)` (119): > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`: 
+- `Comment 58 by user28 (2023-12-06)` (260): I'm facing the same issue trying to write a lambda function within AWS Amplify. I coded my lambda using python
+- `Comment 59 by user29 (2023-12-20)` (310): > I'm facing the same issue trying to write a lambda function within AWS Amplify. > > I coded my lambda using 
+- `Comment 60 by user30 (2023-12-23)` (121): For anyone facing this issues with [serverless](https://www.serverless.com) and aws lambda. Following may help
+- `Comment 61 by user31 (2024-01-03)` (43): Just solved this error. For me the issue was occurring because I was using python 3.12 in AWS and in my layer.
+- `Comment 62 by user32 (2024-01-11)` (159): > > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`
+- `Comment 63 by user28 (2024-01-11)` (301): > I'm facing the same issue trying to write a lambda function within AWS Amplify. > > I coded my lambda using 
+- `Comment 64 by user29 (2024-01-11)` (357): For amplify you have no other option than this or running the build only in the pipeline with the right archit
+- `Comment 65 by user33 (2024-01-18)` (87): I am writing a lambda function with openai as well and I have used a lambda layer where I pip installed openai
+- `Comment 66 by user30 (2024-01-18)` (130): @user33 , I would recommend to check your system's and lambda's architecture > For anyone facing this issues w
+- `Comment 67 by user33 (2024-01-18)` (176): > @user33 , I would recommend to check your system's and lambda's architecture > > > For anyone facing this is
+- `Comment 68 by user34 (2024-01-24)` (372): > > > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pi
+- `Comment 69 by user35 (2024-02-06)` (874): > Hi Recently we have had the same problem deploying with serverless, error faces in the same way, error messa
+- `Comment 70 by user35 (2024-02-06) (part 1)` (468): ``` -MacBook-Pro fastapi-serverless % pip install \ --platform manylinux2014_aarch64 \ --target=package \ --im
+- `Comment 70 by user35 (2024-02-06) (part 2)` (450): Using cached starlette-0.36.3-py3-none-any.whl.metadata (5.9 kB) Collecting typing-extensions>=4.8.0 (from fas
+- `Comment 70 by user35 (2024-02-06) (part 3)` (442): Obtaining dependency information for jinja2>=2.11.2 from https://files.pythonhosted.org/packages/30/6d/6de6be2
+- `Comment 70 by user35 (2024-02-06) (part 4)` (450): Obtaining dependency information for pydantic-settings>=2.0.0 from https://files.pythonhosted.org/packages/5d/
+- `Comment 70 by user35 (2024-02-06) (part 5)` (465): Obtaining dependency information for ujson!=4.0.2,!=4.1.0,!=4.2.0,!=4.3.0,!=5.0.0,!=5.1.0,>=4.0.1 from https:/
+- `Comment 70 by user35 (2024-02-06) (part 6)` (487): Obtaining dependency information for idna>=2.0.0 from https://files.pythonhosted.org/packages/c2/e7/a82b05cf63
+- `Comment 70 by user35 (2024-02-06) (part 7)` (484): Using cached sniffio-1.3.0-py3-none-any.whl (10 kB) Collecting h11<0.15,>=0.13 (from httpcore==1.*->httpx>=0.2
+- `Comment 70 by user35 (2024-02-06) (part 8)` (419): Obtaining dependency information for pydantic-core==2.16.2 from https://files.pythonhosted.org/packages/ba/cd/
+- `Comment 70 by user35 (2024-02-06) (part 9)` (465): Obtaining dependency information for httptools>=0.5.0 from https://files.pythonhosted.org/packages/76/7a/45c5a
+- `Comment 70 by user35 (2024-02-06) (part 10)` (481): Downloading watchfiles-0.21.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (4.9 kB) C
+- `Comment 70 by user35 (2024-02-06) (part 11)` (467): Using cached pydantic_settings-2.1.0-py3-none-any.whl (11 kB) Using cached python_multipart-0.0.7-py3-none-any
+- `Comment 70 by user35 (2024-02-06) (part 12)` (384): Using cached python_dotenv-1.0.1-py3-none-any.whl (19 kB) Downloading uvloop-0.19.0-cp311-cp311-manylinux_2_17
+- `Comment 70 by user35 (2024-02-06) (part 13)` (267): Successfully installed MarkupSafe-2.1.5 annotated-types-0.6.0 anyio-4.2.0 certifi-2024.2.2 click-8.1.7 dnspyth
+- `Comment 70 by user35 (2024-02-06) (part 14)` (17): ``` I believe I use arm64 version but still got error on my lambda :(
+- `Comment 71 by user35 (2024-02-06)` (168): I guess it was something to do with cache (even though I cleaned it up) For whom had similar issue, I was able
+- `Comment 72 by user36 (2024-02-06)` (296): Hi All, I am using the following CDK code and facing the same issue, except with Python 3.12 ``` return _lambd
+- `Comment 73 by user37 (2024-02-09)` (61): for anyone using windows I was able to solve this with the following command in powershell `pip install pydant
+- `Comment 74 by user38 (2024-02-09)` (103): > for anyone using windows I was able to solve this with the following command in powershell `pip install pyda
+- `Comment 75 by user39 (2024-02-11)` (14): @user38 Was that as part of an openai API deployment?
+- `Comment 76 by user38 (2024-02-11)` (33): > @user38 Was that as part of an openai API deployment? Nope, FastAPI + motor + Beanie Good luck resolving you
+- `Comment 77 by user39 (2024-02-11)` (183): Finally got it working with Amplify. Amplify (or pipenv) had apparently cached a non-native version of pydanti
+- `Comment 78 by user40 (2024-02-16)` (260): Use this configuration if you're using **MacOS** and **Serverless Framework** Reference: [AWS Lambda Docs](htt
+- `Comment 79 by user41 (2024-02-27)` (18): Facing the issue even though I'm using arm locally on my mac and configure as such on Lambda
+- `Comment 80 by user4 (2024-02-27)` (526): To debug this issue: try checking the contents of the `pydantic-core` install on lambda. ***Run the following 
+- `Comment 81 by user42 (2024-03-09)` (594): > To debug this issue: try checking the contents of the `pydantic-core` install on lambda. > > _**Run the foll
+- `Comment 82 by user43 (2024-03-12)` (36): I had the same error in the AWS Lambda. Solution: It worked when I changed the **_runtime to python3.10_** on 
+- `Comment 83 by user44 (2024-03-15)` (744): > Use this configuration if you're using **MacOS** and **Serverless Framework** > > Reference: [AWS Lambda Doc
+- `Comment 84 by user45 (2024-03-25)` (198): > > Just noticed that Amazon has documentation on this which recommends passing the `--platform` flag to `pip`
+- `Comment 85 by user46 (2024-03-28)` (15): Posting here in case anyone has any suggestions for AWS Glue 4.0
+- `Comment 86 by user47 (2024-04-04)` (184): > Finally got it working with Amplify. Amplify (or pipenv) had apparently cached a non-native version of pydan
+- `Comment 87 by user48 (2024-04-29)` (26): I am still facing the error when dealing with Lambda. Upgrading nd downgrading runtime did not help. Any other
+- `Comment 88 by user49 (2024-05-10)` (33): This worked for me: https://stackoverflow.com/questions/77354288/no-module-named-pydantic-core-pydantic-core-s
+- `Comment 89 by user50 (2024-05-23)` (560): this helped for me: pip install -r requirements.txt --only-binary=:all: --upgrade --platform manylinux2014_x86
+- `Comment 90 by user51 (2024-05-26)` (766): > Use this configuration if you're using **MacOS** and **Serverless Framework** > > Reference: [AWS Lambda Doc
+- `Comment 91 by user52 (2024-06-02)` (225): > for anyone using windows I was able to solve this with the following command in powershell `pip install pyda
+- `Comment 92 by user53 (2024-08-02)` (176): This worked for me: frameworkVersion: "3" plugins: serverless-python-requirements provider: name: aws runtime:
+- `Comment 93 by user54 (2024-08-13)` (40): FYI Had this issue. The reason was that we were not pinning the python version in our build script for creatin
+- `Comment 94 by user55 (2024-10-09)` (174): If you are on this thread because you ran into this issue and then you did all of the recommendations and fixe
+- `Comment 95 by user56 (2024-10-21)` (12): I'm still having issues with this. Anyone got a workaround?
+- `Comment 96 by user52 (2024-10-21)` (217): The issue likely stems from a target platform mismatch. Research the actual architecture your target lambda ve
+- `Comment 97 by user57 (2024-11-08)` (137): Using the serverless framework, my issue was that the Lambda didn't have enough space to unzip the libs, follo
+- `Comment 98 by user58 (2024-11-20)` (120): If your Lambda function uses the x86_64 instruction set architecture, run the following command to install a c
+- `Comment 99 by user59 (2025-01-07)` (24): Which FastApi we can use? I have the same error if I update more than `0.99.`0 version
+- `Comment 100 by user60 (2025-01-24)` (87): When i use this pip install pydantic-core --platform manylinux2014_x86_64 -t . --only-binary=:all: then its re
+- `Comment 101 by user61 (2025-01-31)` (130): Hello Everyone, I'm Using FastAPI in AWS Lambda till yesterday I didn't get any Issues all of a sudden Started
+- `Comment 102 by user62 (2025-02-06)` (257): If you have this issue and you've verified that the architecture is the same: - Check if you're installing on 
+- `Comment 103 by user63 (2025-02-09)` (83): @user4 's solution was the only one that worked I initially tried a lot of combinations with having my lambda 
+- `Comment 104 by user64 (2025-07-19)` (197): > If you are on this thread because you ran into this issue and then you did all of the recommendations and fi
+- `Comment 105 by user65 (2025-08-05)` (158): Another solution to the problem but CDK / docker image: I have an ECS worker deployed on fargate with CDK as a
+- `Comment 106 by user66 (2025-11-11)` (25): Its 2025, and I still can't get pydantic to run on AWS Lambda's on Python 3.12

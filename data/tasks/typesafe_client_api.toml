@@ -1,0 +1,29 @@
+# Gold set for data/corpus/typesafe_client_api.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The last task is absent (gold = []).
+# Section names contain Markdown escapes (`\_`), so they are TOML literal strings ('...').
+# Parameters only named in a signature are passing mentions; their documentation is what counts.
+
+[[tasks]]
+id = "constructor"
+text = "Which arguments does the TypeSafeClient constructor accept for retries, timeouts and the base URL?"
+gold = ['typesafe\_sdk.TypeSafeClient']
+
+[[tasks]]
+id = "exceptions"
+text = "Which exceptions can system_one raise, and when?"
+gold = ['system\_one (part 5)', 'system\_one (part 6)']
+
+[[tasks]]
+id = "list_models"
+text = "How do I list the models my account can use?"
+gold = ['list', 'models']
+
+[[tasks]]
+id = "images"
+text = "How do I attach an image to a request?"
+gold = ['attach\_assets', 'system\_one (part 5)']
+
+[[tasks]]
+id = "absent_async"
+text = "How do I use the client with asyncio and await its calls?"
+gold = []

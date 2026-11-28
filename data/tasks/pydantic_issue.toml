@@ -1,0 +1,71 @@
+# Gold set for data/corpus/pydantic_issue.md (E2). PLEASE REVIEW: labels written by Claude.
+# Same rule as data/tasks/sukarno.toml. The thread repeats the same fixes many times; every post that
+# states the needed fact in full is gold, while '+1' and 'same issue' posts are not. The last task is absent.
+
+[[tasks]]
+id = "cause"
+text = "What causes the error `No module named 'pydantic_core._pydantic_core'` on AWS Lambda?"
+# gold: comments that state a cause: wrong CPU architecture, OS or libc, or a Python version mismatch between build and runtime
+gold = [
+  "Comment 10 by user3 (2023-07-10)",
+  "Comment 14 by user5 (2023-07-11)",
+  "Comment 15 by user4 (2023-07-11)",
+  "Comment 28 by user11 (2023-08-06)",
+  "Comment 38 by user4 (2023-08-30)",
+  "Comment 43 by user4 (2023-10-04)",
+  "Comment 47 by user4 (2023-10-04)",
+  "Comment 60 by user30 (2023-12-23)",
+  "Comment 93 by user54 (2024-08-13)",
+  "Comment 96 by user52 (2024-10-21)",
+  "Comment 102 by user62 (2025-02-06)",
+]
+
+[[tasks]]
+id = "pip_fix"
+text = "What pip command installs pydantic-core correctly for a Lambda deployment package?"
+# gold: every chunk containing an actual `pip install ... --platform` command, found by regex (continued lines included)
+gold = [
+  "Comment 38 by user4 (2023-08-30)",
+  "Comment 68 by user34 (2024-01-24)",
+  "Comment 70 by user35 (2024-02-06) (part 1)",
+  "Comment 73 by user37 (2024-02-09)",
+  "Comment 74 by user38 (2024-02-09)",
+  "Comment 77 by user39 (2024-02-11)",
+  "Comment 86 by user47 (2024-04-04)",
+  "Comment 89 by user50 (2024-05-23)",
+  "Comment 91 by user52 (2024-06-02)",
+  "Comment 94 by user55 (2024-10-09)",
+  "Comment 98 by user58 (2024-11-20)",
+  "Comment 100 by user60 (2025-01-24)",
+  "Comment 104 by user64 (2025-07-19)",
+]
+
+[[tasks]]
+id = "python_version"
+text = "Does the Python version used to build the deployment package matter, and what fixed it for people?"
+# gold: comments about a Python version mismatch and the version change that fixed it
+gold = [
+  "Comment 14 by user5 (2023-07-11)",
+  "Comment 15 by user4 (2023-07-11)",
+  "Comment 16 by user2 (2023-07-11)",
+  "Comment 17 by user6 (2023-07-13)",
+  "Comment 28 by user11 (2023-08-06)",
+  "Comment 61 by user31 (2024-01-03)",
+  "Comment 82 by user43 (2024-03-12)",
+  "Comment 93 by user54 (2024-08-13)",
+]
+
+[[tasks]]
+id = "debug"
+text = "How can I check, from inside the running Lambda, which pydantic-core build was installed?"
+# gold: the debugging snippet and its full quote
+gold = [
+  "Comment 80 by user4 (2024-02-27)",
+  "Comment 81 by user42 (2024-03-09)",
+]
+
+[[tasks]]
+id = "absent_datetime"
+text = "How do I fix a pydantic ValidationError on datetime fields?"
+# gold: absent
+gold = []
