@@ -13,7 +13,11 @@ Needs TYPESAFE_API_KEY in the server's environment (denoise only). A client setu
     {"mcpServers": {"lucix": {"command": "lucix", "args": ["mcp"],
                               "env": {"TYPESAFE_API_KEY": "${TYPESAFE_API_KEY}"}}}}
 
-From a checkout instead: "command": "uv", "args": ["run", "--quiet", "--project", "/path/to/lucix", "lucix", "mcp"].
+Without installing lucix, point the client at the skill's runner (it needs only uv): the absolute path of
+`scripts/lucix.sh` in the installed skill folder, or of the checkout's `lucix.sh`:
+
+    {"mcpServers": {"lucix": {"command": "/path/to/lucix.sh", "args": ["mcp"],
+                              "env": {"TYPESAFE_API_KEY": "${TYPESAFE_API_KEY}"}}}}
 """
 
 from collections.abc import Iterator

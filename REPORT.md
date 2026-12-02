@@ -82,7 +82,7 @@ Every method sees what Jev sees: document title, section path and chunk. Below, 
 
 ## The tool: cut a context down for a task, with estimates
 
-The `lucix` command applies the task-mode result to any input. Code: [`src/lucix/distill.py`](src/lucix/distill.py) (logic), [`src/lucix/sources.py`](src/lucix/sources.py) (inputs), [`src/lucix/cli.py`](src/lucix/cli.py) (command), [`src/lucix/server.py`](src/lucix/server.py) (MCP server), [`skills/denoise/`](skills/denoise/SKILL.md) (agent skill). Installation and every option: [README.md](README.md).
+The `lucix` command applies the task-mode result to any input. Code: [`skills/lucix/scripts/lucix/distill.py`](skills/lucix/scripts/lucix/distill.py) (logic), [`skills/lucix/scripts/lucix/sources.py`](skills/lucix/scripts/lucix/sources.py) (inputs), [`skills/lucix/scripts/lucix/cli.py`](skills/lucix/scripts/lucix/cli.py) (command), [`skills/lucix/scripts/lucix/server.py`](skills/lucix/scripts/lucix/server.py) (MCP server), [`skills/lucix/`](skills/lucix/SKILL.md) (agent skill). Installation and every option: [README.md](README.md).
 
 ```bash
 lucix denoise Sukarno.md --task "Summarize Sukarno's foreign policy"             # what an agent reads
@@ -106,7 +106,7 @@ lucix mcp                                                                       
 5. **Read back.** `lucix expand SOURCE --section NAME` prints left-out sections in full, with no Jev call.
 
 **For agents, in two modes with the same output.**
-- **Command:** agents run `lucix denoise` and `lucix expand`. [`skills/denoise/`](skills/denoise/SKILL.md) is an agent skill that does so through `scripts/lucix`, which runs this checkout's `lucix` from any directory.
+- **Command:** agents run `lucix denoise` and `lucix expand`. [`skills/lucix/`](skills/lucix/SKILL.md) is an agent skill that does so through `scripts/lucix.sh`, which runs the skill's own copy of `lucix` from any directory (the same script as `./lucix.sh` in the repository root).
 - **MCP:** `lucix mcp` serves the tools `denoise` and `expand` on stdio, through the official MCP Python SDK.
 - The skill's guidance and the server's instructions are the table below.
 
@@ -216,7 +216,7 @@ Thresholds were fixed before each run; "post hoc" marks analyses added afterward
 
 ## What to ask Jev
 
-These are the questions in [`src/lucix/questions.py`](src/lucix/questions.py); the formulas in [`src/lucix/jev.py`](src/lucix/jev.py) are plain code.
+These are the questions in [`skills/lucix/scripts/lucix/questions.py`](skills/lucix/scripts/lucix/questions.py); the formulas in [`skills/lucix/scripts/lucix/jev.py`](skills/lucix/scripts/lucix/jev.py) are plain code.
 
 **With a task** (the reliable mode), one request per chunk, task in a structured `instructions` object:
 
@@ -352,7 +352,7 @@ Each page was converted whole to Markdown (navigation, sidebars, footers and all
   - SQuAD's unanswerables are paragraph-relative.
   - The two web extractors agree at ρ 0.55.
   - E3's "clean" chunks may already hold some noise.
-- **The frames are popularity-based** (most-starred repositories, the Hacker News front page) and all English, with one model version (`jev-1.14.0`, pinned in `src/lucix/jev.py`).
+- **The frames are popularity-based** (most-starred repositories, the Hacker News front page) and all English, with one model version (`jev-1.14.0`, pinned in `skills/lucix/scripts/lucix/jev.py`).
 - **The `value` composite and the human-agreement comparisons were chosen or added after seeing data.** E4's sample was the first fresh test of `value`, and it missed one of its two bars.
 
 ## Next steps (suggested)
@@ -385,15 +385,15 @@ Every Jev answer the experiments use is cached in `results/jev_cache/` (SQLite, 
 
 | Path | What it is |
 |---|---|
-| `src/lucix/cli.py` | the `lucix` command: `denoise`, `expand`, `profile`, `mcp` |
-| `src/lucix/distill.py` | keep rule, estimates, coverage, cost, context, report, agent output and `expand` |
-| `src/lucix/server.py` | the MCP server: tools `denoise` and `expand` |
-| `skills/denoise/` | an agent skill: `SKILL.md` and `scripts/lucix`, which runs this checkout's `lucix` from anywhere |
-| `src/lucix/sources.py` | reads files, folders, URLs and stdin into documents |
-| `src/lucix/chunks.py` | splits Markdown, Python and plain text into chunks and counts tokens |
-| `src/lucix/questions.py` | the Jev questions (the hypothesis) |
-| `src/lucix/jev.py` | cached Jev calls (`LUCIX_CACHE`), the calibrations (`p_needed()`, `signal_share()`) and `snr()` |
-| `src/lucix/needed_calibration.json` | calibration points for `needed`, written by `experiments/calibrate_needed.py` |
+| `skills/lucix/scripts/lucix/cli.py` | the `lucix` command: `denoise`, `expand`, `profile`, `mcp` |
+| `skills/lucix/scripts/lucix/distill.py` | keep rule, estimates, coverage, cost, context, report, agent output and `expand` |
+| `skills/lucix/scripts/lucix/server.py` | the MCP server: tools `denoise` and `expand` |
+| `skills/lucix/` | the agent skill: `SKILL.md`, and `scripts/` with the `lucix` package above and `lucix.sh`, which runs it from anywhere (the repository's `lucix.sh` and `install.sh` run and install it) |
+| `skills/lucix/scripts/lucix/sources.py` | reads files, folders, URLs and stdin into documents |
+| `skills/lucix/scripts/lucix/chunks.py` | splits Markdown, Python and plain text into chunks and counts tokens |
+| `skills/lucix/scripts/lucix/questions.py` | the Jev questions (the hypothesis) |
+| `skills/lucix/scripts/lucix/jev.py` | cached Jev calls (`LUCIX_CACHE`), the calibrations (`p_needed()`, `signal_share()`) and `snr()` |
+| `skills/lucix/scripts/lucix/needed_calibration.json` | calibration points for `needed`, written by `experiments/calibrate_needed.py` |
 | `experiments/` | samplers, dataset loaders, E1–E5, the profile, the calibration, the baselines, and `stats.py` (bootstrap intervals); they use `results/jev_cache/` |
 | `tests/` | pytest tests for lucix |
 | `data/corpus.toml`, `data/corpus/`, `data/web/` | the 11 pinned documents and 4 pages of the pilot |

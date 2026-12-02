@@ -1,5 +1,5 @@
 """Tests for lucix that need no Jev call: keep rule, estimates, context, sources, JSON, the agent output,
-expand, the `lucix` command (in process, and installed, through the skill's wrapper) and the MCP server
+expand, the `lucix` command (in process, and through the skill's runner script) and the MCP server
 (Jev is replaced by a fake).
 
     uv run pytest
@@ -18,7 +18,7 @@ import pytest
 from lucix import cli, distill, jev, sources
 from lucix.chunks import split
 
-WRAPPER = Path(__file__).parent.parent / "skills" / "denoise" / "scripts" / "lucix"
+RUNNER = Path(__file__).parent.parent / "skills" / "lucix" / "scripts" / "lucix.sh"
 GUIDE = "# Guide\n\n## Setup\n\nInstall it.\n\n### Retries\n\nSet retries=3.\n\n## Usage\n\nCall it.\n"
 
 
@@ -158,12 +158,12 @@ def test_command_line_prints_what_the_mcp_tools_return(tmp_path, monkeypatch, ca
     assert stop.value.code == 1 and "lucix: error: not found: `Nope`" in capsys.readouterr().err
 
 
-def test_installed_command_runs_through_the_skill_wrapper_from_another_directory(tmp_path):
+def test_skill_runner_runs_the_command_from_another_directory(tmp_path):
     (tmp_path / "guide.md").write_text(GUIDE)
-    run = subprocess.run([WRAPPER, "expand", "guide.md", "--section", "Usage"], cwd=tmp_path, capture_output=True,
+    run = subprocess.run([RUNNER, "expand", "guide.md", "--section", "Usage"], cwd=tmp_path, capture_output=True,
                          text=True)
     assert run.returncode == 0 and "## Usage\n\nCall it." in run.stdout
-    run = subprocess.run([WRAPPER, "--version"], cwd=tmp_path, capture_output=True, text=True)
+    run = subprocess.run([RUNNER, "--version"], cwd=tmp_path, capture_output=True, text=True)
     assert run.returncode == 0 and run.stdout.startswith("lucix ")
 
 

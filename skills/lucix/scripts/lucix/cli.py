@@ -15,7 +15,6 @@ unknown section), 2 bad usage.
 """
 
 import argparse
-import importlib.metadata
 import json
 import re
 from pathlib import Path
@@ -23,7 +22,7 @@ from pathlib import Path
 import pandas as pd
 import urllib3
 
-from lucix import distill, jev, sources
+from lucix import __version__, distill, jev, sources
 from lucix.chunks import split
 from lucix.questions import INTRINSIC
 
@@ -98,7 +97,7 @@ def main(argv: list[str] | None = None) -> None:
         prog="lucix", epilog=EXAMPLES, formatter_class=argparse.RawDescriptionHelpFormatter,
         description="Cut documents down to what an agent's task needs, with Jev (TypeSafe), and read back "
                     "what was left out.")
-    parser.add_argument("--version", action="version", version=f"lucix {importlib.metadata.version('lucix')}")
+    parser.add_argument("--version", action="version", version=f"lucix {__version__}")
     commands = parser.add_subparsers(dest="command", required=True, metavar="COMMAND")
 
     cut = commands.add_parser(

@@ -4,11 +4,58 @@ lucix cuts long documents down to the parts a task needs, before you give them t
 
 It works by asking [Jev](https://docs.typesafe.ai), TypeSafe's judgement model, one question about each section: does it state information the task needs? In tests on Wikipedia articles, research papers and software docs, it removed 59–83% of the text and kept 91–99% of what each task needed. The evidence is in [REPORT.md](REPORT.md).
 
+You can use it as a command, as an [agent skill](https://agentskills.io) that your coding agent calls by itself, or as an MCP server.
+
 ## Install
 
-You need Python 3.13 or newer and a TypeSafe API key ([get one here](https://console.typesafe.ai/keys)).
+You need a TypeSafe API key ([get one here](https://console.typesafe.ai/keys)) and one of these:
 
-With [uv](https://docs.astral.sh/uv/) (recommended):
+- [uv](https://docs.astral.sh/uv/) (recommended): it downloads Python 3.13 by itself if you don't have it. The agent skill and `./lucix.sh` need it.
+- Python 3.13 or newer, to install the command with pipx or pip.
+
+### As an agent skill
+
+Needs `curl` (preinstalled on macOS and most Linux) and uv. Run this in your project's directory:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/anteloc/lucix/master/install.sh | sh
+```
+
+This copies the skill into every `.<agent>/skills` directory the project has, such as `.claude/skills` or `.codex/skills`, or into a new `.claude/skills` if there is none. It then sets up the skill's Python environment once, which takes about a minute. Start a new agent session so it finds the skill, and ask for it:
+
+> Use lucix to read docs/ and tell me how to authenticate API requests.
+
+**For all your projects**, add `--global`, from any directory. The skill goes into your personal skill directories (`~/.claude/skills/`, …):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/anteloc/lucix/master/install.sh | sh -s -- --global
+```
+
+**For one agent**, such as Qwen Code:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/anteloc/lucix/master/install.sh | sh -s -- --agent qwen
+```
+
+All installer options, passed after `sh -s --`:
+
+| Option | Does |
+|---|---|
+| `DIR` | install into that project instead of the current directory |
+| `--global` | install into your personal skill directories |
+| `--agent NAME` | install for one agent: `claude`, `agents`, `qwen`, `codex`, `gemini` or `opencode` (repeat it for several) |
+| `--ref REF` | install a branch, tag or commit (default: `master`) |
+| `--force` | replace an existing `.<agent>/skills/lucix/` that this installer didn't create |
+
+To update the skill, run the installer again. To remove it, delete its folder, for example `rm -rf .claude/skills/lucix`.
+
+If you prefer the skills CLI, `npx skills add anteloc/lucix` installs the skill under `.agents/skills`. It needs Node.js, and uv for lucix to run.
+
+The agent needs `TYPESAFE_API_KEY` in the environment it runs in (see below).
+
+### As a command
+
+With uv:
 
 ```bash
 uv tool install git+https://github.com/anteloc/lucix
@@ -22,14 +69,26 @@ pip install git+https://github.com/anteloc/lucix              # into the active 
 uvx --from git+https://github.com/anteloc/lucix lucix --help  # try it without installing
 ```
 
-Then give lucix your API key and check that it runs:
+To upgrade, run `uv tool upgrade lucix` (or `pipx upgrade lucix`). To remove it, run `uv tool uninstall lucix`.
+
+**Without installing anything**, run it from a clone. The first run fetches Python and the packages, and later runs reuse them:
+
+```bash
+git clone https://github.com/anteloc/lucix
+lucix/lucix.sh --version            # the same as `lucix --version`, from any directory
+ln -s "$PWD/lucix/lucix.sh" ~/.local/bin/lucix    # optional: gives you the `lucix` command
+```
+
+### Check that it runs
+
+Give lucix your API key and check:
 
 ```bash
 export TYPESAFE_API_KEY=your-key    # add this line to your shell profile to keep it
 lucix --version
 ```
 
-To upgrade, run `uv tool upgrade lucix` (or `pipx upgrade lucix`). To remove it, run `uv tool uninstall lucix`.
+The examples below use the `lucix` command. With a clone and no install, use `./lucix.sh` in its place; the skill's script is `.claude/skills/lucix/scripts/lucix.sh` (or the folder of the agent you installed it for).
 
 ## Quick start
 
@@ -201,6 +260,19 @@ lucix expand docs/guide.md -s "Installation" -s "Configuration"
 lucix profile README.md
 ```
 
+## Use with agents
+
+**As a skill.** Once it is installed (see [Install](#as-an-agent-skill)), your agent reads [SKILL.md](skills/lucix/SKILL.md) and runs `scripts/lucix.sh denoise` and `expand` itself when it is about to read a long source for a task. You can also ask for it by name, as in the install example. The skill tells the agent how to read the coverage verdict and how hard to cut.
+
+**As an MCP server.** `lucix mcp` serves two tools, `denoise` and `expand`, to any MCP client. They return what the commands print. For Claude Code, put this in the project's `.mcp.json`:
+
+```json
+{"mcpServers": {"lucix": {"command": "lucix", "args": ["mcp"],
+                          "env": {"TYPESAFE_API_KEY": "${TYPESAFE_API_KEY}"}}}}
+```
+
+If you haven't installed the command, use the path of the script instead, such as `"command": "/path/to/lucix/lucix.sh"`. Relative source paths resolve from the directory the server was started in, so agents should pass absolute ones.
+
 ## Cost and privacy
 
 - **Cost:** Jev charges per input token. A 20,000-token document costs about $0.002; the Espresso example cost $0.0007.
@@ -224,4 +296,34 @@ uv run lucix --help
 uv run pytest
 ```
 
+The `lucix` package lives inside the skill, in `skills/lucix/scripts/lucix/`, so that the skill folder is all an agent needs. `pyproject.toml` builds the same folder as the Python package. Two things are repeated for the skill, and a test keeps them equal: the dependencies in `skills/lucix/scripts/requirements.txt`, and the version in `lucix/__init__.py`.
+
 The research behind lucix is in [REPORT.md](REPORT.md), with the experiments, the data and how to reproduce every number.
+
+## Structure
+
+```text
+lucix/
+├── skills/lucix/            # the skill itself: all that gets installed
+│   ├── SKILL.md             # how agents use lucix
+│   ├── scripts/
+│   │   ├── lucix.sh         # runs the package with uv, from any directory
+│   │   ├── requirements.txt # its runtime Python packages
+│   │   └── lucix/           # the Python package: denoise, expand, profile, mcp
+│   ├── LICENSE              # copy of the root license, shipped with the skill
+│   └── CC-BY-SA-4.0         # copy of the root license, shipped with the skill
+├── install.sh               # one-line installer of the skill into a project
+├── lucix.sh                 # runs lucix from this clone, nothing to install
+├── pyproject.toml           # package metadata and dev environment (uv)
+├── uv.lock                  # lockfile for the dev environment (uv)
+├── tests/                   # pytest tests
+├── experiments/, data/, results/   # the research behind lucix
+├── REPORT.md                # the research report
+├── LICENSE                  # AGPL-3.0 (code)
+└── CC-BY-SA-4.0             # CC BY-SA 4.0 (documentation/research)
+```
+
+## License
+
+- Code: [AGPL-3.0](LICENSE)
+- Documentation and research material: [CC BY-SA 4.0](CC-BY-SA-4.0)

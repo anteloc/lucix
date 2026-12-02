@@ -1,20 +1,25 @@
 ---
-name: denoise
+name: lucix
+license: AGPL-3.0
 description: Cut long documents, docs folders or web pages down to the sections a task needs before reading them (Jev, by TypeSafe), and read back any left-out section on demand. Use when about to read a long source for a specific task and only part of it is likely relevant. Not for short texts, for text that must be read whole (a contract under review, code to edit), or for secrets.
 ---
 
-# Denoise: read only what the task needs
+# lucix: read only what the task needs
 
-`scripts/lucix` (in this skill's folder) splits each source into sections and asks Jev whether each one
-states information the task needs. It prints a verdict on whether the sources cover the task, what it cut, the
+`<skill-dir>/scripts/lucix.sh` splits each source into sections and asks Jev whether each one states
+information the task needs. It prints a verdict on whether the sources cover the task, what it cut, the
 most-needed sections it left out, then the kept sections in reading order. One Jev request per section costs
-about $0.002 per 20,000 tokens. It needs `uv` and `TYPESAFE_API_KEY`.
+about $0.002 per 20,000 tokens. It needs [uv](https://docs.astral.sh/uv/), which fetches Python and the packages
+on the first run (nothing else to install), and `TYPESAFE_API_KEY` in the environment.
 
 ```bash
-scripts/lucix denoise SOURCE... --task "TASK"                     # read this instead of the sources
-scripts/lucix denoise SOURCE... --task "TASK" --threshold 0.7     # cut harder
-scripts/lucix expand SOURCE --section "SECTION" [--section ...]   # read left-out sections in full
+<skill-dir>/scripts/lucix.sh denoise SOURCE... --task "TASK"                     # read this instead of the sources
+<skill-dir>/scripts/lucix.sh denoise SOURCE... --task "TASK" --threshold 0.7     # cut harder
+<skill-dir>/scripts/lucix.sh expand SOURCE --section "SECTION" [--section ...]   # read left-out sections in full
 ```
+
+`<skill-dir>` is this skill's directory (the one holding this file). The script runs from any directory:
+relative paths are relative to where you run it. If the `lucix` command is installed, it does the same.
 
 - **SOURCE** can be a file, a folder (its .md, .txt, .rst, .py and .html files), an http(s) URL, or `-` for
   stdin. Web pages are reduced to their main content first.
@@ -52,7 +57,7 @@ you can't easily tell, or a wrong answer would be costly, keep the default or us
 
 The header lists the ten most-needed sections that were left out, each with its source. Every document in the
 context ends with the names of all its left-out sections. To read any of them in full, run
-`scripts/lucix expand SOURCE --section "NAME"` with the source shown next to the name. That makes no Jev call. A
+`<skill-dir>/scripts/lucix.sh expand SOURCE --section "NAME"` with the source shown next to the name. That makes no Jev call. A
 name that doesn't exist fails with the list of names there are.
 
 ## Limits
@@ -65,5 +70,6 @@ name that doesn't exist fails with the list of names there are.
 
 ## As an MCP server
 
-`scripts/lucix mcp` serves the same two operations as MCP tools, `denoise(sources, task, threshold,
-max_tokens)` and `expand(sources, sections)`, with the same output. The setup is in the repository README.
+`<skill-dir>/scripts/lucix.sh mcp` serves the same two operations as MCP tools, `denoise(sources, task,
+threshold, max_tokens)` and `expand(sources, sections)`, with the same output. The client setup is in the
+repository README, under "Use with agents".

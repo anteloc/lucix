@@ -28,6 +28,9 @@ lucix = "lucix.cli:main"
 requires = ["uv_build>=0.9.3,<0.10.0"]
 build-backend = "uv_build"
 
+[tool.uv.build-backend]
+module-root = "skills/lucix/scripts"  # the package lives inside the skill, so the skill folder is all an agent needs
+
 [dependency-groups]
 experiments = [  # what experiments/ needs beyond lucix: installed by default in the repo (tool.uv below)
     "justext>=3.0.2",

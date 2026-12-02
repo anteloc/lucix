@@ -1,4 +1,4 @@
-"""Calibrate Jev's `needed` answer, so the tool (src/lucix/distill.py) can estimate what a filtered context lost.
+"""Calibrate Jev's `needed` answer, so the tool (skills/lucix/scripts/lucix/distill.py) can estimate what a filtered context lost.
 
 Jev's `needed` ranks chunks well but is over-confident: a chunk answered 0.8 holds the labelled evidence only
 16-36% of the time. An isotonic regression (scikit-learn) maps `needed` to p_needed, the share of chunks
@@ -24,7 +24,7 @@ tasks that kept all of it, and context removed:
   kept. It cut no better than a threshold at the same removal, and overstated what it kept on papers.
 
 Run from the repo root:   uv run python -m experiments.calibrate_needed     (no Jev calls)
-Writes src/lucix/needed_calibration.json (the points src/lucix/jev.py interpolates) and results/calibration.md.
+Writes skills/lucix/scripts/lucix/needed_calibration.json (the points lucix/jev.py interpolates) and results/calibration.md.
 """
 
 import json
@@ -157,7 +157,7 @@ def main() -> None:
     points = {"needed": [round(float(x), 4) for x in model.X_thresholds_],
               "p_needed": [round(float(y), 4) for y in model.y_thresholds_]}
     assert np.allclose(np.interp(df.needed, points["needed"], points["p_needed"]), model.predict(df.needed), atol=1e-3)
-    (ROOT / "src" / "lucix" / "needed_calibration.json").write_text(json.dumps({
+    (ROOT / "skills" / "lucix" / "scripts" / "lucix" / "needed_calibration.json").write_text(json.dumps({
         "model": jev.MODEL,
         "fitted_on": {d: int((df.dataset == d).sum()) for d in datasets},
         "made_by": "experiments/calibrate_needed.py (isotonic regression; interpolate linearly between points)",
@@ -176,7 +176,7 @@ def main() -> None:
     out = ["# Calibration of `needed` (model jev-1.14.0)", "",
            f"Fitted on {len(df):,} labelled (task, chunk) pairs: " + ", ".join(f"{d} {n:,}" for d, n in
                                                                               ((d, (df.dataset == d).sum()) for d in datasets)) + ".",
-           f"{len(points['needed'])} points in src/lucix/needed_calibration.json.", "",
+           f"{len(points['needed'])} points in skills/lucix/scripts/lucix/needed_calibration.json.", "",
            "## Reliability: how often a chunk with this answer is labelled needed", "",
            reliability.to_markdown(floatfmt=".3f"), "",
            "## Held out: each dataset estimated by a calibration fitted on the other two", "",
